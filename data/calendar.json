@@ -1,13 +1,13 @@
 {
   "meta": {
-    "generated_at": "2026-12-03T01:31:20.477388+00:00",
-    "duration_seconds": 72.347729,
+    "generated_at": "2026-12-04T03:52:04.992248+00:00",
+    "duration_seconds": 74.124001,
     "stats": {
-      "ok": 86,
-      "fail": 13,
-      "items_total": 2241,
-      "items_strict": 583,
-      "events_detected": 0
+      "ok": 82,
+      "fail": 17,
+      "items_total": 2146,
+      "items_strict": 551,
+      "events_detected": 2
     },
     "source_count": 99
   },
@@ -59,6 +59,40 @@
       "confirmed": true,
       "source": "manual",
       "kind": "diplomatic-event"
+    },
+    {
+      "id": "8a6d5ba36d4af44b-evt",
+      "title": "Media advisory - Competitiveness Council (Internal Market and Industry, Research and Space) of 3 and 4 December 2026",
+      "date": "2026-12-04",
+      "end_date": "2026-12-04",
+      "location": "",
+      "organizer": "European Council",
+      "region": "EU",
+      "theme": "diplomacy",
+      "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPSjVZMm11aHVFRUwwYzIwcXVhYkJ2QTMtSUVuYzlqVmFrRjhvQ2ZVUTEwSEJRUDhmVnktblhMNzFSVVZNZC01bXQxR25NZXpkanR4ZU1QSGRFV0d0Q2JVTHlCdE1aQ2syOXhUeEhoNENLSGQ1WFZmR3lJQlFfOXgxLWpRdGhWcEUxc1hCWEdKQi1ZQ01FeDFWT194UUxaSmxSOFFqQllUdkM0RnE4bkxON3QxaTZSaG0zYkVlODFaYnlVRkg1MERlai1MdFhGTkxYYVJLMzk2QklLOFJDZmM4VER3Z2JZM1lwYmpabkVrbDNUVmZxendrRWtJRDRqQ19FLVduOVdGV1ZUTVE?oc=5",
+      "summary": "Media advisory - Competitiveness Council (Internal Market and Industry, Research and Space) of 3 and 4 December 2026 &nbsp;&nbsp; Council, European Union",
+      "featured": false,
+      "confirmed": true,
+      "source": "European Council",
+      "kind": "diplomatic-event",
+      "lang": "en"
+    },
+    {
+      "id": "05d87714c9e3e576-evt",
+      "title": "Media advisory - Justice and Home Affairs Council of 3 and 4 December 2026",
+      "date": "2026-12-04",
+      "end_date": "2026-12-04",
+      "location": "",
+      "organizer": "European Council",
+      "region": "EU",
+      "theme": "diplomacy",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUnBTb2FiU1QyN1I5eW5aNEtUUkZza2ZCWWZxQzNhRzRmZ0ctWWI4bUc4Z2xic29jYzdfQ0NHbU5KU1d0TWx6Q2ZWNjAwa0ZvcW5FTnN3Z19yQklxOC1PNHVjeFZ4UDlGRlZTRFdGYmdhMTIteEo0UXU3dWJvVVJiU29OTWZqTU9oa3JybFY2T1M1VGNxYW9ldGdIanplTWpzc3NyV2FILWFNTF9CZEtWdWpFaldLcURRd1dGRDRDMlVLSjlpMWs1eVpFNHJGN1JFeS03MkN2VQ?oc=5",
+      "summary": "Media advisory - Justice and Home Affairs Council of 3 and 4 December 2026 &nbsp;&nbsp; Council, European Union",
+      "featured": false,
+      "confirmed": true,
+      "source": "European Council",
+      "kind": "diplomatic-event",
+      "lang": "en"
     },
     {
       "id": "doha-2026",
