@@ -1,13 +1,13 @@
 {
   "meta": {
-    "generated_at": "2026-12-04T14:14:54.526251+00:00",
-    "duration_seconds": 76.926886,
+    "generated_at": "2026-12-04T22:18:32.241343+00:00",
+    "duration_seconds": 81.879257,
     "stats": {
-      "ok": 84,
-      "fail": 15,
-      "items_total": 2194,
-      "items_strict": 594,
-      "events_detected": 6
+      "ok": 85,
+      "fail": 14,
+      "items_total": 2295,
+      "items_strict": 584,
+      "events_detected": 8
     },
     "source_count": 99
   },
@@ -59,6 +59,40 @@
       "confirmed": true,
       "source": "manual",
       "kind": "diplomatic-event"
+    },
+    {
+      "id": "161760fc828dc67a-evt",
+      "title": "Remarks by Commissioner Kubilius at the press conference after the Competitiveness Council (space)",
+      "date": "2026-12-04",
+      "end_date": "2026-12-04",
+      "location": "",
+      "organizer": "European Commission — Press",
+      "region": "EU",
+      "theme": "diplomacy",
+      "link": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2708",
+      "summary": "European Commission Speech Brussels, 04 Dec 2026 Dear Minister Dillon, dear Alan, Dear members of the press, Ladies and Gentlemen, We had a very productive Competitiveness Council. I thank the Irish Presiden...",
+      "featured": false,
+      "confirmed": true,
+      "source": "European Commission — Press",
+      "kind": "diplomatic-event",
+      "lang": "en"
+    },
+    {
+      "id": "11af1b5e934af270-evt",
+      "title": "Statement by Commissioner Andrius Kubilius in the COMPET Council (Space) in the policy debate “From Innovation to Market: Enabling Growth and Scale Up in Europe's Space Ecosystem”",
+      "date": "2026-12-04",
+      "end_date": "2026-12-04",
+      "location": "",
+      "organizer": "European Commission — Press",
+      "region": "EU",
+      "theme": "diplomacy",
+      "link": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2706",
+      "summary": "European Commission Speech Brussels, 04 Dec 2026 Dear Chair, dear Alan, Ministers, Excellencies, Ladies and Gentlemen, This debate comes at the right moment. Our space sector is being reshaped. Fast. Space d...",
+      "featured": false,
+      "confirmed": true,
+      "source": "European Commission — Press",
+      "kind": "diplomatic-event",
+      "lang": "en"
     },
     {
       "id": "38afe6d2a2a34f25-evt",
