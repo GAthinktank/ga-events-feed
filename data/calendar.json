@@ -1,13 +1,13 @@
 {
   "meta": {
-    "generated_at": "2026-12-05T23:46:37.431941+00:00",
-    "duration_seconds": 81.303484,
+    "generated_at": "2026-12-06T05:32:11.297424+00:00",
+    "duration_seconds": 81.860728,
     "stats": {
-      "ok": 82,
-      "fail": 17,
-      "items_total": 2202,
-      "items_strict": 534,
-      "events_detected": 2
+      "ok": 81,
+      "fail": 18,
+      "items_total": 2171,
+      "items_strict": 553,
+      "events_detected": 1
     },
     "source_count": 99
   },
@@ -59,23 +59,6 @@
       "confirmed": true,
       "source": "manual",
       "kind": "diplomatic-event"
-    },
-    {
-      "id": "f0ec5e79fd2d84fb-evt",
-      "title": "Speech by Blaise Metreweli, Chief of SIS, 5 December 2026",
-      "date": "2026-12-05",
-      "end_date": "2026-12-05",
-      "location": "",
-      "organizer": "UK FCDO",
-      "region": "UK",
-      "theme": "diplomacy",
-      "link": "https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026",
-      "summary": "Blaise Metreweli, Chief of the Secret Intelligence Service, delivers speech at the 24th Doha Forum in Qatar.",
-      "featured": false,
-      "confirmed": true,
-      "source": "UK FCDO",
-      "kind": "diplomatic-event",
-      "lang": "en"
     },
     {
       "id": "doha-2026",
