@@ -1,13 +1,13 @@
 {
   "meta": {
-    "generated_at": "2026-12-06T15:07:38.451056+00:00",
-    "duration_seconds": 82.904047,
+    "generated_at": "2026-12-06T23:52:25.477120+00:00",
+    "duration_seconds": 82.432251,
     "stats": {
       "ok": 84,
       "fail": 15,
-      "items_total": 2259,
+      "items_total": 2261,
       "items_strict": 572,
-      "events_detected": 1
+      "events_detected": 0
     },
     "source_count": 99
   },
@@ -75,23 +75,6 @@
       "confirmed": false,
       "source": "recurring-template",
       "kind": "diplomatic-event"
-    },
-    {
-      "id": "3258859ba4d3a321-evt",
-      "title": "Press briefings - Eurogroup meeting of 10 December and Economic and Financial Affairs Council of 11 December 2026",
-      "date": "2026-12-11",
-      "end_date": "2026-12-11",
-      "location": "",
-      "organizer": "European Council",
-      "region": "EU",
-      "theme": "diplomacy",
-      "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQZHc0a25PQjNBdHBhNE5PZ1MySDN6d0YtWkF3c3F5SjVGZl9faHd5SWtXWXlwWlNMRmc1ZG9ta3lIN2pRd0ZiSkJGSGVpU2F4MjNCT0xOcTM3eUpkWkl4UVR4Q2drQ2RhZE14VTdpNjU4a2dJNUZNY19oWkRnVXNJcGkzOGgyRFppdkFLWTZtbTYtY004V1VOdGJCNFlLZWlOc01obW9xVjBJNlpJeVMxbTFLM1VKOVdEWHVINktScVlGRERVVnpLaFRESjlWbWIwLVVEVjZQRHBXM25LemRrSG1JdzVrbEpRdHJ5bk1uOGJZbE5VdmZOV3hWbXpxSUxIckNWUWVpeVhobUk?oc=5",
-      "summary": "Press briefings - Eurogroup meeting of 10 December and Economic and Financial Affairs Council of 11 December 2026 &nbsp;&nbsp; Council, European Union",
-      "featured": false,
-      "confirmed": true,
-      "source": "European Council",
-      "kind": "diplomatic-event",
-      "lang": "en"
     },
     {
       "id": "eu-council-2026-12",
