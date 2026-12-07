@@ -1,13 +1,13 @@
 {
   "meta": {
-    "generated_at": "2026-12-07T05:55:04.245411+00:00",
-    "duration_seconds": 78.849291,
+    "generated_at": "2026-12-07T18:18:26.587888+00:00",
+    "duration_seconds": 93.863526,
     "stats": {
-      "ok": 84,
-      "fail": 15,
-      "items_total": 2260,
-      "items_strict": 575,
-      "events_detected": 2
+      "ok": 85,
+      "fail": 14,
+      "items_total": 2242,
+      "items_strict": 557,
+      "events_detected": 5
     },
     "source_count": 99
   },
@@ -61,6 +61,40 @@
       "kind": "diplomatic-event"
     },
     {
+      "id": "3f4dede1bd36c8ef-evt",
+      "title": "Statement by Commissioner Lahbib on behalf of the EU and EU Member States at the Humanity in War Conference",
+      "date": "2026-12-07",
+      "end_date": "2026-12-07",
+      "location": "",
+      "organizer": "European Commission — Press",
+      "region": "EU",
+      "theme": "security",
+      "link": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2717",
+      "summary": "European Commission Speech Brussels, 07 Dec 2026 I have the honour to speak on behalf of the European Union and its Member States. Let me start by thanking the International Committee of the Red Cross and the ...",
+      "featured": false,
+      "confirmed": true,
+      "source": "European Commission — Press",
+      "kind": "diplomatic-event",
+      "lang": "en"
+    },
+    {
+      "id": "8f137be2af04e9dc-evt",
+      "title": "Secretary-General of ASEAN Delivers Pre-Recorded Remarks at the Opening Session of the ASEAN-United Nations Regional Dialogue VII on Political-Security Cooperation (AURED VII)",
+      "date": "2026-12-07",
+      "end_date": "2026-12-07",
+      "location": "",
+      "organizer": "ASEAN",
+      "region": "Asia",
+      "theme": "diplomacy",
+      "link": "https://asean.org/secretary-general-of-asean-delivers-pre-recorded-remarks-at-the-opening-session-of-the-asean-united-nations-regional-dialogue-vii-on-political-security-cooperation-aured-vii/",
+      "summary": "Secretary-General of ASEAN, Dr. Kao Kim Hourn, delivered pre-recorded remarks at the Opening Session of the ASEAN-United Nations (UN) Regional Dialogue VII on Political-Security Cooperation (AURED VII), held in Jakarta, Indonesia, on 7 December 2026. In his remarks, Dr. Kao underscored the importan ",
+      "featured": false,
+      "confirmed": true,
+      "source": "ASEAN",
+      "kind": "diplomatic-event",
+      "lang": "en"
+    },
+    {
       "id": "d773e8a0bf474446-evt",
       "title": "Secretary-General of ASEAN delivers pre-recorded keynote remarks at the Opening Ceremony of the ASEAN Foundation Model ASEAN Meeting East Asia Summit",
       "date": "2026-12-07",
@@ -92,6 +126,23 @@
       "confirmed": false,
       "source": "recurring-template",
       "kind": "diplomatic-event"
+    },
+    {
+      "id": "3258859ba4d3a321-evt",
+      "title": "Press briefings - Eurogroup meeting of 10 December and Economic and Financial Affairs Council of 11 December 2026",
+      "date": "2026-12-11",
+      "end_date": "2026-12-11",
+      "location": "",
+      "organizer": "European Council",
+      "region": "EU",
+      "theme": "diplomacy",
+      "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQZHc0a25PQjNBdHBhNE5PZ1MySDN6d0YtWkF3c3F5SjVGZl9faHd5SWtXWXlwWlNMRmc1ZG9ta3lIN2pRd0ZiSkJGSGVpU2F4MjNCT0xOcTM3eUpkWkl4UVR4Q2drQ2RhZE14VTdpNjU4a2dJNUZNY19oWkRnVXNJcGkzOGgyRFppdkFLWTZtbTYtY004V1VOdGJCNFlLZWlOc01obW9xVjBJNlpJeVMxbTFLM1VKOVdEWHVINktScVlGRERVVnpLaFRESjlWbWIwLVVEVjZQRHBXM25LemRrSG1JdzVrbEpRdHJ5bk1uOGJZbE5VdmZOV3hWbXpxSUxIckNWUWVpeVhobUk?oc=5",
+      "summary": "Press briefings - Eurogroup meeting of 10 December and Economic and Financial Affairs Council of 11 December 2026 &nbsp;&nbsp; Council, European Union",
+      "featured": false,
+      "confirmed": true,
+      "source": "European Council",
+      "kind": "diplomatic-event",
+      "lang": "en"
     },
     {
       "id": "c0a768c422270da3-evt",
