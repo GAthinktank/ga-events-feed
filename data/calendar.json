@@ -1,13 +1,13 @@
 {
   "meta": {
-    "generated_at": "2026-12-06T23:52:25.477120+00:00",
-    "duration_seconds": 82.432251,
+    "generated_at": "2026-12-07T05:55:04.245411+00:00",
+    "duration_seconds": 78.849291,
     "stats": {
       "ok": 84,
       "fail": 15,
-      "items_total": 2261,
-      "items_strict": 572,
-      "events_detected": 0
+      "items_total": 2260,
+      "items_strict": 575,
+      "events_detected": 2
     },
     "source_count": 99
   },
@@ -61,6 +61,23 @@
       "kind": "diplomatic-event"
     },
     {
+      "id": "d773e8a0bf474446-evt",
+      "title": "Secretary-General of ASEAN delivers pre-recorded keynote remarks at the Opening Ceremony of the ASEAN Foundation Model ASEAN Meeting East Asia Summit",
+      "date": "2026-12-07",
+      "end_date": "2026-12-07",
+      "location": "",
+      "organizer": "ASEAN",
+      "region": "Asia",
+      "theme": "diplomacy",
+      "link": "https://asean.org/secretary-general-of-asean-delivers-pre-recorded-keynote-remarks-at-the-opening-ceremony-of-the-asean-foundation-model-asean-meeting-east-asia-summit/",
+      "summary": "Secretary-General of ASEAN, Dr. Kao Kim Hourn, delivered pre-recorded keynote remarks at the Opening Ceremony of the ASEAN Foundation Model ASEAN Meeting East Asia Summit (AFMAM EAS) 2026: TAC Edition, held on 7 December 2026, at the ASEAN Headquarters/ASEAN Secretariat. In his remarks, SG Dr. Kao T",
+      "featured": false,
+      "confirmed": true,
+      "source": "ASEAN",
+      "kind": "diplomatic-event",
+      "lang": "en"
+    },
+    {
       "id": "doha-2026",
       "title": "Doha Forum 2026",
       "date": "2026-12-07",
@@ -75,6 +92,23 @@
       "confirmed": false,
       "source": "recurring-template",
       "kind": "diplomatic-event"
+    },
+    {
+      "id": "c0a768c422270da3-evt",
+      "title": "Press briefings - Eurogroup meeting of 10 December and Economic and Financial Affairs Council of 11 December 2026",
+      "date": "2026-12-11",
+      "end_date": "2026-12-11",
+      "location": "",
+      "organizer": "European Council",
+      "region": "EU",
+      "theme": "diplomacy",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdEJlZWlKZ2ZBalZ2dk9BM1V1cUdyOVJfVFVmMmhlUE8yZV9RMGdkSWVSVjNkWGp2SGZEUTFLSDBDTDh1a250MTdxYTU1Y2wxdERqd205YWEtRWhVSmNuYmxvc0MtT3htV2lOQ2NneHZNWi0yYWloRmhaOGpsYnFfNTdPUGdtSE1rNFA0WnRJZVNnMmtV?oc=5",
+      "summary": "Press briefings - Eurogroup meeting of 10 December and Economic and Financial Affairs Council of 11 December 2026 &nbsp;&nbsp; Council, European Union",
+      "featured": false,
+      "confirmed": true,
+      "source": "European Council",
+      "kind": "diplomatic-event",
+      "lang": "en"
     },
     {
       "id": "eu-council-2026-12",
