@@ -1,13 +1,13 @@
 {
   "meta": {
-    "generated_at": "2026-12-09T09:16:46.701592+00:00",
-    "duration_seconds": 78.051909,
+    "generated_at": "2026-12-10T02:15:50.025619+00:00",
+    "duration_seconds": 84.879151,
     "stats": {
-      "ok": 75,
-      "fail": 24,
-      "items_total": 1989,
-      "items_strict": 496,
-      "events_detected": 3
+      "ok": 85,
+      "fail": 14,
+      "items_total": 2287,
+      "items_strict": 570,
+      "events_detected": 2
     },
     "source_count": 99
   },
@@ -61,36 +61,19 @@
       "kind": "diplomatic-event"
     },
     {
-      "id": "d4a54e9395c8b638-evt",
-      "title": "Secretary-General of ASEAN meets with Minister for Trade of the Republic of Korea",
-      "date": "2026-12-09",
-      "end_date": "2026-12-09",
+      "id": "3d6687b00bf296fc-evt",
+      "title": "Media advisory - Eurogroup meeting of 10 December and Economic and Financial Affairs Council of 11 December 2026",
+      "date": "2026-12-11",
+      "end_date": "2026-12-11",
       "location": "",
-      "organizer": "ASEAN",
-      "region": "Asia",
-      "theme": "economy",
-      "link": "https://asean.org/secretary-general-of-asean-meets-with-minister-for-trade-of-the-republic-of-korea-2/",
-      "summary": "Secretary-General of ASEAN, Dr. Kao Kim Hourn, on 9 December 2026, met with Minister for Trade of the Ministry of Trade, Industry and Resources (MOTIR) of the Republic of Korea (ROK), H.E. Park Jung-sung, in Seoul, as part of his working visit to the ROK. Both sides exchanged views on advancing the ",
+      "organizer": "European Council",
+      "region": "EU",
+      "theme": "diplomacy",
+      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOb2J3b09pLS1qWWlhcVpEcHZqc3FQNk5mcTFMQ2w1OGVuakZLZ0p1bWhMMnU3blR5ZktndHQ1Rjluc3paenE3ZE5YakNzd2paMHpNS19BaVRJQjM3RTdxVTZBUHBHNkl1ampZTDY0d3BzbHA1a0xVOWhHQ250M2dCbm1DdjNISG1qV2xUdkdVdFd1STVzUzAxR3NndXpMTFFEajJQN2tYWHk2WWo0Zjh5YjhmQTZTOVQ0aVM1SnZ0RVFRUjdMVlloeDV0NVlZVUt0cmhFWVVsVVBEU0JIR2w4R2ZRUno5NnpxTEVpWmxRdG1CeklVYnd0SDdHMVU2TVhjZXZjX0NCM092dw?oc=5",
+      "summary": "Media advisory - Eurogroup meeting of 10 December and Economic and Financial Affairs Council of 11 December 2026 &nbsp;&nbsp; Council, European Union",
       "featured": false,
       "confirmed": true,
-      "source": "ASEAN",
-      "kind": "diplomatic-event",
-      "lang": "en"
-    },
-    {
-      "id": "015dd8af6adf4423-evt",
-      "title": "Secretary-General of ASEAN meets with Minister of National Defense of the Republic of Korea",
-      "date": "2026-12-09",
-      "end_date": "2026-12-09",
-      "location": "",
-      "organizer": "ASEAN",
-      "region": "Asia",
-      "theme": "security",
-      "link": "https://asean.org/secretary-general-of-asean-meets-with-minister-of-national-defense-of-the-republic-of-korea/",
-      "summary": "Secretary-General of ASEAN, Dr. Kao Kim Hourn, on 9 December 2026, met with Minister of National Defense of the Republic of Korea (ROK), H.E. Kang Shin-Chul, in Seoul, during his working visit to the ROK. The two sides exchanged views on the current and emerging regional challenges, as well as ways ",
-      "featured": false,
-      "confirmed": true,
-      "source": "ASEAN",
+      "source": "European Council",
       "kind": "diplomatic-event",
       "lang": "en"
     },
