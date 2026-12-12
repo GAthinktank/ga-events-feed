@@ -1,13 +1,13 @@
 {
   "meta": {
-    "generated_at": "2026-12-11T08:50:31.152779+00:00",
-    "duration_seconds": 75.973733,
+    "generated_at": "2026-12-12T02:05:42.534141+00:00",
+    "duration_seconds": 86.5875,
     "stats": {
-      "ok": 85,
-      "fail": 14,
-      "items_total": 2259,
-      "items_strict": 558,
-      "events_detected": 1
+      "ok": 84,
+      "fail": 15,
+      "items_total": 2262,
+      "items_strict": 549,
+      "events_detected": 2
     },
     "source_count": 99
   },
@@ -61,16 +61,33 @@
       "kind": "diplomatic-event"
     },
     {
-      "id": "bac9c8b0bbf924a5-evt",
-      "title": "Media advisory - Environment Council of 11 December 2026",
-      "date": "2026-12-11",
-      "end_date": "2026-12-11",
+      "id": "23c49168ab97bd10-evt",
+      "title": "30th EU-Gulf Cooperation Council ministerial meeting, 13 December 2026",
+      "date": "2026-12-13",
+      "end_date": "2026-12-13",
       "location": "",
       "organizer": "European Council",
       "region": "EU",
       "theme": "diplomacy",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNF9MUGFxVUdDYXhnM19Ga2JxcWpFUHNoLU01ZzB4Y1N1VU5MX0tBWWpHSldLM1NVODdXMzVudWczdkxndVVWQXg3M0NDU0NyNWNSX0xOb0RUMXg5NnN5V3hpdGZhZWxPVFJEeW54RGhsRVlJRFlGSXkwaHJuLVd0REVMMEdQYlAzeU1pOE9vTnFNWVRhS3hmT1BFYk1oTVhWbTE4UWNmQlJuTUpZQzZhQkNzWlU1eFlqOXI2bzV6RQ?oc=5",
-      "summary": "Media advisory - Environment Council of 11 December 2026 &nbsp;&nbsp; Council, European Union",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSzV1MEY0Sm9FeEZwTzdYNXFmZ2VBejM0dHFHeC1rcUpIZWg1R3lMck14MjlMeWJnOF9jVWNnT21pRFVYY1FqbWtwdVZnQmlqUEFDTHZRdUx3Ni1ZeEJaMDlyei04QnJrb0pmWTU0SVdUaGFJOGsyd0E0eU04WXVkQUIyRVVmTXZlQjk1N05ZbnZEZlBV?oc=5",
+      "summary": "30th EU-Gulf Cooperation Council ministerial meeting, 13 December 2026 &nbsp;&nbsp; Council, European Union",
+      "featured": false,
+      "confirmed": true,
+      "source": "European Council",
+      "kind": "diplomatic-event",
+      "lang": "en"
+    },
+    {
+      "id": "2ca34432868f2e63-evt",
+      "title": "Press briefing - Agriculture and Fisheries Council of 14 and 15 December 2026",
+      "date": "2026-12-15",
+      "end_date": "2026-12-15",
+      "location": "",
+      "organizer": "European Council",
+      "region": "EU",
+      "theme": "diplomacy",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNUnJHVDljeFpmcnhvSG1qb0RRd3dHMXVnWnY2b1ZMWm9aaGpJT2w3S01QcHVSTkxxRERkSDExcXhLMXd3WEF3djBfMVlXNkJZWFNXa2U5QXFGM29XeXdJaHRVSmF0WDNZSkxpUWhIOGZZbjBzdlk3Ulc3OHhaVXp3eTJWX19lc0JldEM2ZUdxQVlRazdZX1Zmd2JGZUx4eVpfbTlfc0YwcFIyZXR0Q1lfellsblZIYWNZVlZjQWpEN1ZTbzlHWmdTSTFpX1FVM3Vwbko3N09TSG5EWEk?oc=5",
+      "summary": "Press briefing - Agriculture and Fisheries Council of 14 and 15 December 2026 &nbsp;&nbsp; Council, European Union",
       "featured": false,
       "confirmed": true,
       "source": "European Council",
