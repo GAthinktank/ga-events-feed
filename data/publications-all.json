@@ -1,12 +1,12 @@
 {
   "meta": {
-    "generated_at": "2026-12-19T20:50:59.321245+00:00",
-    "duration_seconds": 81.973303,
+    "generated_at": "2026-12-19T23:43:07.714854+00:00",
+    "duration_seconds": 81.460169,
     "stats": {
-      "ok": 83,
-      "fail": 16,
-      "items_total": 2262,
-      "items_strict": 588,
+      "ok": 84,
+      "fail": 15,
+      "items_total": 2291,
+      "items_strict": 582,
       "events_detected": 0
     },
     "source_count": 99
@@ -52,19 +52,6 @@
       "via_gnews": true
     },
     {
-      "id": "2ce2af486c31e6d9",
-      "title": "UN Security Council condemns Israeli strike that killed 4 Nepali peacekeepers in Syria's Golan Heights",
-      "summary": "UN Security Council condemns Israeli strike that killed 4 Nepali peacekeepers in Syria's Golan Heights &nbsp;&nbsp; Anadolu Ajansı",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPZ3ZCNkI4OVYxcUo5NnRoYUQ5SDhpbU5pbmZ5clhnVXotc1dhUHA0VUhTZ3FmUkN1Q2p1WlNtWlVCNENkTlJnYVRuc1hWckwzOFROQzdzazJPY2JFZVY1VktVcFkxS3M2dV9aX2RvYmNKSzhCTTFWYzI5MnZISllhX3VWV0dPeGg1emxnMUwyNUJYR0d0NUozek9JUFUwSHdkb2Z3UmFqNHk2eDRHLVR6ZGludUkzR21oRDNvb1g0dG9hV2gxbzNUN0VUbkhhMEMzQmRLeE50OA?oc=5",
-      "date": "2026-12-19",
-      "source": "UN Security Council",
-      "source_type": "io",
-      "region": "Global",
-      "lang": "en",
-      "theme": null,
-      "via_gnews": true
-    },
-    {
       "id": "3cf4955af0fdfbd6",
       "title": "UN Security Council backs phased UNIFIL exit from Lebanon",
       "summary": "UN Security Council backs phased UNIFIL exit from Lebanon &nbsp;&nbsp; Reuters",
@@ -88,6 +75,19 @@
       "region": "Global",
       "lang": "en",
       "theme": null,
+      "via_gnews": true
+    },
+    {
+      "id": "e0617b4a5d82fa99",
+      "title": "Trump Administration Ends the Refugee Status of Somali Nationals",
+      "summary": "Trump Administration Ends the Refugee Status of Somali Nationals &nbsp;&nbsp; The White House (.gov)",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSnJEN3lJdmVNajFpWXg0YnZmaFRHWE5YVzdMaWpoRGhpbENoUnJJNlctaGF0TVBHR05SNHZhV0R1T3UwdGJpWHpaeDBKby1keWdLbDM0VTVIa2YwZGU0QjNZMmhiRU5YOU5PNktmei0xZXE5NzdkVjI2SGhvSHhUYzdBVlBwaGxNeE1VNldhM3VYeWgySWJjcWNEbnRpSm9UbTg0RVVEOHRrckdEelE?oc=5",
+      "date": "2026-12-19",
+      "source": "US White House",
+      "source_type": "gov",
+      "region": "US",
+      "lang": "en",
+      "theme": "development",
       "via_gnews": true
     },
     {
@@ -140,6 +140,45 @@
       "region": "RU",
       "lang": "en",
       "theme": "diplomacy",
+      "via_gnews": true
+    },
+    {
+      "id": "1299e1d92ae83321",
+      "title": "PM speaks with Prime Minister of Israel",
+      "summary": "PM speaks with Prime Minister of Israel &nbsp;&nbsp; Ministry of External Affairs",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZUN2WWREODJ6dlIxTXc0aGJqRkV1eG1LVGxUT196Ri1leF9JbDBPR2x3LTZwSzRFZEZZVkJ0VHpQdkZHWDl6VDl2V0tXaXBJQjM2dmNKYVVLcGhDNExFbTZpMllCdUNjcnpwM3E0Q2lyemZSUU9COTNjRk9ycl84Y0NUVWNZSWlsbUtZZWpnbzE?oc=5",
+      "date": "2026-12-19",
+      "source": "India — MEA",
+      "source_type": "gov",
+      "region": "IN",
+      "lang": "en",
+      "theme": null,
+      "via_gnews": true
+    },
+    {
+      "id": "1ccd03975064069d",
+      "title": "Newsroom",
+      "summary": "Newsroom &nbsp;&nbsp; OSCE Newsroom",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcjYwdVRNbTNhQlo2alJBYThnbkcxd0dVajVsZWpmQ0xNMXBiSV9jaTctbXRNSXBvLXRSbkp6bVB6ZnNBSm1zdDlXOFZJclExUDl4UmtOYkxxUHpXWjdCbTdzT2pTd1BRRXdCcDY2Z3dQeURybmsxNFdKbHktV0d3Qld6TEVteFcyZnN3S0N1RlZNQm45MmdBTWk2cERTblBUbjVUOXhB?oc=5",
+      "date": "2026-12-19",
+      "source": "OSCE",
+      "source_type": "io",
+      "region": "EU",
+      "lang": "en",
+      "theme": null,
+      "via_gnews": true
+    },
+    {
+      "id": "24ac34809cc15a0d",
+      "title": "Lebanon's Amal Movement rejects UN resolution on UNIFIL withdrawal",
+      "summary": "Lebanon's Amal Movement rejects UN resolution on UNIFIL withdrawal &nbsp;&nbsp; Anadolu Ajansı",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQY3NoSVdNdGtkemh6WkZaU0g4SHR0SFpWdmdEbHpqS1A3NWFnLUlqeE9RS3lMTEQyYTIxdUlIZmZpVFZVZF96TTVmVmlwbTlJZktjTHUzMWFFdU81Ml8yTkJYQnpTMHFlT0hpZGJiUXY4d0xOT2Z3bXlhMms1d1pRWnFzTGlpczZ1eEZVRHQ4QTA1djUyTlZNN0tYS3l0WjNqS3NzbnBEcEYxM0NfX2Jr?oc=5",
+      "date": "2026-12-19",
+      "source": "UN Security Council",
+      "source_type": "io",
+      "region": "Global",
+      "lang": "en",
+      "theme": null,
       "via_gnews": true
     },
     {
@@ -416,19 +455,6 @@
       "via_gnews": true
     },
     {
-      "id": "f5145109c3d650b8",
-      "title": "UN Security Council adopts resolution to proceed with withdrawal of Lebanon observer force",
-      "summary": "UN Security Council adopts resolution to proceed with withdrawal of Lebanon observer force &nbsp;&nbsp; The Times of Israel",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNLWNIdDBuOFNXbVJBRHJ6Q2dPdlctZlBuYUYtZThRcE5aQUNyNXBqbVlmNjBEa2NoTDFvdVhRN2VKdk4xY0l5SnNjRk9MSjRnQkVDRUZaWVhFY1hQdlVoVnJmVzJNYXFnYl8wTFFoakFGcmxGWG9zWTFaNkUwRkJIeHJpSnRSUWllelZmUWZwdDRkVTJ5YWZQMnZpMF9saHo1RG9kblB1NUZJN2k1V2ZqT19nSnVlRklnbjNiZVhYc1lzZTBEc09ta2RhV1FEUQ?oc=5",
-      "date": "2026-12-18",
-      "source": "UN Security Council",
-      "source_type": "io",
-      "region": "Global",
-      "lang": "en",
-      "theme": null,
-      "via_gnews": true
-    },
-    {
       "id": "f17ee96afb1f1efa",
       "title": "UN Security Council adopts resolution on gradual withdrawal of peacekeepers from Lebanon",
       "summary": "UN Security Council adopts resolution on gradual withdrawal of peacekeepers from Lebanon &nbsp;&nbsp; Middle East Eye",
@@ -494,6 +520,19 @@
       "via_gnews": false
     },
     {
+      "id": "1813d21511e36d8b",
+      "title": "This resolution provides clarity on the timeline for UNIFIL’s withdrawal: UK Explanation of Vote at the UN Security Council",
+      "summary": "This resolution provides clarity on the timeline for UNIFIL’s withdrawal: UK Explanation of Vote at the UN Security Council &nbsp;&nbsp; GOV.UK",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQMTY3Ty1HZTNzbmM5U1FvU1RvVHR3cnRKMzBpMFppbVZabVVmSlNCenRpQUswbXh4NFhFTXd2VTF1V2ZhUDktVDI1c1RjSk1RcFZ1U1F1cTZLMU1zWUJvdzhTRU1DSWFVell3M0JvT2RvU0hPRUREbUcxRHZxRGZQUUZyMEdJSEFUUkx1aklvQzVtVmcteUhranNCdjMtS3dhbGg1RUNlS1VYSGt1VXJTZ3hlSHNmLU44VnRpdFFvQXYwLVBFMDBfZTJpaHpEQkt1RlUxUnFfVlk5WGF2ZGYxMlFNT3RoM0ZjVUdwOV9tTlVRQQ?oc=5",
+      "date": "2026-12-18",
+      "source": "UN Security Council",
+      "source_type": "io",
+      "region": "Global",
+      "lang": "en",
+      "theme": null,
+      "via_gnews": true
+    },
+    {
       "id": "5674b6bf3241195d",
       "title": "The US-South Korean civil nuclear alliance",
       "summary": "The United States and South Korea can leverage a new strategic partnership to meet demand for nuclear energy around the world. The post The US-South Korean civil nuclear alliance appeared first on Atlantic Council .",
@@ -557,6 +596,19 @@
       "lang": "en",
       "theme": null,
       "via_gnews": false
+    },
+    {
+      "id": "f3d743ad9e92e138",
+      "title": "Strategy sets out solutions to homelessness and rough sleeping",
+      "summary": "Strategy sets out solutions to homelessness and rough sleeping &nbsp;&nbsp; Middlesbrough Council",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbVFIcTBoS1o5Nlc1R05VaFFDWnI1NXkwQ1hHQVJmSnRhdkVfdWgtUV9DYUJKOHFRZ0FiQWE5dU9FNjlKMkhCRl9HTFFBYlcwek9EYjNNY2dGaGlrZGs2YzRIWk1SMkRqUTJkcGRfWVhFYV9CdkptZ3N4aENLaE80eEVwOWFxOUdIR0NzZWhUMG5QUHE3czdublB3aXA5d1pOZ201V2pEVkM3bXRW?oc=5",
+      "date": "2026-12-18",
+      "source": "UK gov.uk announcements",
+      "source_type": "gov",
+      "region": "UK",
+      "lang": "en",
+      "theme": null,
+      "via_gnews": true
     },
     {
       "id": "da64639fd69267bf",
@@ -647,6 +699,19 @@
       "region": "IN",
       "lang": "en",
       "theme": "diplomacy",
+      "via_gnews": true
+    },
+    {
+      "id": "a1941305c1dfea8f",
+      "title": "Senior Adviser, Europe",
+      "summary": "Senior Adviser, Europe &nbsp;&nbsp; International Crisis Group",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE81M3VnamRGQzRXc2lIbU1yZjZtNV9tcjQzM2JubzdudjVQd0R6OUhVOUhETjB3SUJzWlVfUVJSTnIzNGJNbHkyN3hwNlVzRmpUQU9VcFZtTE1hRFlkUUstdFdn?oc=5",
+      "date": "2026-12-18",
+      "source": "International Crisis Group",
+      "source_type": "tt",
+      "region": "Global",
+      "lang": "en",
+      "theme": null,
       "via_gnews": true
     },
     {
@@ -1001,6 +1066,19 @@
       "via_gnews": true
     },
     {
+      "id": "ec1dd4de1876c136",
+      "title": "Lebanon peacekeepers to continue missions during 2027 drawdown: UN Security Council - Al-Monitor",
+      "summary": "Lebanon peacekeepers to continue missions during 2027 drawdown: UN Security Council &nbsp;&nbsp; Al-Monitor",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQnhrVS1jYlFhdkVkNGliM0NUV2tkdGJmYmhFb2ZmMm91MmROOU1NVkd6OXhST3pEcFdJOTFmSE1WcWFwaE14bnN4Y2dpUDhoUTFXSmpFSktKcFF5c2V3Z1FwS3J2Q0xJdmxOVnRNY05aVmRwSklyenpwbTJFZW5waldoNkhkWjRWckM0aHE0Y2lqTE9YMGVWeFJnbUYxVlZZdXgtdVpKR2V1eUR0ZzVEeXRObmJGZjVhTlctZHhrMUNJZw?oc=5",
+      "date": "2026-12-18",
+      "source": "UN Security Council",
+      "source_type": "io",
+      "region": "Global",
+      "lang": "en",
+      "theme": null,
+      "via_gnews": true
+    },
+    {
       "id": "a181520a626b3774",
       "title": "Lebanese president, premier welcome UN Security Council resolution on UNIFIL withdrawal",
       "summary": "Lebanese president, premier welcome UN Security Council resolution on UNIFIL withdrawal &nbsp;&nbsp; Anadolu Ajansı",
@@ -1053,14 +1131,14 @@
       "via_gnews": true
     },
     {
-      "id": "337d3374ca7c680e",
-      "title": "Interim UN chief floated if Guterres replacement not found by end of December",
-      "summary": "Interim UN chief floated if Guterres replacement not found by end of December &nbsp;&nbsp; The Jerusalem Post",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5nN2lqVzI0UGdZMGxzaFVONW9teU9EWFF3SzRXNnlUQmlYLXh2bFg2TDFVa1k1bGNTMjlTRWVEZVJIX0NtcXl0ZFJCTE9qbkNlTTFVdngxdFEwNG84aUV3?oc=5",
+      "id": "62b43c3f049a8464",
+      "title": "Indian Navy and United States Navy Sign Memorandum of Arrangement on Mutual Submarine Rescue Support and Cooperation",
+      "summary": "Indian Navy and United States Navy Sign Memorandum of Arrangement on Mutual Submarine Rescue Support and Cooperation &nbsp;&nbsp; Ministry of External Affairs",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNNnhnbmxMaE5nejliVTFIWWhya0pqdDRGeHBIMlQ4TUExaVB4Q252b2p3OG9iejl6Z0NpTzBWU2NHMUp5QUJuZEN3RC1xcVRlZjV1UzNTYlA0T3IxbkNFaTUxQnVDTmRpNlpKYVNmYUZENE5aMDQyY3UxUmtMTFBhOUc1VlNHdHFtcnlzZUxRakhiUVZPSGxOcjNyU1AxZ2VuY0hfUG9oZVFBUHk0eW01T1A2elM5N2p6V2h3NDloRVlTRUltSnhYdi1PVnhvQTJjMU5kdVE4OWcwX05mbTFJWlI0bjBncU5FTnIya0c1ZlFFa0VPdnV3?oc=5",
       "date": "2026-12-18",
-      "source": "UN Security Council",
-      "source_type": "io",
-      "region": "Global",
+      "source": "India — MEA",
+      "source_type": "gov",
+      "region": "IN",
       "lang": "en",
       "theme": null,
       "via_gnews": true
@@ -1116,19 +1194,6 @@
       "lang": "en",
       "theme": "security",
       "via_gnews": false
-    },
-    {
-      "id": "048a2e80f7cea54c",
-      "title": "Guterres urges continued UN reform as he presents final UN80 progress report",
-      "summary": "Guterres urges continued UN reform as he presents final UN80 progress report &nbsp;&nbsp; UN News",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA2NThVOVJBM2lad2s5Ql9sX051dk1KdjNxbk1NZFV5VVVRa2NRc1BQUHlvTU85UVdjdWE1TTFzRkZzdW5OSVRGdkdQdE5tTXl6bWM5cEJYOA?oc=5",
-      "date": "2026-12-18",
-      "source": "United Nations",
-      "source_type": "io",
-      "region": "Global",
-      "lang": "en",
-      "theme": null,
-      "via_gnews": true
     },
     {
       "id": "3c5883f1c559587e",
@@ -1311,6 +1376,19 @@
       "lang": "en",
       "theme": null,
       "via_gnews": false
+    },
+    {
+      "id": "c64167207c60f634",
+      "title": "Flood defence works progress as Exeter Place reopens ahead of Christmas",
+      "summary": "Flood defence works progress as Exeter Place reopens ahead of Christmas &nbsp;&nbsp; Derby City Council",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE10dGhSSXdGRUtWbjZ1NmIxTWRRSHFDRkUxTUYxOWV1Ml95cmlEYjF3OVFzNnVHUDdEMFlJVk4zUnl2NUdsUlY0cGsxNTZjWmFPeDcwUlJPd251Z09ZVm1PVDY5VHVYRTBCNnNtM2l5OEpwN041RFphQQ?oc=5",
+      "date": "2026-12-18",
+      "source": "UK gov.uk announcements",
+      "source_type": "gov",
+      "region": "UK",
+      "lang": "en",
+      "theme": "security",
+      "via_gnews": true
     },
     {
       "id": "30d0a3934f1b009f",
@@ -1820,6 +1898,19 @@
       "via_gnews": true
     },
     {
+      "id": "57867f505c2227ec",
+      "title": "What’s Going On in Cyberspace? What Recent Technology Failures Reveal About America’s Cyber and Digital Vulnerabilities",
+      "summary": "What’s Going On in Cyberspace? What Recent Technology Failures Reveal About America’s Cyber and Digital Vulnerabilities &nbsp;&nbsp; CSIS | Center for Strategic and International Studies",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQX0RPclluV2FXYkt0UWRlOXFxazJtdU9KTjh1MGYzcEZ5OEl2NEdXbjhBRTNrUk80amY4cExJWkFNMDhQb3Vvb3lsWGczTEVJcnVRLW9vdVV5ZTFxeUgwY2xLY0RXbUlRZ3gzb2d4c1NsRm9aTl9rWkdRTVBJbFVqaUpJc3FpTy0tbmZkSEFkLVhDbmMwR19MeEhtZHEtMENpQWdqY2hfdEN4Ymh0SERKSkRDeXJWSHc?oc=5",
+      "date": "2026-12-17",
+      "source": "CSIS",
+      "source_type": "tt",
+      "region": "US",
+      "lang": "en",
+      "theme": "technology",
+      "via_gnews": true
+    },
+    {
       "id": "b94ba149e7cc317e",
       "title": "What Development Makes Possible: 2026 in Review",
       "summary": "What Development Makes Possible: 2026 in Review &nbsp;&nbsp; World Bank Group",
@@ -2036,6 +2127,19 @@
       "source": "Finland — Government",
       "source_type": "gov",
       "region": "FI",
+      "lang": "en",
+      "theme": null,
+      "via_gnews": true
+    },
+    {
+      "id": "b104478043968e02",
+      "title": "Strategic priorities for DfT Official Statistics",
+      "summary": "Strategic priorities for DfT Official Statistics &nbsp;&nbsp; GOV.UK",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQko4UEFiWjhCeGhfQUh4RkdjX3JfSnVrTXRpbDltbEZTTUtBTVp0akJBNkV6ejZNdG1Cbm56UmtQQ3lia0dLQ2hCWUExaUtXQVJaQ21XWlFlaEREZ2Vnbm4tVU91NTNfaGNwNDRqdlFNTDhVU09PNmNCSVl4WHNlMW9ITHg2Qm9xUXVtQS1DcG9PTERGbWo5S05HN2hYSGFzcm1aeWVwTjQxT3VXb3EtQnV2LThaT25ZWWhDeXZGcDU2VkpEQVN6ZEtB?oc=5",
+      "date": "2026-12-17",
+      "source": "UK gov.uk announcements",
+      "source_type": "gov",
+      "region": "UK",
       "lang": "en",
       "theme": null,
       "via_gnews": true
@@ -2509,19 +2613,6 @@
       "via_gnews": false
     },
     {
-      "id": "7f8c12da8de98ffd",
-      "title": "From Commitment to Capability: AUKUS progress in 2026",
-      "summary": "From Commitment to Capability: AUKUS progress in 2026 &nbsp;&nbsp; GOV.UK",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQa3pxMjZSSlZuYUcxZUdZZjBwZHFqSWdqZHRZQy13YWE4UFhGQWtPRXl6MXRKdHJyOEpfN1VoR1FsXzVLanZsWkFNaWc5TkRyQVA4Y2pQbXd0LU9Fd0lzSlRudWRHaVFjRV91dlU0UVhockFSZ1I5ZDdmR016ZjlKTHE4YW9iclRlMjNUdlRYVU0?oc=5",
-      "date": "2026-12-17",
-      "source": "UK gov.uk announcements",
-      "source_type": "gov",
-      "region": "UK",
-      "lang": "en",
-      "theme": null,
-      "via_gnews": true
-    },
-    {
       "id": "28ff79aaaa5555c1",
       "title": "Form: International Visits Control Office documentation",
       "summary": "International Visits Control Office forms and documentation.",
@@ -2899,19 +2990,6 @@
       "via_gnews": true
     },
     {
-      "id": "2ead8d0d1d7bfea3",
-      "title": "Virtual simulation training for UK Armed Forces extended to 2030",
-      "summary": "Virtual simulation training for UK Armed Forces extended to 2030 &nbsp;&nbsp; GOV.UK",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNOFFySkZrakpoMG55N2RUNE13emtsM1JLMTJMWFhNbWI2ZDNWQmJXX0RwcEtWeWN6VlY0NVJBOEx2eU1TOWw3bHVCR2kxaV9pT2pqYWdYVU1pX0hubzFwS3ktSElWeDlrUTBQM09MY3F3dUxvNUJySFZBYzdkUUxyMnVodFZCLUtJaTNoVTBhNHRSYV9hRDQxRFRWMUE1LTZG?oc=5",
-      "date": "2026-12-16",
-      "source": "UK gov.uk announcements",
-      "source_type": "gov",
-      "region": "UK",
-      "lang": "en",
-      "theme": null,
-      "via_gnews": true
-    },
-    {
       "id": "0a266271cc6b951a",
       "title": "Ukraine: War and cold forced nearly 4 million to flee",
       "summary": "Ukraine: War and cold forced nearly 4 million to flee &nbsp;&nbsp; UN News",
@@ -2990,19 +3068,6 @@
       "via_gnews": true
     },
     {
-      "id": "e6848f4f2d081826",
-      "title": "The hidden crisis - Sexual violence crimes along African-European migration routes",
-      "summary": "The hidden crisis - Sexual violence crimes along African-European migration routes &nbsp;&nbsp; DIIS",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaXRKVXRuVDY2cDVOTE0wMnJmME5PaGF0dWd6czRrNjIwVEswTTdwQ1FyLTBFOXh1V25CcjV4M3NyX3EyN1gtdm1EazRTV2tTa3l6WWZLLWtqWktlZzhwd2RSWGliQVphM0MyQ3Y3R0lzUnROc0tFNnota3RoVTBLQUQwMUpZUzQ?oc=5",
-      "date": "2026-12-16",
-      "source": "DIIS (DK)",
-      "source_type": "tt",
-      "region": "DK",
-      "lang": "en",
-      "theme": null,
-      "via_gnews": true
-    },
-    {
       "id": "3cb40f3b2cd3006c",
       "title": "The deportation tracking problem",
       "summary": "The deportation tracking problem &nbsp;&nbsp; Brookings",
@@ -3037,19 +3102,6 @@
       "source": "Valdai Club",
       "source_type": "tt",
       "region": "RU",
-      "lang": "en",
-      "theme": null,
-      "via_gnews": true
-    },
-    {
-      "id": "20f5aaeca2a82023",
-      "title": "Terms of reference: Review into the equal pay rules of procedure and independent panel of experts",
-      "summary": "Terms of reference: Review into the equal pay rules of procedure and independent panel of experts &nbsp;&nbsp; GOV.UK",
-      "link": "https://news.google.com/rss/articles/CBMizgJBVV95cUxPUWRyWnJ1YTU3SUpUWXpWbjk1LXJtVjFZVDA4TWxhMFU5MWJWSFNzSjZxdllRQmNfVTV0VkpWNmdHUWg5Y2JLYlQ0anplajBRX2NINGZTNmVzQ0JscHcyb2hmU1dUZmRtVzlrWm83ZUFaTW1NTUJXbDAzQzZCeWQyMjhBbE41b3pnRjlVd2diTFVGdWVhOE5vWTJySlFqN0pXenowNE5kTUlGVTQ5TTB6VFEwWUM5RVo1Y2VqMnJrRURVZ1N0bGRwNFlfd1lEVWxlbkxZT3hPWkhkaFBSbGtrRktTMjZJUVpsWUlEcWtFYjBHeEFPX1BJX2dKNHpwel9icXNRTzA1bHVMX1BVQnl5TDA1TUljbmxwNUxQQXctTEx3YUkxZ0lfcDdoT3dLQXNNVm9tVDZaTGV6cWoyX3F3R1o4Ry1ZUk9YQm5kQkln?oc=5",
-      "date": "2026-12-16",
-      "source": "UK gov.uk announcements",
-      "source_type": "gov",
-      "region": "UK",
       "lang": "en",
       "theme": null,
       "via_gnews": true
@@ -3302,6 +3354,19 @@
       "via_gnews": false
     },
     {
+      "id": "e356ba000f6c0705",
+      "title": "Maintenance of International Peace and Security - Security Council, 10300th meeting",
+      "summary": "Maintenance of International Peace and Security - Security Council, 10300th meeting &nbsp;&nbsp; UN Web TV",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1tSGFtSjdSQTBKc0ZqX2UwLXhuNVlzMHlnbjc2VGNTMm5iZ2dUU1NFR3BWdXJHMUdvUGNXWkpKTnczT1ljSTRiUmhjSG1tSzNGMTlpSXRvVQ?oc=5",
+      "date": "2026-12-16",
+      "source": "United Nations",
+      "source_type": "io",
+      "region": "Global",
+      "lang": "en",
+      "theme": null,
+      "via_gnews": true
+    },
+    {
       "id": "82b1c19f7c0a71ea",
       "title": "Lavrov stated that positions of Russia and US on Ukraine are drawing closer, and criticized Europe",
       "summary": "Lavrov stated that positions of Russia and US on Ukraine are drawing closer, and criticized Europe &nbsp;&nbsp; Цензор.НЕТ",
@@ -3523,6 +3588,19 @@
       "via_gnews": true
     },
     {
+      "id": "6a0e72c66803e6d6",
+      "title": "Fishing opportunities for 2027 in EU and non-EU waters: Council reaches agreement",
+      "summary": "Fishing opportunities for 2027 in EU and non-EU waters: Council reaches agreement &nbsp;&nbsp; Council, European Union",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNOHZEV0FTNE55UE9aNmlyRmlJRTBhZzNqR0RlLWZ3RmhIQjhEaHJwVEdjMGU5OUZDTjMwWFhBa24tbzB3Ym1FMnhXNUp5YXpseUgwZG5JSmZlSWFlWnZOZGxNUjkwZ2UtVDVBeGFKUnlJbE44OC03QkNlaHVmSHBma3lieS1sd0tlTy16eUR0NVhVQk1HbFh5ektoa192NG9hT0NKUWx0TFEydmpvZXFlMUt5NFRZSnVNNHE4NHlDZVF1X2pGbnA2eWRjTE1mSmNqYUhqQTB4ckN5T3F3YzlzZVNn?oc=5",
+      "date": "2026-12-16",
+      "source": "European Council",
+      "source_type": "gov",
+      "region": "EU",
+      "lang": "en",
+      "theme": null,
+      "via_gnews": true
+    },
+    {
       "id": "aeb76bf283d88972",
       "title": "First Thing: Lavrov photo op and Ukraine snub overshadow Trump’s G20 summit",
       "summary": "First Thing: Lavrov photo op and Ukraine snub overshadow Trump’s G20 summit &nbsp;&nbsp; The Guardian",
@@ -3557,19 +3635,6 @@
       "source": "European Council",
       "source_type": "gov",
       "region": "EU",
-      "lang": "en",
-      "theme": null,
-      "via_gnews": true
-    },
-    {
-      "id": "505ebfe142846db1",
-      "title": "Equal pay: Independent review into the rules of procedure and independent panel of experts",
-      "summary": "Equal pay: Independent review into the rules of procedure and independent panel of experts &nbsp;&nbsp; GOV.UK",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQeHZTRlZBelV4ejVGeks0cTk2c2FXWG1McC1qNHFWeS1oRnh2YWMzaXpQX01DNHRIRTYyeDdteEZHcEJtRW9FS3RjVklBTmNEdktPaWNRRmg1cE9kc1F3LWkzNkJxc08yNFRJZ25BT0I5NFhXTHd0aUt5T3VaVWJrcHhrSmE2cEhVZ29XdEpsbUlONXZBMFo5VGNzdVMxN2NPT2t1ekx5Y0dVN0Q0cE1pZV9sdTVNdzNoOHJrb0xCdUZVSVlzcHczTG0wUHk?oc=5",
-      "date": "2026-12-16",
-      "source": "UK gov.uk announcements",
-      "source_type": "gov",
-      "region": "UK",
       "lang": "en",
       "theme": null,
       "via_gnews": true
@@ -4446,19 +4511,6 @@
       "via_gnews": true
     },
     {
-      "id": "4204a1798ab12efd",
-      "title": "Customer Support Specialist - Agtech / Tecnología Agrícola (Buenos Aires) en Buenos Aires",
-      "summary": "Customer Support Specialist - Agtech / Tecnología Agrícola (Buenos Aires) en Buenos Aires &nbsp;&nbsp; empleo.cari.com.ar",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMmVIdHpxSVdPU3ZUcVgyMVpQanZ4SDlWTDEtaHlSeU44NlltMlIzc1MzZGQ4bkdsR3RwX1lzaUtXM0ZzWnVreF9aNTNPVnBlNE9hYnZHbGdjeG04YWZpbms3aUY4Yk9kRzNGcDA2ei1mNnNHeGJqaEtSaVVYYnFaNXZVRUZvQ1NLSWdLRktMT1ZqelQ0allVSmdOZGVRWWx3Sndmb2JPNDh6X3FyNUduU1ZvVkx4amRUa2lWS2VBS040NEE?oc=5",
-      "date": "2026-12-15",
-      "source": "CARI Argentina",
-      "source_type": "tt",
-      "region": "LatAm",
-      "lang": "es",
-      "theme": null,
-      "via_gnews": true
-    },
-    {
       "id": "5c0ab8b8c8356a6f",
       "title": "Council reaffirms importance of EU’s maritime security strategy",
       "summary": "Council reaffirms importance of EU’s maritime security strategy &nbsp;&nbsp; Council, European Union",
@@ -4480,6 +4532,19 @@
       "source": "Finland — Government",
       "source_type": "gov",
       "region": "FI",
+      "lang": "en",
+      "theme": null,
+      "via_gnews": true
+    },
+    {
+      "id": "28917531d68613f2",
+      "title": "China’s global ambitions and the future of the international order",
+      "summary": "China’s global ambitions and the future of the international order &nbsp;&nbsp; Brookings",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWENxeGx4YkcxUVg1X3J3Nm1QWjVLMi1BaURXd0d6dWhlT1pwXzdSV1NZX1JVbHlXSFh3MU9Zdnh5bnpYZ0dZUkFxa2I5ZjNVUWNtcXh5Z21hVElBVVNSbi00YjAzR3ViU2cxUENnNEpGZnRKOVlScVhQbGJYLUVXa0xwbU4yRjREakROXzBLam9GUUlIdElKZEtDdFhqZHMw?oc=5",
+      "date": "2026-12-15",
+      "source": "Brookings",
+      "source_type": "tt",
+      "region": "CN",
       "lang": "en",
       "theme": null,
       "via_gnews": true
@@ -4511,32 +4576,6 @@
       "via_gnews": true
     },
     {
-      "id": "e308e0095e58d08c",
-      "title": "African Union says South Africa’s absence hurts G20 bloc",
-      "summary": "African Union says South Africa’s absence hurts G20 bloc &nbsp;&nbsp; Al Jazeera",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSHU4NlBlTTVEZWlNUVU0dWZVSTJkWjU4cjJNMXZOYlQyZEY2N29MRmZfeWJ0dzBUMFZTdDdPWkhvNXFJWUxrSnJWdVQyM01tNEJkUXE0LTFtbV9ycDJIWW04YWxVcDVkNnhGT3hpbGlMeXdBVFc4cVIxblVoWEMxYkZKWUtaamlfTzc5YVptelNqWi1LdE5fQ3NyWmVkeDZhOFZzNzVsSHh5YzjSAbABQVVfeXFMUGJITVNOdzhtdHN6RGxVN0JKSExwNlRzWUJ6NEFUTU9oSndkSHR6dGRrcXVXMlBnR2U4azZRVFozLVJfSklzYS00YVdVWUo5SW1HMkRXV190RXBoMGNPX1JaNmN0OUZNa1A0V2l4ZlNSU2JYSHVuMWFWZkw5VHBvUndBa0s0QzlRRUtma29BdlFBRW5oRG1KZF9UcVByd1d2amVNLWVROTVLWndRczVkejk?oc=5",
-      "date": "2026-12-15",
-      "source": "African Union",
-      "source_type": "io",
-      "region": "Africa",
-      "lang": "en",
-      "theme": null,
-      "via_gnews": true
-    },
-    {
-      "id": "d231687688e4b0a6",
-      "title": "African Union 'regrets' South Africa G20 absence in Miami",
-      "summary": "African Union 'regrets' South Africa G20 absence in Miami &nbsp;&nbsp; eNCA",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOd1dpTEE4Q0JUSUVObW9kbzRNc3VxcnB4cjc3VGpnT0ZXa0ZraXMtVjhiUHFzaFJ4Nll4cHZwMXBlZk1TT3AyOGhuY1pnTUkwbDJveEJXczczamRmN1BidDQ0YVlBc2I1TWU5WVBlbnZvbkY2TWlIazVFaFo4Q2x3SVhPMnZXVmpZT2RtMEprWnpDcUxr?oc=5",
-      "date": "2026-12-15",
-      "source": "African Union",
-      "source_type": "io",
-      "region": "Africa",
-      "lang": "en",
-      "theme": null,
-      "via_gnews": true
-    },
-    {
       "id": "a161fdac40bb2711",
       "title": "AUC Chairperson received by President Donald J. Trump at the G20 Leaders’ Summit",
       "summary": "AUC Chairperson received by President Donald J. Trump at the G20 Leaders’ Summit &nbsp;&nbsp; African Union",
@@ -4547,6 +4586,19 @@
       "region": "Africa",
       "lang": "en",
       "theme": "diplomacy",
+      "via_gnews": true
+    },
+    {
+      "id": "745adcc3716dd518",
+      "title": "ACMD review of cannabis based products for medicinal use in humans",
+      "summary": "ACMD review of cannabis based products for medicinal use in humans &nbsp;&nbsp; GOV.UK",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaEw0RWU3ZmhNMS1LWFlkdGdvNmZSX3gtRlA1aDhmT2FyYjh5ZFpiUk5jcEdBVmVjQU5CYWNVa0gtS3NOYS1ZOGdYcTNJUjkzNU8wVllWT1VhcDZZbjJEUFFZcmdzUU4wUEhuSEZmOWVvZFUwX045WXk3RDI5Q2FRQURXRWdNY3dFVEo4UVpkR2FZcklEbGpuRVlHeWZ0cTJvRl9MMnd4bENhR0I1VWc?oc=5",
+      "date": "2026-12-15",
+      "source": "UK gov.uk announcements",
+      "source_type": "gov",
+      "region": "UK",
+      "lang": "en",
+      "theme": null,
       "via_gnews": true
     },
     {
@@ -4862,19 +4914,6 @@
       "via_gnews": true
     },
     {
-      "id": "65b440dfb42098f4",
-      "title": "Statement by MoS, Shri Pabitra Margherita at the Global Parliamentary Initiative in support of Palestine at Cairo, Egypt",
-      "summary": "Statement by MoS, Shri Pabitra Margherita at the Global Parliamentary Initiative in support of Palestine at Cairo, Egypt &nbsp;&nbsp; Ministry of External Affairs",
-      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPUzlIcFlTX1VxTkNjQlIxWmdUM193NzVHSWJKZklCcWdrWkZ3dERpQjJsNUViZEpEVkRfOXZ2dkExNU5ROTYtNkszd1FQRk9EMWEtWG1oX0pGdlAybHVzdk5qclk0Rms4cmVJT2I2RHRrUHh4QU14dk8yODItaTBkNW5TUUZveGN0QWNCbGw3RjJuOU1sVEpUNkQ2NXFEeG8zaVJMMDVDUDd0bnZpY2N3SG5FeHBZenQyWFJKcEViV3YwOGFzVWZDVVJCUFpkcE15cENWYTRPdFFwLVVzRXM1MEpwMzcyTXp0V05QTDQxU3JuMnQ5VWpSNzJaUnByRTlP?oc=5",
-      "date": "2026-12-14",
-      "source": "India — MEA",
-      "source_type": "gov",
-      "region": "IN",
-      "lang": "en",
-      "theme": null,
-      "via_gnews": true
-    },
-    {
       "id": "ff1daab774285406",
       "title": "Short-Form Video Editor (Argentina)",
       "summary": "Short-Form Video Editor (Argentina) &nbsp;&nbsp; empleo.cari.com.ar",
@@ -5005,6 +5044,19 @@
       "via_gnews": true
     },
     {
+      "id": "8d61b2f723b5fc98",
+      "title": "Reports of the OSCE Special Monitoring Mission to Ukraine (closed) - Organization for Security and Co-operation in Europe",
+      "summary": "Reports of the OSCE Special Monitoring Mission to Ukraine (closed) &nbsp;&nbsp; Organization for Security and Co-operation in Europe",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA3YV8wbTNpMk5OVUNLUlh5SzVDNUJDbDEzaWotMXhDVFFHTkIyTlZRN0hOaE5pMDFwbFRaR2JqR2EwQklFUzFiY2NFTWJWaGtmOUlFT1d6RFY0Q1BtVEs4M1QxenUzU2c?oc=5",
+      "date": "2026-12-14",
+      "source": "OSCE",
+      "source_type": "io",
+      "region": "EU",
+      "lang": "en",
+      "theme": null,
+      "via_gnews": true
+    },
+    {
       "id": "80eab8781e1f0c1b",
       "title": "Radosław Sikorski: Russia may ‘take a decade’ to end its war on Ukraine",
       "summary": "Radosław Sikorski: Russia may ‘take a decade’ to end its war on Ukraine &nbsp;&nbsp; Chatham House",
@@ -5122,19 +5174,6 @@
       "via_gnews": false
     },
     {
-      "id": "47efad7e83caf4ec",
-      "title": "Memorandum of Understanding Between The Government of the United States of America and the Government of the Argentine Republic Regarding the Technology Prosperity Deal",
-      "summary": "Memorandum of Understanding Between The Government of the United States of America and the Government of the Argentine Republic Regarding the Technology Prosperity Deal &nbsp;&nbsp; The White House (.gov)",
-      "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPalM1WHFNeFVFQ0JXRXh1T25VVE9vTnJBVUtSYWdCUVZJVnNpZ0g4QWJRUFd6NmJjRDZndUJ3UWxSdEhiSG5ZeEx4NXB0TVB5OE9uXzRvNWNBeG9UaWMtejZDZ2ZkcWEyR2hZcHkyVi1FVVdOTGV6RlpaV09DZi1uYjZhMk8zQnhHamlJTDJZMXBQY01JSXM3VGhMMGJkUU9iQ1kzV2x2c3NaaXNibkZpOGlpUVVJLWs1TG1oZFNJTUZDZUw2d2hBOE8zbnVwYmZFQk43NF9VeUtzcWdrc3hFb2dCUHAtcUJITEUxR1pLQk9TUnZCOEtHR2JZb3JTVWtqd2R6dTFXWGRjeUFvbV9vWWRHTWhhcjVsNW40Nk5hX2w1dEhOWnMxUGJVQ2RyUzZBT1QxVkh3ZnM?oc=5",
-      "date": "2026-12-14",
-      "source": "US White House",
-      "source_type": "gov",
-      "region": "US",
-      "lang": "en",
-      "theme": null,
-      "via_gnews": true
-    },
-    {
       "id": "6d4dbeb0bfb5b60d",
       "title": "Jones, Kyle",
       "summary": "Jones, Kyle &nbsp;&nbsp; Criminal Cases Review Commission",
@@ -5143,19 +5182,6 @@
       "source": "UK gov.uk announcements",
       "source_type": "gov",
       "region": "UK",
-      "lang": "en",
-      "theme": null,
-      "via_gnews": true
-    },
-    {
-      "id": "f5fb277ba1fe27d0",
-      "title": "Joint read-out from President António Costa and President Ursula von der Leyen following their meeting with President Xi Jinping, Miami, 13 December 2026",
-      "summary": "Joint read-out from President António Costa and President Ursula von der Leyen following their meeting with President Xi Jinping, Miami, 13 December 2026 &nbsp;&nbsp; Council, European Union",
-      "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxOWUU2Z09OaVd4bmE5SC00LUVGVThLbW1ZZHpvNHhaQUF0OXBYT1pVU09scmdXUXlUSGFFMjk3U2dyYVJSVF96NzdVOFB4dVlUUVlnVm5RcVJKalcwaHNyUFR1azJsMWZjd3RHTWFVcXhkSUR6YW9UOU1GUVBfWVlHTGdUN1dHNUFiMm1BOExadXplc3JFd0R6M2ZUYzhjVmJaNl9VYmhWYXNfQ0hDYkFJU3B4NVh4OXNjTy1ib1dDVzlycjF5ei1TRHcyelZVRmluRW9lakx2U0RGR0xvRU1qdEdZSEZEZUFrYTEwOHJOajFJakx2eXJoVnBVaTZOYUhoRC1DMThteWthaE9wX1YzNGZlczhoQUt3eWJXVWt4YVhOU1IxbVlDTXVYV1otRHRBWkl6Tnp6VHNXem9vd29Xaw?oc=5",
-      "date": "2026-12-14",
-      "source": "European Council",
-      "source_type": "gov",
-      "region": "EU",
       "lang": "en",
       "theme": null,
       "via_gnews": true
@@ -5187,14 +5213,14 @@
       "via_gnews": true
     },
     {
-      "id": "b5d1952b4753c664",
-      "title": "Israel’s new government: Caught between the need for change and a survival battle",
-      "summary": "Israel’s new government: Caught between the need for change and a survival battle &nbsp;&nbsp; Chatham House",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPY3J1NFJsYjlyZGJNdnJaY0gxdi1SaTFYZTZpSl9abGRJUUJqMElVR3FlWFA0OHRaQkIxMjZINlZ5emJiTEdkbmdHcEFPS25ySkpOT1VqQkh2VTNRMDhqN3VGd3pNOWZSTHZuNmtjb0pFT1p5T3FuZVNKV2RHZnVEcmUxbVlnck9ZT0dTWW0yS1FKNHFzUHRaT3MzdnMzNnJkekNBMGw0MzNJZw?oc=5",
+      "id": "f9c4ad6006abafc7",
+      "title": "India 2036: the hype, the hubris and the hard work ahead",
+      "summary": "India 2036: the hype, the hubris and the hard work ahead &nbsp;&nbsp; Lowy Institute",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQeHhHQTFPemxEZlBTMkxSdUJWWUxMSE9RQXBzbGhLcGlGN3dXbm1NU0xYX0x6V3JQbm52cnNickFnQXVYQ3N5WGRnSjM2eEQ0MTJWc09aU2Ywc1FMYTJBWl9jYjdzWDQtLWppNkZnV3U3eHl6bWZQVFZNMWpnSi1MQ0RYWFZpMVlRTXRyak5PVU5xRWFRWWFWc2h1c3hTQnZjSUE?oc=5",
       "date": "2026-12-14",
-      "source": "Chatham House",
+      "source": "Lowy Institute (AU)",
       "source_type": "tt",
-      "region": "UK",
+      "region": "IN",
       "lang": "en",
       "theme": null,
       "via_gnews": true
@@ -5421,19 +5447,6 @@
       "via_gnews": true
     },
     {
-      "id": "7ee01f86f3c5a622",
-      "title": "‘More than a seat at the table’: Young people push for influence at first UN Youth Townhall",
-      "summary": "‘More than a seat at the table’: Young people push for influence at first UN Youth Townhall &nbsp;&nbsp; UN News",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA4WkF3dlNYMHFLR1ZxcXZGSkdWckR6alh4VnROTUNYdmRETXdFMTQzVWRSbGNpM2FUcmxZbXZUVW5JU2Zud2xNZ2RXOTNtUUZvZlpYVE5wMA?oc=5",
-      "date": "2026-12-13",
-      "source": "United Nations",
-      "source_type": "io",
-      "region": "Global",
-      "lang": "en",
-      "theme": null,
-      "via_gnews": true
-    },
-    {
       "id": "eb2f6f6d499b5d5e",
       "title": "Transcript of Special Briefing by MEA on the visit of PM to Canada (December 13, 2026)",
       "summary": "Transcript of Special Briefing by MEA on the visit of PM to Canada (December 13, 2026) &nbsp;&nbsp; Ministry of External Affairs",
@@ -5457,19 +5470,6 @@
       "region": "Global",
       "lang": "en",
       "theme": "diplomacy",
-      "via_gnews": true
-    },
-    {
-      "id": "c56df94f59085e4d",
-      "title": "Prime Minister’s Visit to Canada (December 11–12, 2026)",
-      "summary": "Prime Minister’s Visit to Canada (December 11–12, 2026) &nbsp;&nbsp; Ministry of External Affairs",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOUtsaFdlckFydW9falhIR2htTi0xRGZncldYeERlLVpvMWZkTkNMRnNvTHZTSDBHeE9DVTRqUTJ3ZVJMRlBjcWZtamZxLU1Od1RUQ2M4MmRuT2FidEUxLUFCQUw0SkRSTkxSRklvRlJiUHVNdUUyYkpROWg1WUg4YThLcDBsS0ZDeUtOcS1RcjJQejNyaGRpUVpuUi1QWlE?oc=5",
-      "date": "2026-12-13",
-      "source": "India — MEA",
-      "source_type": "gov",
-      "region": "IN",
-      "lang": "en",
-      "theme": null,
       "via_gnews": true
     },
     {
@@ -5746,32 +5746,6 @@
       "via_gnews": true
     },
     {
-      "id": "e1fbbf4fed704198",
-      "title": "English Translation of Prime Minister’s address to the Indian community in Canada (December 11, 2026)",
-      "summary": "English Translation of Prime Minister’s address to the Indian community in Canada (December 11, 2026) &nbsp;&nbsp; Ministry of External Affairs",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNUTByQ1d3Y2tCYkJ0TlBDenFGZjVFT1N3bnpZY2JvYVl4ZzE5UjBlbEhfNE82RldSMEFPcGxyMTJwaFBLZ3lRS0NfVFN4bExON0lLcW5ZcXBFb3luLWM5NTRRZzRQS1FTTU93ajRCckpnVnRyMzAxZ0RVTE9HVVNMZmtpTTM5a09BRTFxUkVnMXhxQkd5TFlEWGsxeFVVbkVueGltUXFJVzVaY0VqQUV6MzJtTVF1Q1JfM2dVelhHdXVzMllOQjRDQ1JuTTcwbUpXSVN5cGZjRzZ1dXFaWUt4V2VBRWk?oc=5",
-      "date": "2026-12-11",
-      "source": "India — MEA",
-      "source_type": "gov",
-      "region": "IN",
-      "lang": "en",
-      "theme": null,
-      "via_gnews": true
-    },
-    {
-      "id": "1c239770c936b450",
-      "title": "English Translation of Prime Minister’s Press Statement during the Joint Press Statement with the Prime Minister of the Czech Republic (December 10, 2026)",
-      "summary": "English Translation of Prime Minister’s Press Statement during the Joint Press Statement with the Prime Minister of the Czech Republic (December 10, 2026) &nbsp;&nbsp; Ministry of External Affairs",
-      "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQZHlDUnJ0VWIwNEQxNlhvY2Y3bHc4QWRaQ2VZYWZmajRabDViMEc0cUtJMTZoUkZPemJhSExZcXhXUVJtQXpndV9sX01hM0pOYVNpNVJxTGdKSUhMZTI3ZDBFOUtQLWhaYm4zb1g5M3dzTGNvcTZVNDJLQm9xVUdhT1pIRV83TlA4NVI4V0R0Ymt5SmpMeGNnN1ItQVJTUFRPMW40al9UQnJwMjdMaFBwdnNPeEV5ZUN0cVdPMEJqTGNUNV9uSTJKaXRKeWt6SHFsUUpRMUphd1VKYWM2YU9xeFpaYU1Zam1CYWlhNU01VVJ4RklSVzZSOVVUWTdWbEpLNGVTOEVhOWx5SnF0X3hlalpXTDRfS295c3dZeFRGc3MtZ0xkR3lWaWVHdw?oc=5",
-      "date": "2026-12-11",
-      "source": "India — MEA",
-      "source_type": "gov",
-      "region": "IN",
-      "lang": "en",
-      "theme": null,
-      "via_gnews": true
-    },
-    {
       "id": "488449b0958f2684",
       "title": "Ebba Busch receives Jordan’s Minister of Foreign Affairs",
       "summary": "Ebba Busch receives Jordan’s Minister of Foreign Affairs &nbsp;&nbsp; Government.se",
@@ -5850,23 +5824,10 @@
       "via_gnews": false
     },
     {
-      "id": "c844e4ee2dd7a74b",
-      "title": "What the G20 Meeting in Miami Means for the Future of Global Governance",
-      "summary": "What the G20 Meeting in Miami Means for the Future of Global Governance &nbsp;&nbsp; Council on Foreign Relations",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbWlJUV9lMVJkeHpZWk56bWNPdGM2bG9GbTJvWXF0OHNPXzBpM0tub0ZUQkw0TEpRNUZoQW5xbFk2WXVaSGRwMUpBMEdQTHlnY25UdTJYYnFBdkxDMzJWYXhEaUlMb00tVlhERmt6VDFNOTJwdVEyY24tWjNmZDZ2ODk4QUgyRW4tMjRLb0ZEU1JPQUM5R3RhOWhfdS1FcUhxaGc?oc=5",
-      "date": "2026-12-10",
-      "source": "Council on Foreign Relations",
-      "source_type": "tt",
-      "region": "US",
-      "lang": "en",
-      "theme": null,
-      "via_gnews": true
-    },
-    {
-      "id": "5dad5432d831a725",
-      "title": "US foreign policy after Trump",
-      "summary": "US foreign policy after Trump &nbsp;&nbsp; Chatham House",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE92b1NJZTdVdUJha3I3UXA2OGZPMV9FbndFczFfclZlR2F3VEhoZ3V0bmNxWWdiUFMxVDI0MGJNNUhHSF9sWHRlZzVKTXdjdnRjZ3ZjNEFrMkJHU0l2QXpDdU9QRGE4NDdKSVp2VmhRTm41dUxm?oc=5",
+      "id": "d2c2d62a0aeb44d1",
+      "title": "US foreign policy after Trump | Report summary",
+      "summary": "US foreign policy after Trump | Report summary &nbsp;&nbsp; Chatham House",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVEk3TWp4S2VKUnJEanJCM2N2ZVU1TmFQRmpaOGxHRGpUME45TFdWdjBfa0hicE5YakwxSW1SNHNIUGd5MC0yMnUyaXA0VXZsdFIteFdnc3dkbFFaaFRSOURhbkNycnBfUjdqNDdweGVXSDZmY3NGLVRvSlA2bUVUY2xUUjV6VHRM?oc=5",
       "date": "2026-12-10",
       "source": "Chatham House",
       "source_type": "tt",
@@ -5938,6 +5899,19 @@
       "region": "SE",
       "lang": "en",
       "theme": "security",
+      "via_gnews": true
+    },
+    {
+      "id": "dc8fa850d32a8f7a",
+      "title": "Security Council ISIL (Da’esh) and Al-Qaida Sanctions Committee Amends Thirteen Entries on Its Sanctions List",
+      "summary": "Security Council ISIL (Da’esh) and Al-Qaida Sanctions Committee Amends Thirteen Entries on Its Sanctions List &nbsp;&nbsp; UN Meetings Coverage and Press Releases",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBILXF2OFQ1eF9BVVBJSzFFVTh6VXAwZzNaMy1LcVNqYW84ZURXZUtCRk1tc0ZzV2VueTFjbHNELUpFUmw4akhEZmVoNndiTUt1Qk9kWENubw?oc=5",
+      "date": "2026-12-10",
+      "source": "United Nations",
+      "source_type": "io",
+      "region": "Global",
+      "lang": "en",
+      "theme": "economy",
       "via_gnews": true
     },
     {
@@ -6110,19 +6084,6 @@
       "via_gnews": true
     },
     {
-      "id": "744349b34840e9d6",
-      "title": "Op-Ed by OSCE Mission to BiH Head, Rick Holtzapple: Combating corruption, building trust: Bosnia and Herzegovina deserves both",
-      "summary": "Op-Ed by OSCE Mission to BiH Head, Rick Holtzapple: Combating corruption, building trust: Bosnia and Herzegovina deserves both &nbsp;&nbsp; OSCE Mission to Bosnia and Herzegovina",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE83MUNDdWppcHNXckh1U0R1ZFlrLWNzZ2owTlZmTkNCMU9hN1FHRGpGVS1UYzJ2QUllSXl5U3pJeGstOV9ITjJ0c2lrVEVsc1dpbS04MndfMGV2MjE3VnBZMHFEdEtzU3FYbE0ybm9BSEM?oc=5",
-      "date": "2026-12-09",
-      "source": "OSCE",
-      "source_type": "io",
-      "region": "EU",
-      "lang": "en",
-      "theme": null,
-      "via_gnews": true
-    },
-    {
       "id": "018ca3a1b83620a7",
       "title": "OSCE Mission presents policy paper on Media and Information Literacy in Kosovo, calls for its integration into new curricula",
       "summary": "OSCE Mission presents policy paper on Media and Information Literacy in Kosovo, calls for its integration into new curricula &nbsp;&nbsp; OSCE Mission in Kosovo",
@@ -6225,19 +6186,6 @@
       "lang": "en",
       "theme": null,
       "via_gnews": false
-    },
-    {
-      "id": "a5b56ef06e4679ae",
-      "title": "Statement by Egypt",
-      "summary": "Statement by Egypt &nbsp;&nbsp; OSCE Resources Hub",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5nalA0UmkxLWdUemhZWGVIQnVyMGw1ekR2bDlYMHhnMjZqWXdWcEVhZWNrR1V1S1FuTVBHakxJUW12dlU0TnlVMkFPNlZMc1RBekpwQ2N1MURqSWlsRmc?oc=5",
-      "date": "2026-12-08",
-      "source": "OSCE",
-      "source_type": "io",
-      "region": "EU",
-      "lang": "en",
-      "theme": null,
-      "via_gnews": true
     },
     {
       "id": "451d45315e1d0bf4",
@@ -6419,6 +6367,19 @@
       "region": "US",
       "lang": "en",
       "theme": "technology",
+      "via_gnews": true
+    },
+    {
+      "id": "0dbb3d1f651fe64b",
+      "title": "Visit of Prime Minister to the Czech Republic, Canada, the United States of America and Belgium (10-17 December 2026)",
+      "summary": "Visit of Prime Minister to the Czech Republic, Canada, the United States of America and Belgium (10-17 December 2026) &nbsp;&nbsp; Ministry of External Affairs",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOeWdQb1dPdnRRdHlrMzZEUWF3U1V4bTFrdGFwN0JNenlldG9tVXVvai03N1l3V00yYXNaclZCRjZlcUl3UXFqR2ZBelM2cWZtOWgzSGJuLU96bnd2bHZNRHpxMlR4bGtMOTM2RllFbGhVNjlpOElJUy0yN0RVQjdzME52bmM1bTh0ZTFtWGxfd0FaVEtrT0JybUtxZmRaUk0yYURCWTZ5Q2lxbUhkMDBWc29CSGJEcmVDZDA5elhWeXBCa2taYWtqWE5ocGRlV1JCUUtxNE5Zcy15dDlJd0FqaUFQVEpueU5mc0dFczh3dVlIUQ?oc=5",
+      "date": "2026-12-07",
+      "source": "India — MEA",
+      "source_type": "gov",
+      "region": "IN",
+      "lang": "en",
+      "theme": null,
       "via_gnews": true
     },
     {
@@ -6682,6 +6643,19 @@
       "via_gnews": true
     },
     {
+      "id": "a93b98a487b911c5",
+      "title": "h t t p s",
+      "summary": "h t t p s &nbsp;&nbsp; Ministry of External Affairs",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYndpY0t0aURJNXhSclN1WTBIYmY5YTNBX0hQdkp0QzNodnFVand4TjdmQWFvazV2eXQ2eHlBZmplTFZ2SC1HWjg5eUpCZEpjbXBWbUFqN2txalR5aWl1eXFMbWxVdE84aF9UYmV0dE5HdjE3UmpvVzBwMlo3bkxGdHFzWFlqTDFaR1lYRw?oc=5",
+      "date": "2026-12-04",
+      "source": "India — MEA",
+      "source_type": "gov",
+      "region": "IN",
+      "lang": "en",
+      "theme": null,
+      "via_gnews": true
+    },
+    {
       "id": "472a38b2de5f359b",
       "title": "Russia's Lavrov rejects dialogue with European leaders over Ukraine, citing alleged call",
       "summary": "Russia's Lavrov rejects dialogue with European leaders over Ukraine, citing alleged call &nbsp;&nbsp; Anadolu Ajansı",
@@ -6731,6 +6705,19 @@
       "region": "FI",
       "lang": "en",
       "theme": "diplomacy",
+      "via_gnews": true
+    },
+    {
+      "id": "67ce9d7c0925f5e9",
+      "title": "Passport Forms",
+      "summary": "Passport Forms &nbsp;&nbsp; U.S. Department of State (.gov)",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE91azg3RnE2OXFzandFalhOQU9uanUxUnA3MFRGb0FmVkpNNXg1QkNHWldKRnJDeHlLMTJleUNfcTZYTnFHelREWEZscElTU0FXbmdTcGM5TEhvWnZRZVFXQ0p0RkhtXzQ4UlJr?oc=5",
+      "date": "2026-12-04",
+      "source": "US State Department",
+      "source_type": "gov",
+      "region": "US",
+      "lang": "en",
+      "theme": null,
       "via_gnews": true
     },
     {
@@ -6794,19 +6781,6 @@
       "source": "African Union",
       "source_type": "io",
       "region": "Africa",
-      "lang": "en",
-      "theme": null,
-      "via_gnews": true
-    },
-    {
-      "id": "7c961a9f90f6719a",
-      "title": "Joint Statement by the Group of Friends of Ukrainian Children",
-      "summary": "Joint Statement by the Group of Friends of Ukrainian Children &nbsp;&nbsp; OSCE Resources Hub",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBobGxKandFNjhUVzFJNWxYWEtzMV9wVDlEaGdzaTJUaEhENG02WjNLdE4yUm14bUdJbGtza2J6cjdBMUdXUThXVmVZcjUyaW9BSHIwblczUXZ6Z3VKc1E?oc=5",
-      "date": "2026-12-04",
-      "source": "OSCE",
-      "source_type": "io",
-      "region": "EU",
       "lang": "en",
       "theme": null,
       "via_gnews": true
@@ -7137,10 +7111,10 @@
       "via_gnews": true
     },
     {
-      "id": "995cc9590abfdd71",
-      "title": "OSCE Mission to Bosnia and Herzegovina | OSCE Projects",
-      "summary": "OSCE Mission to Bosnia and Herzegovina | OSCE Projects &nbsp;&nbsp; OSCE Projects",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBjTFdqZ0xKaGJSYTNXckdVUzVjVENkbjBUWXJUY1k2N3NtRkU4b0RwbElLYzJkNjhjYWJnNkFoMEc0WFkwaGpZSWwyZmFOYmN2Sl9hNg?oc=5",
+      "id": "de1b2e7d7e20891d",
+      "title": "News",
+      "summary": "News &nbsp;&nbsp; OSCE Mission to Skopje",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBDV1BjWTdkLWdub2JYYzlDZ0M4UG5TUlA1bWpiVzF0SEhnWDVqS1Y3MXFKWnRleWFNQ015Ujk5ODd3Nk5TQ1F6RzFpS2FfLThjb3piTDJKM3piQzNNREJlWkU0UQ?oc=5",
       "date": "2026-12-02",
       "source": "OSCE",
       "source_type": "io",
@@ -7210,19 +7184,6 @@
       "source": "Sweden — Government",
       "source_type": "gov",
       "region": "SE",
-      "lang": "en",
-      "theme": null,
-      "via_gnews": true
-    },
-    {
-      "id": "b99a6ad3e6e7d6cf",
-      "title": "Smuggling to the Houthis the potential and limits of Yemen's Coast Guard",
-      "summary": "Smuggling to the Houthis the potential and limits of Yemen's Coast Guard &nbsp;&nbsp; DIIS",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeEJrZDRsNmxvYW1ULWJWNW03TmgtRmhtRjNWOFAzQ3dJRmlLcGtFRkRvUXVYdE02R2tfTDZELW5NTFFSUTE0Y21ERUpmNUNNVWk2Z0RWanBOX1JseFhXTHNYUi13TUV4cmhWdmk4TWlORWpQV21ySE9WZnhBSUtlZy1HVTNsMklFNmVDaFBLaw?oc=5",
-      "date": "2026-12-01",
-      "source": "DIIS (DK)",
-      "source_type": "tt",
-      "region": "DK",
       "lang": "en",
       "theme": null,
       "via_gnews": true
@@ -7670,19 +7631,6 @@
       "via_gnews": true
     },
     {
-      "id": "6410359492ba6792",
-      "title": "Joint Ministerial Statement on the occasion of the second Trade and Investment Dialogue between the Comprehensive and Progressive Agreement for Trans-Pacific Partnership (CPTPP) and the European Union (EU)",
-      "summary": "Joint Ministerial Statement on the occasion of the second Trade and Investment Dialogue between the Comprehensive and Progressive Agreement for Trans-Pacific Partnership (CPTPP) and the European Union (EU) &nbsp;&nbsp; Australian Government Department of Foreign Affairs and Trade",
-      "link": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxOYi1VS1N4V0VmWWVuQzBnb2g3aDNEUlBJMFBhQXBsdTB3YnFYbUhaUHpvNXViNk5vaXpYcGJlNmFjUDlCX0xxaWI5N2FGR2phR3RrcUNuaWV2a19KLXc0cU5UTzBNdHhDdGxwSXBzS25XQTktTnc1MVZWOHJJb2hWblc5RkE2T3hGcnozeWptMnE4QVpRSmQycVo1aUJjTmJVdkNDV05sY3hkdEdGLVRUeEhCSGN2cnUxSzliSmlibmNTdENQNWVjeTkzLUNxRThfTU1rT2tiSkIwY0VBdl8yLVItbFZFYV9YNnYwNDNVRW5IeEtjQzdQVDJ0MHVEYVFJWVB5Y05jSU8xQk9qb0tXdk1yZWdKX1J3bEoya3paU0tuRDcwc3VNaS1Oc1Z4OXVHT3VYelNLSVJERmxadVE2ejdSVjJIeDlZQVlRaXdxRERsNk9nNWNv?oc=5",
-      "date": "2026-11-26",
-      "source": "Australia — DFAT",
-      "source_type": "gov",
-      "region": "AU",
-      "lang": "en",
-      "theme": "diplomacy",
-      "via_gnews": true
-    },
-    {
       "id": "ae60de4c889ddf89",
       "title": "Hate monitor, October 2026",
       "summary": "Hate monitor, October 2026 &nbsp;&nbsp; OSCE Mission to Bosnia and Herzegovina",
@@ -7705,6 +7653,19 @@
       "source_type": "tt",
       "region": "LatAm",
       "lang": "es",
+      "theme": null,
+      "via_gnews": true
+    },
+    {
+      "id": "8ee1e28058b26095",
+      "title": "Accelerating Europe’s transition to funded pension systems",
+      "summary": "Accelerating Europe’s transition to funded pension systems &nbsp;&nbsp; Bruegel",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcy0xMGh0TmRrN2d1RHVDYnEycWV6M3RnWGtvbWN5R2hpVUxZaDd6UGtPbXlWSkJXSVVOSG5RN2dVcy1tMnltYWlvSWhVekJwTVpkTnpWUVN6S1hJaFRranlkWWtkMHdBMW5vX0RpUjNCTVFzWnZ0d3pCVWpiMU5iNC1iUzgtQjFSWlVPc1dxcjBkckpVdnJR?oc=5",
+      "date": "2026-11-26",
+      "source": "Bruegel",
+      "source_type": "tt",
+      "region": "EU",
+      "lang": "en",
       "theme": null,
       "via_gnews": true
     },
@@ -8073,6 +8034,19 @@
       "via_gnews": true
     },
     {
+      "id": "c4a40003bc84679f",
+      "title": "Apply for a Child's Passport Under 16",
+      "summary": "Apply for a Child's Passport Under 16 &nbsp;&nbsp; U.S. Department of State (.gov)",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE01MWx3Z1E2Y2tKLUhING1KNlJ2TWxSaDlRZi1hdlo1UWYzMjh4OHFtNVRSbm1KNmJVaTdzSkZwbERORm93TlBVc2FDNzlyOFc5aVcxMXo3YS13Q1hoVmpFS2E3VlpBZzRsaE5KWGlueno?oc=5",
+      "date": "2026-11-23",
+      "source": "US State Department",
+      "source_type": "gov",
+      "region": "US",
+      "lang": "en",
+      "theme": null,
+      "via_gnews": true
+    },
+    {
       "id": "8b32f22240ee4835",
       "title": "ASIA POWER INDEX",
       "summary": "ASIA POWER INDEX &nbsp;&nbsp; Lowy Institute Asia Power Index",
@@ -8107,6 +8081,19 @@
       "source": "Lowy Institute (AU)",
       "source_type": "tt",
       "region": "CN",
+      "lang": "en",
+      "theme": null,
+      "via_gnews": true
+    },
+    {
+      "id": "c017537364ba757a",
+      "title": "Middle powers had a middling moment",
+      "summary": "Middle powers had a middling moment &nbsp;&nbsp; Lowy Institute",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbGVvRWFiRHhpaFBGcTlUd3E4cDJMOU43NzFTZTZreHV0OUNnUHc4R0hCRFRGeXZJeUhTUG41bW5idzJtbzQ5cHFaRGplYUNTa3dQcm0xdnpQMUdRZ0ZSMXN6LS1Ha3EtdDBJNUxrcFp3STU2MjZFMXB1WnFqVmZ5MFhoeE84MnBiQ3Q0dDR0Mk01SkcydzF3M3RXdWhUSFFtNTY3Rkh6VDVsZWs?oc=5",
+      "date": "2026-11-22",
+      "source": "Lowy Institute (AU)",
+      "source_type": "tt",
+      "region": "AU",
       "lang": "en",
       "theme": null,
       "via_gnews": true
@@ -8723,6 +8710,19 @@
       "via_gnews": true
     },
     {
+      "id": "93e9ff1d24a84879",
+      "title": "Ministry of Foreign Affairs",
+      "summary": "Ministry of Foreign Affairs &nbsp;&nbsp; Nigeria's Ministry of Foreign Affairs",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5Ba2dWYk0yQkk0UjlMTmo5dXBUS0Q5Z0Y4X0ZwX3hJQ1hMckF4a1FVTUpqOTh0akY3N0NUZUd4TW1DT2k4MTlocU9MY01UTHA0cGxOSnVlZEhZMnJXdGdjS2xTZm55dVlPSUF4MHBkSWN0RFcwSXJ5RQ?oc=5",
+      "date": "2026-11-06",
+      "source": "Nigeria — MFA",
+      "source_type": "gov",
+      "region": "Africa",
+      "lang": "en",
+      "theme": "diplomacy",
+      "via_gnews": true
+    },
+    {
       "id": "7e5668ede0e4e077",
       "title": "Joint Communiqué: Seventeenth (17th) Annual Joint Consultative Meeting Between The African Union Peace And Security Council And The European Union Political And Security Committee, Addis Ababa, 6 November 2026",
       "summary": "Joint Communiqué: Seventeenth (17th) Annual Joint Consultative Meeting Between The African Union Peace And Security Council And The European Union Political And Security Committee, Addis Ababa, 6 November 2026 &nbsp;&nbsp; African Union,Peace and Security Department",
@@ -8770,6 +8770,19 @@
       "source": "European External Action Service",
       "source_type": "gov",
       "region": "EU",
+      "lang": "en",
+      "theme": null,
+      "via_gnews": true
+    },
+    {
+      "id": "d81346ce6a795aba",
+      "title": "How the World Wars Shaped America with Victor Davis Hanson and Joe Loconte",
+      "summary": "How the World Wars Shaped America with Victor Davis Hanson and Joe Loconte &nbsp;&nbsp; wilsoncenter.org",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1UUnpvN1N0LWhocF9zTUtQNmlGREFyX21tenNlQUdNbzBpQ1dPNnN1TmtrX0h3R3V4d202R1ZQV0ZhcXFlazYzejdqMW9VMlB3cEVMV2hTd0Y4NFZoV0hWN2VaQQ?oc=5",
+      "date": "2026-11-02",
+      "source": "Wilson Center",
+      "source_type": "tt",
+      "region": "US",
       "lang": "en",
       "theme": null,
       "via_gnews": true
@@ -8992,6 +9005,19 @@
       "source_type": "gov",
       "region": "FR",
       "lang": "fr",
+      "theme": null,
+      "via_gnews": true
+    },
+    {
+      "id": "4a368ff3e5e987e6",
+      "title": "Press conference by President of Russia Vladimir Putin and Chairperson of the African Union, President of the Republic of Burundi Evariste Ndayishimiye",
+      "summary": "Press conference by President of Russia Vladimir Putin and Chairperson of the African Union, President of the Republic of Burundi Evariste Ndayishimiye &nbsp;&nbsp; Президент России",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5lNFphWVZVSjhaWXJhZl9iNTBfOU0xMDJuM2o3TUtmd0hfNk9sZ3dtcmNQc0djdlRqSTNHNFZ5YzNja0E5ZGJVTUtnREt0Sy1XaUUxdmN0TGtuTkt2?oc=5",
+      "date": "2026-10-29",
+      "source": "African Union",
+      "source_type": "io",
+      "region": "RU",
+      "lang": "en",
       "theme": null,
       "via_gnews": true
     },
@@ -9282,6 +9308,19 @@
       "via_gnews": true
     },
     {
+      "id": "9471a8b6dfe1c920",
+      "title": "Mission Officers – Embassy of Nigeria, Abu Dhabi, UAE",
+      "summary": "Mission Officers – Embassy of Nigeria, Abu Dhabi, UAE &nbsp;&nbsp; Nigeria's Ministry of Foreign Affairs",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBIT3hQdnNlQmxzYkYtVWU3RkM4Z0VHMzdXUUhWbEduTTdqUjFWeEFEN1hjSHAxd0R1cE5EMy1KQVNka2Nqc0RBQk9WT2FqaEtYQ2pSLW54TzFBQQ?oc=5",
+      "date": "2026-10-18",
+      "source": "Nigeria — MFA",
+      "source_type": "gov",
+      "region": "Africa",
+      "lang": "en",
+      "theme": "diplomacy",
+      "via_gnews": true
+    },
+    {
       "id": "cc54d7c137fcccf5",
       "title": "The Ocean Act must deliver at home to lead abroad",
       "summary": "The Ocean Act must deliver at home to lead abroad &nbsp;&nbsp; EPC, European Policy Centre",
@@ -9373,24 +9412,24 @@
       "via_gnews": true
     },
     {
-      "id": "8d97c10c7cd3eed4",
-      "title": "Joint Statement of the Foreign Ministers on the International Criminal Court (ICC)",
-      "summary": "Joint Statement of the Foreign Ministers on the International Criminal Court (ICC) &nbsp;&nbsp; Ministry of Foreign Affairs of Japan",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9BTmFiVWwxaEJ3WjE3bkxNZG0zalhiNDJpRjRxdko2QTVSa2N1MEkxaTh1ZUxQbFF0aFM5Z2QwV01EdUtyQjctZTd0NkNqQ1dQTF8tSXc1S2txUndQNUxnbDFicXhGd3ZmMmpidklITGQ?oc=5",
-      "date": "2026-10-10",
-      "source": "Japan — MOFA",
-      "source_type": "gov",
-      "region": "JP",
-      "lang": "en",
-      "theme": "diplomacy",
-      "via_gnews": true
-    },
-    {
       "id": "dcd78794c479310b",
       "title": "Statement by the African Union Panel of Facilitators Following Consultations in Goma, DRC",
       "summary": "Statement by the African Union Panel of Facilitators Following Consultations in Goma, DRC &nbsp;&nbsp; African Union,Peace and Security Department",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZ1laOG9lYVJPR083MDJIVHRMM3NRQVNtWllqSHRsSTMtdUdQWWt2NkhSY3owc3dLdDdJMmVaZXU3QzdZMUxENjRrU21kQXdvZHdaa3RmUDZhd0tUN2wyY3FoV2NjQmRJaFdiTUhHYWpES0tkU3dqOWJUX3pmN21Sb3JOSzctRmNOc1EybEZ4ZVJ0ZTJkYl9xNjhEcGcwS2luN3RPdklzcWpEQ2VYX3d3U0VtUmM5YnJ6d0stYjZZTFY?oc=5",
       "date": "2026-10-09",
+      "source": "African Union",
+      "source_type": "io",
+      "region": "Africa",
+      "lang": "en",
+      "theme": null,
+      "via_gnews": true
+    },
+    {
+      "id": "6e39bf7f97af0076",
+      "title": "STATEMENT ON THE RENEWED TENSIONS IN NORTHERN ETHIOPIA",
+      "summary": "STATEMENT ON THE RENEWED TENSIONS IN NORTHERN ETHIOPIA &nbsp;&nbsp; African Commission on Human and Peoples' Rights",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbVJINkh6WDY5NUptUFZrQTBfWHh4TXNXYTNKSElUdDMtMktFLWVjTlpwaWVqeXRocThjbXNqOUVLWTBOcDVFcU1oVnR3ek85d0x5RVBHOTZyVFJFSmhPdGs4MzRNRkdxYUZSTlRwS1lBaGJiQ1JBRDVSa2FIclF5OVVwLWx5cnY5b3FjdUl0eXE1d2JYSUJKdi1oaWIxbThM?oc=5",
+      "date": "2026-10-08",
       "source": "African Union",
       "source_type": "io",
       "region": "Africa",
@@ -9421,6 +9460,19 @@
       "source_type": "gov",
       "region": "CN",
       "lang": "en",
+      "theme": null,
+      "via_gnews": true
+    },
+    {
+      "id": "f433092a317b3f5c",
+      "title": "Entendimento por troca de notas sobre a implementação da isenção de vistos, por reciprocidade, a cidadãos chineses",
+      "summary": "Entendimento por troca de notas sobre a implementação da isenção de vistos, por reciprocidade, a cidadãos chineses &nbsp;&nbsp; concordia.itamaraty.gov.br",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUWNRcHpqd2hwNnNQUzNHdUhySmlsVE9ENkcxSkNSMDBjR0NxakwzZERVXzJFazdHQXhwcVNYeVBEbDlqdFFscDRfdlVaS0JEVE0xTXMwVVcxMUxtR1JYbnItWm40OWNtazlnN05vMXhNcEp3WXlMUnRSdzhFSGctN0dPSlh5M2c?oc=5",
+      "date": "2026-10-08",
+      "source": "Brazil — Itamaraty",
+      "source_type": "gov",
+      "region": "LatAm",
+      "lang": "pt",
       "theme": null,
       "via_gnews": true
     },
@@ -9511,6 +9563,32 @@
       "source": "ISS Africa",
       "source_type": "tt",
       "region": "Africa",
+      "lang": "en",
+      "theme": null,
+      "via_gnews": true
+    },
+    {
+      "id": "e6deede479103305",
+      "title": "Get Your Processing Time",
+      "summary": "Get Your Processing Time &nbsp;&nbsp; U.S. Department of State (.gov)",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1uYk9PNlZYTk1KZzB0azVtam1SbWMxMUdVZ293Y2NsZ3Q5VUNFc0Z0THFvOVdQd1hCUUtiakU1Q1JjUHA5R1o4Yks1Q3dOYmEycFBqS213WmotNXdXbk0ya1k1ZFZBTEJrX0prWDVlRm1xMTUyN0xqUA?oc=5",
+      "date": "2026-10-05",
+      "source": "US State Department",
+      "source_type": "gov",
+      "region": "US",
+      "lang": "en",
+      "theme": null,
+      "via_gnews": true
+    },
+    {
+      "id": "5a1407381b96ad19",
+      "title": "Citizenship Evidence",
+      "summary": "Citizenship Evidence &nbsp;&nbsp; U.S. Department of State (.gov)",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB0UGE0Qmh0eU1MeVFKRERESlBMZ0dIWTFKZm1KMDFkUjk0a1QyalNuVk5lUGZoSXFfMmtpRDQyNVFSRGxITlJWbDBSRWtwRVJwd2hBZkxZaFdpQWlIZWE3TVZDU09jV1ozRmcyZTBCcjBLYkpPYk9URkd2YXRMdGc?oc=5",
+      "date": "2026-10-05",
+      "source": "US State Department",
+      "source_type": "gov",
+      "region": "US",
       "lang": "en",
       "theme": null,
       "via_gnews": true
@@ -9630,6 +9708,19 @@
       "region": "DE",
       "lang": "de",
       "theme": null,
+      "via_gnews": true
+    },
+    {
+      "id": "c6566983dd25fc0a",
+      "title": "An assessment of the 2028-2034 EU budget’s contribution to closing Europe’s investment gap",
+      "summary": "An assessment of the 2028-2034 EU budget’s contribution to closing Europe’s investment gap &nbsp;&nbsp; Bruegel",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUWhNa04tRFozZVd0a3pDTUs0M0dOb0l2Wm1OM2pveG1ieTVicDM5ZzR5LVAwRFJLMGltOUdxaU1QTVRkQlJ6VnRWa2sxZmY0aDJhNVRIMU1PZVlHZlV5ci1vTHN6bV9UNUNqQjNUeXVzUG5NdzNRUTMxUV9CZnJmZmx5aFN6dGhaWWd2T2RIXzlfNXhSNTA0LVdxQnVCX29rQXN2Zld5N3FPYU5WVWZRZ3Jhaw?oc=5",
+      "date": "2026-09-30",
+      "source": "Bruegel",
+      "source_type": "tt",
+      "region": "EU",
+      "lang": "en",
+      "theme": "economy",
       "via_gnews": true
     },
     {
@@ -9893,6 +9984,19 @@
       "via_gnews": true
     },
     {
+      "id": "99060a7f60c4096c",
+      "title": "Announcement of Expanded Screening and Vetting for Visa Applicants",
+      "summary": "Announcement of Expanded Screening and Vetting for Visa Applicants &nbsp;&nbsp; U.S. Department of State (.gov)",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMkpWX2pLS1paNV9FampPaG1CamhrU09BcTBodXdOSFo0RC1yMXpUcDFQaUVEdjJSQWl2V3BSdEh3dWFBRnktQ2lIN0lwVE1RQlZBdHF0aFlQNW1EenFLLVJzTTU2Vmd1bEJQdm5CaWUtQ0h1RWxtaklIYjNvYllkRExTelFuaVZyalF2VUh0ZmtYeGtQYThYM0E2RDlHV244dFhFLUFwNC1FYm1fQ3BPYXhZeVFPdWQ3czBv?oc=5",
+      "date": "2026-09-18",
+      "source": "US State Department",
+      "source_type": "gov",
+      "region": "US",
+      "lang": "en",
+      "theme": null,
+      "via_gnews": true
+    },
+    {
       "id": "489d6f62ecd7c4cb",
       "title": "Instant payments outpace Central Africa’s anti-money laundering controls",
       "summary": "Instant payments outpace Central Africa’s anti-money laundering controls &nbsp;&nbsp; ISS Africa",
@@ -10057,6 +10161,19 @@
       "source": "African Union",
       "source_type": "io",
       "region": "Africa",
+      "lang": "en",
+      "theme": null,
+      "via_gnews": true
+    },
+    {
+      "id": "01b142ef1ef73e3d",
+      "title": "What is driving the global rise in long-term interest rates?",
+      "summary": "What is driving the global rise in long-term interest rates? &nbsp;&nbsp; Bruegel",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPaW55UHBoRVdaV1EtcE53TFQ2U1l3dm14Y19SNzZTMmd6aHltY3RCd21Qb29FREtnVElrSm1sSmMxMThSdUlGZER1M0NpaFF6UEw4REpOOVhqUFRuczFKdXZuSThTUWI3d2FfMnpCVzl3MFRPSlozZnQyeEZ3OUhmNDl4dGx5TlNtTEE?oc=5",
+      "date": "2026-09-08",
+      "source": "Bruegel",
+      "source_type": "tt",
+      "region": "EU",
       "lang": "en",
       "theme": null,
       "via_gnews": true
@@ -10257,6 +10374,19 @@
       "via_gnews": true
     },
     {
+      "id": "57e33eb4207ccfc1",
+      "title": "Immigrant Visa Processing Updates for Nationalities at High Risk of U.S. Public Benefits Reliance",
+      "summary": "Immigrant Visa Processing Updates for Nationalities at High Risk of U.S. Public Benefits Reliance &nbsp;&nbsp; U.S. Department of State (.gov)",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPYlQwUV9VNmtrNGo5WDRGQm13RXE4Q0ZfWW03OTFOUVQ5QllMbkt6eVl0clRZRWVuQmQtajN4TkNsbndFbUYtQVhHVEV1ZTc0MmM3LVZybnJwR2NPQVEwa3RRUXd1em1TWHpzMzVXNEg5eEtUSEtMZ1pkbWN0ajhzandzY3kwaGd6SGtWb3k5emdIQWlSQXBnUFliZ05MX3lpbmlwSFBaMGR3anVoZmtjRlp6b3hvdFNnYUp3SWVvQ0pOdmZ2aWhhRFQyem1JTzFxUGpBMkZVVDhsUQ?oc=5",
+      "date": "2026-08-28",
+      "source": "US State Department",
+      "source_type": "gov",
+      "region": "US",
+      "lang": "en",
+      "theme": null,
+      "via_gnews": true
+    },
+    {
       "id": "00ad83be68807c74",
       "title": "Ministry for Foreign Affairs makes Raoul Wallenberg documents available in new database",
       "summary": "Ministry for Foreign Affairs makes Raoul Wallenberg documents available in new database &nbsp;&nbsp; Government.se",
@@ -10293,6 +10423,19 @@
       "region": "Africa",
       "lang": "en",
       "theme": null,
+      "via_gnews": true
+    },
+    {
+      "id": "eed3695009517d83",
+      "title": "NIGERIAN HIGH COMMISSIONER TO INDIA PRESENTS LETTERS OF CREDENCE TO PRESIDENT DROUPADI MURMU.",
+      "summary": "NIGERIAN HIGH COMMISSIONER TO INDIA PRESENTS LETTERS OF CREDENCE TO PRESIDENT DROUPADI MURMU. &nbsp;&nbsp; Nigeria's Ministry of Foreign Affairs",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQmwyNXZNV1N6U3ZjMWRCeDZVaE83dHFQRjdVS19mNk1zVW04NXJTT1ppX2laWXRIUUpNYlViT3dhalNPV3JUSkZXb2tzT200Q09UTDVMSzRRLXhBQzBqV3ZxSW10dEs1RVBoQXI1UlRkSTFRSnNKelpLaUJDRm5OSHk3RTFIX0tDZlNpelBYYzVKeFMtR1k4bjc3MXJhZ1REOXE4T3Jfb2w5V0ctemhmLUw5c3BJVmhEOXFSYlQxUndfRUxOZ2ZB?oc=5",
+      "date": "2026-08-26",
+      "source": "Nigeria — MFA",
+      "source_type": "gov",
+      "region": "Africa",
+      "lang": "en",
+      "theme": "diplomacy",
       "via_gnews": true
     },
     {
@@ -10751,6 +10894,19 @@
       "via_gnews": true
     },
     {
+      "id": "4cde05cdc729aec0",
+      "title": "Section 508 Accessibility Statement",
+      "summary": "Section 508 Accessibility Statement &nbsp;&nbsp; U.S. Department of State (.gov)",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1WVzlGWFlxWnJBeFd2eDNOVkh1Zks3QlRZbVFOWGFBUzlUTmtkYUxPb3F5d3B4TmFraGhyUEdHdzVFOUxzRHM0eDhCektzd2FxdUVDejZqOTZHR2UtaG5sc3Jzc29ZeUlC?oc=5",
+      "date": "2026-08-05",
+      "source": "US State Department",
+      "source_type": "gov",
+      "region": "US",
+      "lang": "en",
+      "theme": null,
+      "via_gnews": true
+    },
+    {
       "id": "8572b9e1a2715fe1",
       "title": "Policy Brief 26-12: Made with China: Global Supply Chains and the Limits of US Decoupling",
       "summary": "Policy Brief 26-12: Made with China: Global Supply Chains and the Limits of US Decoupling &nbsp;&nbsp; Peterson Institute for International Economics",
@@ -11037,16 +11193,16 @@
       "via_gnews": true
     },
     {
-      "id": "c91c6c9d5625ae46",
-      "title": "Entrenched division: Backsliding deepens under Trump's second term",
-      "summary": "Entrenched division: Backsliding deepens under Trump's second term &nbsp;&nbsp; Lowy Institute",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZUtydm4xcHl3RjhkSUZpSmRjLTVGYkdvR3FSU2ZOWkZzNFhZZ3h3VUkzNXN0LUhjUjUyMFU1VlM3VFF6Y24yVEJuM2U5YnpWY1l3Y2tURXU2dlgyQnVCd1BQTS12SnJ1OXA2WlRnLThZOTNHLUFZZENVY1Q4dDFBalhYT2dGcDJpNDZBMjRGa1RlUUZ1WHBTeE9GbzBuaVdpTWtVc1Ric3lCWk9Eelo5V2Vyem94aXZwQmMwSjNwdlB3bDA2OF91bzdmYWVuZXM?oc=5",
+      "id": "d7bc3f9741b6ad39",
+      "title": "Joint Statement on the Tenth Anniversary of the Philippines-China South China Sea Arbitral Tribunal Award",
+      "summary": "Joint Statement on the Tenth Anniversary of the Philippines-China South China Sea Arbitral Tribunal Award &nbsp;&nbsp; Australian Government Department of Foreign Affairs and Trade",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOaUMwUnlLMVBLWE1rNEFNN0wtakQ1c2E3YVBLTzhFLTRkZGVhdl93SXVFNjg0TFNxdnpsYzc2azJBMzdpRDZFbWtsQW14V0JfbmlTUEt5YUxFUndhNjZyRURXMFItamRPZGVHcmhNcTdmUHZDb1dVckNyRlAyN09VeEZBREZkZ1Nxcm80WkRveHBGdmxaUkFLaXE0aHppbEpQX1BCempKQkk4RkwtVmJ3VlQzVFJHQ05LeGxmS1BkeGM4Vzg2Vm5Xbk05M3dJdDg?oc=5",
       "date": "2026-07-12",
-      "source": "Lowy Institute (AU)",
-      "source_type": "tt",
+      "source": "Australia — DFAT",
+      "source_type": "gov",
       "region": "AU",
       "lang": "en",
-      "theme": null,
+      "theme": "diplomacy",
       "via_gnews": true
     },
     {
@@ -11071,6 +11227,84 @@
       "source": "OECD",
       "source_type": "io",
       "region": "Global",
+      "lang": "en",
+      "theme": null,
+      "via_gnews": true
+    },
+    {
+      "id": "914ff3bcf7002911",
+      "title": "Ministry of Foreign Affairs",
+      "summary": "Ministry of Foreign Affairs &nbsp;&nbsp; Nigeria's Ministry of Foreign Affairs",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE51ZURfbVRoQmRBZ1puck5XNTVDNDRTbEVJZVlwSmxQcnJSTXkwaHJBRnN4TFFhUTAyR0xhMWFEc1ozZEdIU0tLQkJHTl9ZQk1qUXgyX1hKSDNIalJIWnlTOFdRMkRpaTA2Q3U0?oc=5",
+      "date": "2026-07-09",
+      "source": "Nigeria — MFA",
+      "source_type": "gov",
+      "region": "Africa",
+      "lang": "en",
+      "theme": "diplomacy",
+      "via_gnews": true
+    },
+    {
+      "id": "a6af991b14f7bbc3",
+      "title": "Ministry of Foreign Affairs",
+      "summary": "Ministry of Foreign Affairs &nbsp;&nbsp; Nigeria's Ministry of Foreign Affairs",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9TTG92cW95RWhSVFhWU1F1eHAzNHFxMHBFUzdqT3R4dVhNejd2T3pkQUdlUnljMnIyWjZCZjhZZll1WWl6elE3YkQyeHdUY1BEbTB5MklYZkhUcExBc0xOZ3hyOA?oc=5",
+      "date": "2026-07-09",
+      "source": "Nigeria — MFA",
+      "source_type": "gov",
+      "region": "Africa",
+      "lang": "en",
+      "theme": "diplomacy",
+      "via_gnews": true
+    },
+    {
+      "id": "d58ddce925b31a7f",
+      "title": "Ministry of Foreign Affairs",
+      "summary": "Ministry of Foreign Affairs &nbsp;&nbsp; Nigeria's Ministry of Foreign Affairs",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVXlfYVZiMkN2WmF4OHAwVm96aVNtb005WnZUaTZYRnZMMVdGMlRwQUhsR0RqNFdtdUZyRXZ3ekZRcURvSVVpOHRtRjU2Nm00VVZPQWQ2TmNJRFZxakk1T2M1aXltQ3VoRElDcDJqYkplVnAyZUxaTW9IUmVGWmtFUko5THdOUQ?oc=5",
+      "date": "2026-07-09",
+      "source": "Nigeria — MFA",
+      "source_type": "gov",
+      "region": "Africa",
+      "lang": "en",
+      "theme": "diplomacy",
+      "via_gnews": true
+    },
+    {
+      "id": "d8dc49fb65d462c8",
+      "title": "Ministry of Foreign Affairs",
+      "summary": "Ministry of Foreign Affairs &nbsp;&nbsp; Nigeria's Ministry of Foreign Affairs",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNYjNxbzJ6S1Rfa0J1X1NCc0sxREJad2UtLXZ1d19OUkRGMElLejgwRjZkUHBxSmV1NTJ2b2t5MmhiVXg1bmZpNVlFc0IyUUcwVFJPTnBFS0YwM2tnZlNKeTFES0FJa0E4b1RyRTEwS1dsUkh4cHJGdzM3bG9TSTZkWg?oc=5",
+      "date": "2026-07-09",
+      "source": "Nigeria — MFA",
+      "source_type": "gov",
+      "region": "Africa",
+      "lang": "en",
+      "theme": "diplomacy",
+      "via_gnews": true
+    },
+    {
+      "id": "6528678a79586c53",
+      "title": "Ministry of Foreign Affairs",
+      "summary": "Ministry of Foreign Affairs &nbsp;&nbsp; Nigeria's Ministry of Foreign Affairs",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5rVGRrYVNkcE1ZMHdyRUxMMXJuUEJSUWZ3NWtCSnlVTm44UXppQlZITVdFbm14OE5IaWd2M21YRndhV29LcE5McnI0X2RkbVRCUFJYbXl1TVM3b3FYclQzNmZ4NA?oc=5",
+      "date": "2026-07-09",
+      "source": "Nigeria — MFA",
+      "source_type": "gov",
+      "region": "Africa",
+      "lang": "en",
+      "theme": "diplomacy",
+      "via_gnews": true
+    },
+    {
+      "id": "2ab45c4573039850",
+      "title": "Competing for inputs: how the European Union can improve critical raw materials supply security",
+      "summary": "Competing for inputs: how the European Union can improve critical raw materials supply security &nbsp;&nbsp; Bruegel",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMGdPWVNpNDBQVHNlSi05WDlwUzJ3aUpBeVhKRlhPZnRydzZoTzZweTVmQ2JrZmFYazNlelVQaHdPX2ZjRjhqQ0FLRDlvNWNDOExBU3U5SjBQVXdkdjFodERxb0pUZmI3dHRfSGRqemZDQnFWMGtDaEVsNDVRMVpENl9VWDhJSGtqVjRvS2JJSG9RZDN0TEV1OXJZcDhiMFRsbUxLS2tPMUJOTDVYT0owZW5sZ1hqcHI4Sks1RUc0ekw?oc=5",
+      "date": "2026-07-09",
+      "source": "Bruegel",
+      "source_type": "tt",
+      "region": "EU",
       "lang": "en",
       "theme": null,
       "via_gnews": true
@@ -11388,6 +11622,19 @@
       "via_gnews": true
     },
     {
+      "id": "b5d803186ba379ec",
+      "title": "VISA",
+      "summary": "VISA &nbsp;&nbsp; Ministry of Foreign Affairs of Japan",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4xMDZQejd5MjJ3d3ZHT2huLWREZFlEV2gyUGdrRGllSUVKUFZ2c3VXbWpZZHRiTmhJLUZxekFrOGEwVHBUekZqaVdfUUwxTWZtT3o5R2NmZ2VsQ21hdTNGcw?oc=5",
+      "date": "2026-06-24",
+      "source": "Japan — MOFA",
+      "source_type": "gov",
+      "region": "JP",
+      "lang": "en",
+      "theme": "diplomacy",
+      "via_gnews": true
+    },
+    {
       "id": "1e3ec59c3a701644",
       "title": "PISM",
       "summary": "PISM &nbsp;&nbsp; pism.pl",
@@ -11435,6 +11682,19 @@
       "source": "European Policy Centre (EPC)",
       "source_type": "tt",
       "region": "EU",
+      "lang": "en",
+      "theme": null,
+      "via_gnews": true
+    },
+    {
+      "id": "2cd91501e525743d",
+      "title": "Seoul ready to accept North Koreans captured in Ukraine",
+      "summary": "Seoul ready to accept North Koreans captured in Ukraine &nbsp;&nbsp; 1News.az",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZFAwN1JZNUgwcGVnWS1SdFBuSDE4a3lJclZXLWt5c3Q3aEdLcTVvb29tMXg4OVdhMUs1M0RfMnI3dGJqWTNhZWVId25FdXZUZ29BcmRpdzFybFo3X2hHYy1BYnllX0pnWERudTZfSEg2R3R1TkJ5SmRFSGQyUHdFaGJiajVWeWtfazVLcjdHSnpvN2hlbnBBTFYwelpLZzg?oc=5",
+      "date": "2026-06-23",
+      "source": "South Korea — MOFA",
+      "source_type": "gov",
+      "region": "KR",
       "lang": "en",
       "theme": null,
       "via_gnews": true
@@ -11544,32 +11804,6 @@
       "via_gnews": true
     },
     {
-      "id": "deda728479144053",
-      "title": "Chokehold: Countering Israel’s Grip on the West Bank Economy",
-      "summary": "Chokehold: Countering Israel’s Grip on the West Bank Economy &nbsp;&nbsp; International Crisis Group",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQNnlyMDNKWlpCR2swZWtXNkQwRmdhOHFHSXNzZ3V6RzRxSnlnQTV3VlhGbF9nVldqTDFVUnNVNDJkMWc0NDJFeDFkRkJKdERCLTJWVUxiWm52UFdwdmphVkhPbEtJZmVQdVJBOFQ5bVpFakN0cXNJNXhQSmlMWm5pQkFWUjJwNGFuUXQtVkdKWGhLMmRZQ0I2Q1h6UTVzSXdSdmJwVG5kR2pQTkRyYjNFbTdwa0dqdW5nWDBWR1k3bEw1c0lLLVAw?oc=5",
-      "date": "2026-06-15",
-      "source": "International Crisis Group",
-      "source_type": "tt",
-      "region": "Global",
-      "lang": "en",
-      "theme": null,
-      "via_gnews": true
-    },
-    {
-      "id": "60c23246a3953eb0",
-      "title": "When oil is scarce and debt is binding: policy sequencing under a severe energy supply shock",
-      "summary": "When oil is scarce and debt is binding: policy sequencing under a severe energy supply shock &nbsp;&nbsp; Bruegel",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZG5WNGE2NTd2UV9hN2tXQklWNzVnMXJPTmVpRG5GSmtfYTRFdnVFdk16ZmR1U194VzhkMjRGX0NISzJ6Y2RCQ19BVXJfbTg3Zi1OMkRCS01yNjVkTmt6bVFyend1WU5ickxlUkU5THV1em82X3ZzZ3IxUWtkQVRfaVRha0pwc0MtUjJ5Q05paXNKRjdOcUtXdkFOeDQ4QXFxZTZjMkJVLVN6djk5WmVuNURMZ1I1T2VOZjFWd1pR?oc=5",
-      "date": "2026-06-11",
-      "source": "Bruegel",
-      "source_type": "tt",
-      "region": "EU",
-      "lang": "en",
-      "theme": null,
-      "via_gnews": true
-    },
-    {
       "id": "3a11f39d438bfe59",
       "title": "Should SA renew its anti-piracy operation in the Mozambique Channel?",
       "summary": "Should SA renew its anti-piracy operation in the Mozambique Channel? &nbsp;&nbsp; ISS Africa",
@@ -11631,6 +11865,19 @@
       "source_type": "gov",
       "region": "FR",
       "lang": "fr",
+      "theme": null,
+      "via_gnews": true
+    },
+    {
+      "id": "a3b53afbda8350d1",
+      "title": "Between values and interests: drivers of EU aid",
+      "summary": "Between values and interests: drivers of EU aid &nbsp;&nbsp; Bruegel",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQb2xkcHc5emdZTUk1VzN5bTJBSGhXcUZNVXR0R3BObURYdzBjcGRYemtHSkFyTWhqSWpYaUVmUXJjTmZFM2NGSmttb0J5QWF6WkN4TmdRUjFwbmo2amh2bTRXSG5JazZabzktLTRUeTV4MFVEaDlCTmVqU0lJSkQ5REN1cWJaOUxu?oc=5",
+      "date": "2026-06-08",
+      "source": "Bruegel",
+      "source_type": "tt",
+      "region": "EU",
+      "lang": "en",
       "theme": null,
       "via_gnews": true
     },
@@ -11721,19 +11968,6 @@
       "source": "European External Action Service",
       "source_type": "gov",
       "region": "EU",
-      "lang": "en",
-      "theme": null,
-      "via_gnews": true
-    },
-    {
-      "id": "396d8440dc8a5602",
-      "title": "China",
-      "summary": "China &nbsp;&nbsp; Lowy Institute",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5EbFFyVVJYVV9Xejd5V0lPZko2MUxUWTZ5elhFeVBaVFJoYmlTbk50MlVwbkNWMjNvaXY5QXU4c1R1S3F1QU1qeE5ZTjdzWUd4anZnNw?oc=5",
-      "date": "2026-06-01",
-      "source": "Lowy Institute (AU)",
-      "source_type": "tt",
-      "region": "CN",
       "lang": "en",
       "theme": null,
       "via_gnews": true
@@ -11934,6 +12168,19 @@
       "via_gnews": true
     },
     {
+      "id": "e73270ac8ce2ca40",
+      "title": "Mr Felix C. Logo – Embassy of Federal Republic of Nigeria, Athens",
+      "summary": "Mr Felix C. Logo – Embassy of Federal Republic of Nigeria, Athens &nbsp;&nbsp; Federal Ministry of Foreign Affairs",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Uc0l2U3NuLVBTeDdZQlFXQko3RWtKVHgwT2F2QmhMcXRUSlZzaDhzRUI2T0xEQVpqeWlibXVfUXNmQU56VGh5RmRody1zZFFmdjh6NGJVYXlEVDVHWnd1YnJmQ3F5TnJfcjREOA?oc=5",
+      "date": "2026-05-21",
+      "source": "Nigeria — MFA",
+      "source_type": "gov",
+      "region": "Africa",
+      "lang": "en",
+      "theme": "diplomacy",
+      "via_gnews": true
+    },
+    {
       "id": "86aeb26f958a89ad",
       "title": "MFA Statement - Ministry of Foreign Affairs Republic of Poland - Gov.pl website",
       "summary": "MFA Statement - Ministry of Foreign Affairs Republic of Poland - Gov.pl website &nbsp;&nbsp; Gov.pl",
@@ -12090,19 +12337,6 @@
       "via_gnews": true
     },
     {
-      "id": "a90704191c13b69d",
-      "title": "A new strategy to contain stablecoin risks in the European Union",
-      "summary": "A new strategy to contain stablecoin risks in the European Union &nbsp;&nbsp; Bruegel",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNTZFZHY1WEZyV2Z4VnMxY191QU84R3N6bzU2UWhFX0RRb2dUZjdLaEZCeWpJaW5yUElOZzREY2VUZXl3LTBtRndKZVAtUXlCd0M4N1RCUG13eDJJY1ByODE1TEdleTFWakZjaF9QZDJxNHpQU3pOejNmeVZJdW9TZ0tOaVdiaU1RQU9vdTRxdEZYbDQ?oc=5",
-      "date": "2026-05-19",
-      "source": "Bruegel",
-      "source_type": "tt",
-      "region": "EU",
-      "lang": "en",
-      "theme": null,
-      "via_gnews": true
-    },
-    {
       "id": "295d83b8499d6ec5",
       "title": "Where is AI in GDP statistics?",
       "summary": "Where is AI in GDP statistics? &nbsp;&nbsp; Peterson Institute for International Economics",
@@ -12194,6 +12428,19 @@
       "via_gnews": true
     },
     {
+      "id": "4c5f805bf7c62476",
+      "title": "Daily News Brief - Council on Foreign Relations",
+      "summary": "Daily News Brief - Council on Foreign Relations &nbsp;&nbsp; Council on Foreign Relations",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1ETGRITnA3dkRyMVFaOVpuVFpTTGY4aHQwLURoTzA2TGxjWk9uVGtocVlKLUlOUWZ6bl9fTFNLRVU3Zk9neW9oUHJuQjg?oc=5",
+      "date": "2026-05-11",
+      "source": "Council on Foreign Relations",
+      "source_type": "tt",
+      "region": "US",
+      "lang": "en",
+      "theme": null,
+      "via_gnews": true
+    },
+    {
       "id": "3276a367c359878e",
       "title": "Anton Oleinik, A Comparative Analysis of Political and Media Discourses About Russia’s Invasion of Ukraine. Cham: Palgrave Macmillan, 2024, xx + 281pp., £109.99 ebook",
       "summary": "Anton Oleinik, A Comparative Analysis of Political and Media Discourses About Russia’s Invasion of Ukraine. Cham: Palgrave Macmillan, 2024, xx + 281pp., £109.99 ebook &nbsp;&nbsp; DIIS",
@@ -12246,6 +12493,19 @@
       "via_gnews": true
     },
     {
+      "id": "11c9347aa85634fe",
+      "title": "Ambassador Bianca Odumegwu-Ojukwu had a very constructive engagement with the Charge d’Affaires of the United States Embassy , Keith Heffern. – MFA Press Center",
+      "summary": "Ambassador Bianca Odumegwu-Ojukwu had a very constructive engagement with the Charge d’Affaires of the United States Embassy , Keith Heffern. – MFA Press Center &nbsp;&nbsp; Federal Ministry of Foreign Affairs",
+      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOZC1nbktfc0FMUGw2NmwxUnJZTV9FT1hPY2k0M3cyQi1rTnl3Y0RuVURveHhkblZtWEFyUmNVZzNwREZKODZhMTZpSzFlVzdyVWpFa1dyZkNINUU3TUNsd0s5VnFMdDRSbS1ZQjExSHQ1Wi1CU3d3Vm5wM3lvdGlrdVBfSGFuRG04NlJiZDdNdERxTVBLdmh4UWFzeWZZWkwwZVZLZ3FvTGpKQVlScEJId3NlZ2p5MXlKRnZJcGJVZnMwZUUwY3p0QS1XbVdoWjlJQ0NDb2tNQ2lrS3gyYzZIZmU2NFgxM1pBUVl2TldHeHNNLTdIVjZXbURjRTB3ZmZjVWdZ?oc=5",
+      "date": "2026-05-06",
+      "source": "Nigeria — MFA",
+      "source_type": "gov",
+      "region": "Africa",
+      "lang": "en",
+      "theme": "diplomacy",
+      "via_gnews": true
+    },
+    {
       "id": "0ffa76d4cfcff225",
       "title": "South Korean-run vessel ablaze in Strait of Hormuz; Trump says Iran fired at the ship",
       "summary": "South Korean-run vessel ablaze in Strait of Hormuz; Trump says Iran fired at the ship &nbsp;&nbsp; The Straits Times",
@@ -12254,6 +12514,19 @@
       "source": "South Korea — MOFA",
       "source_type": "gov",
       "region": "KR",
+      "lang": "en",
+      "theme": null,
+      "via_gnews": true
+    },
+    {
+      "id": "59fc1eeefa61a4cf",
+      "title": "Get a U.S. passport",
+      "summary": "Get a U.S. passport &nbsp;&nbsp; U.S. Department of State (.gov)",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1JaGpTY0RBcUhuT0hhb0pMX05leUh5M3loeUZXanFkRXdTZkI2X1FibHVhQ0NVVE5yQkJiZkZlU3d1MmNBQW1FWnM2NjlWN0xkX3dqeA?oc=5",
+      "date": "2026-05-04",
+      "source": "US State Department",
+      "source_type": "gov",
+      "region": "US",
       "lang": "en",
       "theme": null,
       "via_gnews": true
@@ -12649,6 +12922,19 @@
       "via_gnews": true
     },
     {
+      "id": "b1d75ab3213763d0",
+      "title": "US Interest in Greenland",
+      "summary": "US Interest in Greenland &nbsp;&nbsp; 5g.wilsoncenter.org",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE56THFyWkt2YWlhNGgyVUw2Tk1mVUt3SldfMVBBM2JvOGhZYi10V3hXNVEzR0xtcEt3NlpPWEE1aWZqM0JvYmE0dzhwN0dmZ250RXVTM0xGdGkxTjJ4NWVzLU5sVWxFZw?oc=5",
+      "date": "2026-04-14",
+      "source": "Wilson Center",
+      "source_type": "tt",
+      "region": "US",
+      "lang": "en",
+      "theme": null,
+      "via_gnews": true
+    },
+    {
       "id": "dc6c1972c31eefd4",
       "title": "MFA Statement - Ministry of Foreign Affairs Republic of Poland - Gov.pl website",
       "summary": "MFA Statement - Ministry of Foreign Affairs Republic of Poland - Gov.pl website &nbsp;&nbsp; Gov.pl",
@@ -12948,6 +13234,19 @@
       "via_gnews": true
     },
     {
+      "id": "efe36efa3f2d95ee",
+      "title": "Passport Photos",
+      "summary": "Passport Photos &nbsp;&nbsp; U.S. Department of State (.gov)",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5jdVdvMHFXYmdhRDNwVXBqOUNlNUYwZ1UtMjNvQXd3OVVyMm9xOXJqcDlfT3R3VDVQbHByMFB5Z2QwTVJ2RTEwMlBqazBWdG81RzRTRktNM2lDYUNoX3B4c0xpUXNLMDJpRzdiNA?oc=5",
+      "date": "2026-03-24",
+      "source": "US State Department",
+      "source_type": "gov",
+      "region": "US",
+      "lang": "en",
+      "theme": null,
+      "via_gnews": true
+    },
+    {
       "id": "ef238ad05fb12e48",
       "title": "Board of Peace and the Role of Personalised Diplomacy: Can Prabowo Successfully Navigate Public Resistance?",
       "summary": "Board of Peace and the Role of Personalised Diplomacy: Can Prabowo Successfully Navigate Public Resistance? &nbsp;&nbsp; S. Rajaratnam School of International Studies (RSIS)",
@@ -13208,6 +13507,19 @@
       "via_gnews": true
     },
     {
+      "id": "9d995c2f2d66eef1",
+      "title": "Reforming European defence procurement to boost military innovation and startups",
+      "summary": "Reforming European defence procurement to boost military innovation and startups &nbsp;&nbsp; Bruegel",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNS3FWYXRWY1BCeWZiSXByTGtoY0hCQlhfS1MxbkQtNXNlTXVUWkQ0VVhxdHVHNmRJOWhOb2dRd3VaNTVQNG9kVDg3YVR2dGdFRlhxeUdRU3Jza2h3VUZEUmtfOHVkU3RSRVZkbE9hUWNaNzliejF6QnFkRnJ2MG16SHcwRHpXOUxFR3hFY181UHU1U1g5enBfeGxmcEVTRmM2RjdvSi1VeFNrRUxsUjFrQzdZYWE?oc=5",
+      "date": "2026-03-04",
+      "source": "Bruegel",
+      "source_type": "tt",
+      "region": "EU",
+      "lang": "en",
+      "theme": "security",
+      "via_gnews": true
+    },
+    {
       "id": "22c96466692c4578",
       "title": "EUMA Launches Mission's First Civil Society Strategy",
       "summary": "EUMA Launches Mission's First Civil Society Strategy &nbsp;&nbsp; EEAS",
@@ -13244,6 +13556,19 @@
       "region": "DE",
       "lang": "de",
       "theme": null,
+      "via_gnews": true
+    },
+    {
+      "id": "78da75e180eb1fae",
+      "title": "All Nigerian Ministers of Foreign Affairs",
+      "summary": "All Nigerian Ministers of Foreign Affairs &nbsp;&nbsp; Nigeria's Ministry of Foreign Affairs",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9RU1ZCdEdwYm1peFhDSHlhOV9XYVFyY29zdzdUOWFzcUo4ZjRkZFYxdFRlSXpCR01zR0k5TWlmOW1KeHJpMFhza0dWeGVrVzFzWW1EYmxiQlltNDV5?oc=5",
+      "date": "2026-03-02",
+      "source": "Nigeria — MFA",
+      "source_type": "gov",
+      "region": "Africa",
+      "lang": "en",
+      "theme": "diplomacy",
       "via_gnews": true
     },
     {
@@ -13572,19 +13897,6 @@
       "via_gnews": true
     },
     {
-      "id": "376c590b4375962f",
-      "title": "Strategic Analysis - MP-IDSA",
-      "summary": "Strategic Analysis &nbsp;&nbsp; MP-IDSA",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9DOFVqYndtM1BBMVV1amR5X00xdENBTW1kVENhMjZnVGdNWGlrVVJnVHhtT1B0TlJEOEdkVjZrMEE1d3JJaS1NVUtQeWI0WmNSR3NXZGxR?oc=5",
-      "date": "2026-02-07",
-      "source": "IDSA — Manohar Parrikar Institute",
-      "source_type": "tt",
-      "region": "IN",
-      "lang": "en",
-      "theme": null,
-      "via_gnews": true
-    },
-    {
       "id": "155de1f7065c8f5b",
       "title": "Ministry of Defence - MP-IDSA",
       "summary": "Ministry of Defence &nbsp;&nbsp; MP-IDSA",
@@ -13669,6 +13981,19 @@
       "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9BVE9LTjQxV2xMbmxNaXVGUWtVd2VzUENIUDN6YkRXTF9yeGUzdE5VUVY5ZS1zVmhaQVF3TjlqRThNaWFSVU5kLXFmcnczS1pXSUp5U0hXVDg?oc=5",
       "date": "2026-02-05",
       "source": "IDSA — Manohar Parrikar Institute",
+      "source_type": "tt",
+      "region": "IN",
+      "lang": "en",
+      "theme": null,
+      "via_gnews": true
+    },
+    {
+      "id": "180b0c21a2872bdf",
+      "title": "U.S. Strategic Framework for the Indo-Pacific: Northeastern Dialogue 'Kolkata Chapter' - Event Report",
+      "summary": "U.S. Strategic Framework for the Indo-Pacific: Northeastern Dialogue 'Kolkata Chapter' - Event Report &nbsp;&nbsp; orfonline.org",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNzQtTGR3SEE4SEpVUnRILVZtVDctVWhHbnFLOVBJajZnNFBfTlZxMGdHNFEzSUMzNUh5QS1Qc1p5YVAxV28ySlRMNFJxZ080R1FzaHNHdEItMklURE0tbEJBSU5NU1JHZG1STHNhN2RaNTBtcmVYZVFZSnhfUkpvQVhQdFRiX25BQ1hQS1JyQ3pyTkswckRFRWxadFpLcl9mQ2VIa243aWM4WmVSak9qSE10anpOMW9tS0lIaXhHeVFoQmhfekpLaXln?oc=5",
+      "date": "2026-02-05",
+      "source": "ORF — Observer Research Foundation",
       "source_type": "tt",
       "region": "IN",
       "lang": "en",
@@ -14118,19 +14443,6 @@
       "via_gnews": true
     },
     {
-      "id": "b368e4102c5c2c59",
-      "title": "Poderes Notariales",
-      "summary": "Poderes Notariales &nbsp;&nbsp; Consulado General y Centro de Promoción en Miami",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4tV3RTRUkwNU16LTA0VWFNVXdFS2VOdnZjenpmdlFUeldFSDUyMGduRkpBMG54NG00bEltM0NSdFNqNkV5aUU3bFBQVDZFV0xMUDdLbFBCTFU2UmlkMXEyNUZJbllzR1E?oc=5",
-      "date": "2026-01-05",
-      "source": "Argentina — Cancillería",
-      "source_type": "gov",
-      "region": "LatAm",
-      "lang": "es",
-      "theme": null,
-      "via_gnews": true
-    },
-    {
       "id": "cb66fdeb9dc52285",
       "title": "México condena intervención militar en Venezuela",
       "summary": "México condena intervención militar en Venezuela &nbsp;&nbsp; Gob MX",
@@ -14141,19 +14453,6 @@
       "region": "LatAm",
       "lang": "es",
       "theme": "security",
-      "via_gnews": true
-    },
-    {
-      "id": "ef031318663d2482",
-      "title": "The Embassy",
-      "summary": "The Embassy &nbsp;&nbsp; Ministerio de Relaciones Exteriores, Comercio Internacional y Culto |",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE95eHI4RHdaTjVBWmp4c2QtYUlyR0ZXMEk3V0t5WGxEa25Ga3ZvMFdDTlp0ellkakxWSjREbEM4Skw0dEFHRDZ0VkhhWldIUUQ1eFB5TjlTOXpkWGR5bHlTRQ?oc=5",
-      "date": "2026-01-02",
-      "source": "Argentina — Cancillería",
-      "source_type": "gov",
-      "region": "LatAm",
-      "lang": "es",
-      "theme": "economy",
       "via_gnews": true
     },
     {
@@ -14404,19 +14703,6 @@
       "via_gnews": true
     },
     {
-      "id": "e86a48fea0960242",
-      "title": "From strategy to doctrine: the next steps for European economic security",
-      "summary": "From strategy to doctrine: the next steps for European economic security &nbsp;&nbsp; Bruegel",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZjJyQkF3Uy1wVE1DYlkwNVJ3amZqN0RPbjZHa0ozVng1am5Ub2tpVXhCc1ZlNFM3VUpvT2xnQnN5dVpKV3pRMVM4SVVPbUJtbHJyNUpUTGxDeXlpZWF6WDMzYzQyX3pQRWJJd0RsTlZyaHFmMWhTVWFxYzBIYUdoOXJpNWJSc3Itblg1NWhOYkRrekw3Rlhr?oc=5",
-      "date": "2025-12-02",
-      "source": "Bruegel",
-      "source_type": "tt",
-      "region": "EU",
-      "lang": "en",
-      "theme": "security",
-      "via_gnews": true
-    },
-    {
       "id": "ebabc9526e20441a",
       "title": "European security in a time of war: Standing with Ukraine, against Russia and without the US",
       "summary": "European security in a time of war: Standing with Ukraine, against Russia and without the US &nbsp;&nbsp; Centre for European Reform (CER)",
@@ -14586,6 +14872,19 @@
       "via_gnews": true
     },
     {
+      "id": "befe7da0b19cba1c",
+      "title": "Europe’s electricity capacity mechanisms need to be better coordinated",
+      "summary": "Europe’s electricity capacity mechanisms need to be better coordinated &nbsp;&nbsp; Bruegel",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQXJaODQwS2hYRDhlcGpuZ1ZxNnZ2S0Q4YlRKUS1OX1lpN3hkZ1MtT3lQSnFieXV1SkRUSzBmSnREaWRGeklUQ3ZyQTBNTnVBaFJrclFfX3pzVEFxRmlCdmp2TVJ3djhvOXRhcDZSaDlXVzVvcU5xOWxlOUd1LXhKNnlyRC04VXlseENoRTN6aTBEUkxZVmRYSFVRNnVNTWhUNUM0SnVR?oc=5",
+      "date": "2025-11-18",
+      "source": "Bruegel",
+      "source_type": "tt",
+      "region": "EU",
+      "lang": "en",
+      "theme": null,
+      "via_gnews": true
+    },
+    {
       "id": "39e4bffb65a80ade",
       "title": "The North Atlantic Treaty",
       "summary": "The North Atlantic Treaty &nbsp;&nbsp; North Atlantic Treaty Organization | NATO",
@@ -14651,6 +14950,19 @@
       "via_gnews": true
     },
     {
+      "id": "50ddd35eb5facd41",
+      "title": "Nigeria and Germany Deepen Strategic Ties at the 5th Bi-National Commission. – MFA Press Center",
+      "summary": "Nigeria and Germany Deepen Strategic Ties at the 5th Bi-National Commission. – MFA Press Center &nbsp;&nbsp; Federal Ministry of Foreign Affairs",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWi1HcXVKWl9FSUlfMkhQemwyc1ZGeHhnaFJYaUh3Y2lCV0ZoU0R6YXIwRUpIa3ZPU1YtSk4weFRqNnd5aG54TmZKcVdBUy10Y1N1cVlCaFAtcWFuczhyRV9jOENZekZPemxDTzgwaEJQdWhreDRvV09LRDJ4U283VDFucjNUbF9MRWpabXlRTi1wNTlkaFREOFdZam9SU2g1T1cxcmRqdFFla0lEOWVqRA?oc=5",
+      "date": "2025-11-06",
+      "source": "Nigeria — MFA",
+      "source_type": "gov",
+      "region": "Africa",
+      "lang": "en",
+      "theme": "diplomacy",
+      "via_gnews": true
+    },
+    {
       "id": "a4b20b0acf896105",
       "title": "CO25222 | Significance of the Saudi-Pakistani Defence Agreement – A Strategic Opportunity for China",
       "summary": "CO25222 | Significance of the Saudi-Pakistani Defence Agreement – A Strategic Opportunity for China &nbsp;&nbsp; S. Rajaratnam School of International Studies (RSIS)",
@@ -14687,6 +14999,19 @@
       "region": "CN",
       "lang": "en",
       "theme": null,
+      "via_gnews": true
+    },
+    {
+      "id": "736de2629352a390",
+      "title": "Welcome to GovMail, Powered by GBB",
+      "summary": "Welcome to GovMail, Powered by GBB &nbsp;&nbsp; Federal Ministry of Foreign Affairs",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE10MW9yOUltTWhMT01rUDBRTFFoMGp1eWFZRXFwVU5td18tTGgyNWpWNzFOZ1NNWXFiZS1jMEtUR3RMT1NUZEJxUw?oc=5",
+      "date": "2025-11-02",
+      "source": "Nigeria — MFA",
+      "source_type": "gov",
+      "region": "Africa",
+      "lang": "en",
+      "theme": "diplomacy",
       "via_gnews": true
     },
     {
@@ -14791,6 +15116,19 @@
       "region": "DK",
       "lang": "en",
       "theme": null,
+      "via_gnews": true
+    },
+    {
+      "id": "f59cc43c6a8f8aef",
+      "title": "Citizen’s Helpdesk – Embassy of Nigeria in Bissau, Guinea-Bissau",
+      "summary": "Citizen’s Helpdesk – Embassy of Nigeria in Bissau, Guinea-Bissau &nbsp;&nbsp; Nigeria's Ministry of Foreign Affairs",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Ia2hoOG5UYzlqR0NFUUtyQVJpcU40bGtwZW1IYWdWejI5TV9pZ3JldTgxQXljUnRlWk8takZ4ZnV4UGV6OXE0cHI0V25lcGpfQXVsN2VseWJxSVF4RDliczcyOWw?oc=5",
+      "date": "2025-10-26",
+      "source": "Nigeria — MFA",
+      "source_type": "gov",
+      "region": "Africa",
+      "lang": "en",
+      "theme": "diplomacy",
       "via_gnews": true
     },
     {
@@ -14911,19 +15249,6 @@
       "via_gnews": true
     },
     {
-      "id": "69c091ec3d3d22ec",
-      "title": "What Germany’s medium-term fiscal plan means for Europe",
-      "summary": "What Germany’s medium-term fiscal plan means for Europe &nbsp;&nbsp; Bruegel",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZ3NYd21nVXU1bW5tRlgxVG9pQkFRX01BQVgzWHZqNF9TWUNNUFZtVHdLaVpad0I5aWFzWjRqYnBWX1J6TEZEdkxwb1FpeHRmYlN0ZDVZNGp2LUpGZkRxVWk1YzRLLVFEZk5lMzJnWWVvQWlyVndTMm5icWM2Y0hLVUN1YV9JSUY5cFdDUUF0Tlc?oc=5",
-      "date": "2025-10-22",
-      "source": "Bruegel",
-      "source_type": "tt",
-      "region": "EU",
-      "lang": "en",
-      "theme": "economy",
-      "via_gnews": true
-    },
-    {
       "id": "bd7cf579ff5e831b",
       "title": "Solicitud de cita previa para la nacionalidad española por la Ley de Memoria Democrática",
       "summary": "Solicitud de cita previa para la nacionalidad española por la Ley de Memoria Democrática &nbsp;&nbsp; Ministerio de Asuntos Exteriores, Unión Europea y Cooperación",
@@ -14976,16 +15301,16 @@
       "via_gnews": true
     },
     {
-      "id": "faa0981d3e9b62a3",
-      "title": "Europe’s dependence on US foreign military sales and what to do about it",
-      "summary": "Europe’s dependence on US foreign military sales and what to do about it &nbsp;&nbsp; Bruegel",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcTFhTVE3bmxfbnhuVDRtLWNyd3lwbVVXS2R0UGs0eWV1VTcwYkxQYUQ2VnNMbjNQNUpmaDZHTlkydHRwWjZkR3k5OTBtQ21mRk9ISHVqcEtNWmt4VmVhdTJnV09pS3NXcHRnLXdYN3I4WnhGelludUR3WFprTzdwRElPc2ZfY2MtVXc0aGZ5X05PZ1R6RzRRNVB2R2w2QVRqUkxLNQ?oc=5",
+      "id": "f313244e2897f2b4",
+      "title": "India’s Climate Transparency Gap: Why Delay Undermines Credibility",
+      "summary": "India’s Climate Transparency Gap: Why Delay Undermines Credibility &nbsp;&nbsp; orfonline.org",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZU1SWkRTS2tyVnZqdEZVbEVDd3dJMDhiMC1oRTRRZFhxMk55ZUZ5R0c3ZEN1NnZTSk1RZG02WkZicE5FekN6eTF5dllKRkRuWUlzRjNzUDBIWTkxXzBQX3RMMjZCMFp3d2dUTFBIdjdzbDZKZ0FPOXltRExEZmwwUDB4bUpDQ2laU2lyVlpOME1jeVh0Z0plZlk1UnV0Vllvbk1WZEpjQQ?oc=5",
       "date": "2025-10-13",
-      "source": "Bruegel",
+      "source": "ORF — Observer Research Foundation",
       "source_type": "tt",
-      "region": "EU",
+      "region": "IN",
       "lang": "en",
-      "theme": "security",
+      "theme": "climate",
       "via_gnews": true
     },
     {
@@ -15015,19 +15340,6 @@
       "via_gnews": true
     },
     {
-      "id": "225ccc4829560294",
-      "title": "Sovereignty in All but Name: Israel’s Quickening Annexation of the West Bank",
-      "summary": "Sovereignty in All but Name: Israel’s Quickening Annexation of the West Bank &nbsp;&nbsp; International Crisis Group",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOVjZITnNGVUxyZzVydVVldUQ0TWFNN1pUdk5oWGZzWDZPVHZQSkN5VzB3S01WRm1MMWxkQ2gyRzBBcGlMd0NERVkwbFVUQVdFQ3o3NWZwdkZuMUFsYzdwTHJPeVBOV3JnOHozUThWZjQ1bkNZUXBsaWJvMkp5ckVJY2Q1SExIODRwWmswYVVmYjJLVlQ1Q3pjSzBfOEJhaHpZMzlTNVpaMkdqT2hKelJEbHR2NW81NGg0QmIxM2EwenoxYTJzY0xwcFBUWjE4bllvRV9z?oc=5",
-      "date": "2025-10-09",
-      "source": "International Crisis Group",
-      "source_type": "tt",
-      "region": "Global",
-      "lang": "en",
-      "theme": null,
-      "via_gnews": true
-    },
-    {
       "id": "ac4f0cdd1520cc56",
       "title": "Preventing health-related job loss",
       "summary": "Preventing health-related job loss &nbsp;&nbsp; RAND",
@@ -15036,6 +15348,19 @@
       "source": "RAND",
       "source_type": "tt",
       "region": "US",
+      "lang": "en",
+      "theme": null,
+      "via_gnews": true
+    },
+    {
+      "id": "f06f6e9911f58667",
+      "title": "The macroeconomic impact of ageing, EU immigration policy and pension expenditures",
+      "summary": "The macroeconomic impact of ageing, EU immigration policy and pension expenditures &nbsp;&nbsp; Bruegel",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOanBPQUpqMXJrR0NVOWRKYmNNMXlNNXlBM1NReGZJM3RtQVZUUG9ZdjlQYUdLQldMU0xFakZOdjM3OW5ER05rODlxVFFIa0xmRlV5c2tMOGR2Z1pyWjJPdDlnclVjQVJvOHVtb3ZOU0dlLTNaSnN1dkthS2NLRFJzN0FGRkQxWVpGaV9iMjFRQVZSTE91MWIxcjlNWUhPTDJ3QkhCb1B6ZG5vMGJrX0FkT29n?oc=5",
+      "date": "2025-10-07",
+      "source": "Bruegel",
+      "source_type": "tt",
+      "region": "EU",
       "lang": "en",
       "theme": null,
       "via_gnews": true
@@ -15116,6 +15441,19 @@
       "region": "RU",
       "lang": "en",
       "theme": "security",
+      "via_gnews": true
+    },
+    {
+      "id": "9df670b0d72aa22d",
+      "title": "European exports in geopolitical storms",
+      "summary": "European exports in geopolitical storms &nbsp;&nbsp; Bruegel",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1vSDExOE1xMFo4dElwOFVaQXI0aGdRZ3JwanZxbXBXZUVDZDUzdDg4d0RlX3Blb0NyNVp1T3dwcVhYOXpaajZabjlXaXpyNlZnR0xFT0drbUwzLTd1U0NpRDdBY2xxNi1BX3JKMTh4ZlFCbFA3c3BmLUMxVkp3M1U?oc=5",
+      "date": "2025-09-30",
+      "source": "Bruegel",
+      "source_type": "tt",
+      "region": "EU",
+      "lang": "en",
+      "theme": null,
       "via_gnews": true
     },
     {
@@ -15210,16 +15548,16 @@
       "via_gnews": true
     },
     {
-      "id": "7f29a2ec0dd34a77",
-      "title": "Economic development, carbon emissions and climate policies",
-      "summary": "Economic development, carbon emissions and climate policies &nbsp;&nbsp; Bruegel",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVVp1elZ4SVRLcFhtSGh5dEZIZHNjd1RXZGRHNloxZEZLSnBnZ0NKdURjYzBNR3JhU3N5OVdUdVRkQTFyOHZaUXpoa1NxZFFJQmk1cXlQZi0za29oenVSby1EdDdDenZGSzRHUElmSU13UXRXWm13bkNtWF8zSWI4Z3RhVXlJN2hiY1ItZTNlT2lCYkV3N1p6VHVteGw?oc=5",
+      "id": "99f233ec8e07c521",
+      "title": "PISM",
+      "summary": "PISM &nbsp;&nbsp; pism.pl",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNGxWZjNPZUhfNlBLajdHR083eGxSVXJJYWFGRE1kdTIwVUw3ZF81Q3JkRlU3VURBXzQ0NzEtSWp3U2lNbDlZRE44RHJ2R3hyNUxnNDNGZG1NdElaRURQaFlWd1dBOFNTQWEzamxRb1VWd242WTNfdXdJQ0xEOVNVYnRuNXprYS1hQ3RQSlI5ZllDM3B6bldrS0RzSS1nZklfY3BGaVNyRlFzQzF6OWpR?oc=5",
       "date": "2025-09-08",
-      "source": "Bruegel",
+      "source": "PISM (PL)",
       "source_type": "tt",
-      "region": "EU",
+      "region": "PL",
       "lang": "en",
-      "theme": "climate",
+      "theme": null,
       "via_gnews": true
     },
     {
@@ -15249,6 +15587,19 @@
       "via_gnews": true
     },
     {
+      "id": "a16b0acf98af29ef",
+      "title": "A Migration Miracle? Indian Migration to Germany: Opportunities and Challenges",
+      "summary": "A Migration Miracle? Indian Migration to Germany: Opportunities and Challenges &nbsp;&nbsp; Stiftung Wissenschaft und Politik (SWP)",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcmoxUFJxd3FPVkVZdHRTNXdQU2lrLVdxc1oxNFBLQ3pGWWNLakt2UmpTTjlWM2haNnAtUnRVblpkOEh5aW54ZW9KQ2FnSUl3a1pDNXpyZjBjS3JfWGVwZHpxYzR0TG9XdjgzMTJVMkx1YUtKWnFBNzVybDdqMTVOc25HbXpkRk41SmVNSG1DNVAweEthUjVQWF9aNi1TaEJJeTI0?oc=5",
+      "date": "2025-09-04",
+      "source": "SWP Berlin (DE)",
+      "source_type": "tt",
+      "region": "IN",
+      "lang": "en",
+      "theme": null,
+      "via_gnews": true
+    },
+    {
       "id": "67df895a6a662f32",
       "title": "The Transformation of the Chinese People's Liberation Army into a 'World-class Military'",
       "summary": "The Transformation of the Chinese People's Liberation Army into a 'World-class Military' &nbsp;&nbsp; Stiftung Wissenschaft und Politik (SWP)",
@@ -15259,19 +15610,6 @@
       "region": "CN",
       "lang": "en",
       "theme": "security",
-      "via_gnews": true
-    },
-    {
-      "id": "36a8e47a911350c9",
-      "title": "Is Europe ready for a major banking crisis?",
-      "summary": "Is Europe ready for a major banking crisis? &nbsp;&nbsp; Bruegel",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBHYzZCSUYtd0Y5cjF6ay1paV9EbERzdThwUzFQSTRtSFhMY2tzRmFDaHZjNm5ZSThBTkFTRTVuUjYzZHZia2ZSTWM1Q1MzTmp0T0xsa2lLV1Q2ZkRCU05jNXhyVEt3SUk0ak5hdlkwZmdYN09WUGtQVnpsVnM?oc=5",
-      "date": "2025-09-02",
-      "source": "Bruegel",
-      "source_type": "tt",
-      "region": "EU",
-      "lang": "en",
-      "theme": null,
       "via_gnews": true
     },
     {
@@ -15314,19 +15652,6 @@
       "via_gnews": true
     },
     {
-      "id": "d311af9160896ed5",
-      "title": "Exemption of Visa (Short-Term Stay)",
-      "summary": "Exemption of Visa (Short-Term Stay) &nbsp;&nbsp; Ministry of Foreign Affairs of Japan",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE10ZE1pTFllb2VaTEdBRTZPOWlfazVJLTRpQTdVQ19sM0FsZkR5Y0NoWTIxUTk0VmhkNjNvWmFxZWNsendpcFN0UFJOZU5xY1RjVGg4STJ6UnBOWGJUZVp5NTdMaXpIRUtKaVE?oc=5",
-      "date": "2025-09-01",
-      "source": "Japan — MOFA",
-      "source_type": "gov",
-      "region": "JP",
-      "lang": "en",
-      "theme": "diplomacy",
-      "via_gnews": true
-    },
-    {
       "id": "6e28eb8ba6323fa8",
       "title": "Seoul plans sharp cuts to overseas aid in 2026 budget",
       "summary": "Seoul plans sharp cuts to overseas aid in 2026 budget &nbsp;&nbsp; The Korea Herald",
@@ -15337,6 +15662,19 @@
       "region": "KR",
       "lang": "en",
       "theme": null,
+      "via_gnews": true
+    },
+    {
+      "id": "e1a622b9edb05dc8",
+      "title": "Ebute-Meta train station – Embassy of Nigeria in Monrovia, Liberia",
+      "summary": "Ebute-Meta train station – Embassy of Nigeria in Monrovia, Liberia &nbsp;&nbsp; Nigeria's Ministry of Foreign Affairs",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBCZkdKVHZWZl82elhRcEE1OVBmQVh3VmdGVmplMDNEUFNrOXdUd3ZiZXZaaXBJclZhbGR5dkxlRDFHSWFFWkJUY0U0clF4NWY0SC1xRG5vR1N1R3NxNmVqRm4ycXk1eFRZcC1reVc3amhRdVcxVXU4dGJ5MA?oc=5",
+      "date": "2025-08-28",
+      "source": "Nigeria — MFA",
+      "source_type": "gov",
+      "region": "Africa",
+      "lang": "en",
+      "theme": "diplomacy",
       "via_gnews": true
     },
     {
@@ -15418,11 +15756,37 @@
       "via_gnews": true
     },
     {
+      "id": "47063c9bf553ed79",
+      "title": "Mexico Travel Advisory | Travel.State.gov",
+      "summary": "Mexico Travel Advisory | Travel.State.gov &nbsp;&nbsp; U.S. Department of State (.gov)",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZ2hpeW03MXFKbjU2TUdlRlh1dDYzd1pOczhQdEdndGRsZURQUnhUY0tGdzE3QmxuMl9VUm5OQ3JXMjFCQXN0c1dWLU54NElRbzRIcDBSWG95eTJKS2NzU0YzaHNOVzFITGhoc01ZMHlxeUhNUlpNN3NzN0prQ2huWExJT2M?oc=5",
+      "date": "2025-08-12",
+      "source": "US State Department",
+      "source_type": "gov",
+      "region": "US",
+      "lang": "en",
+      "theme": null,
+      "via_gnews": true
+    },
+    {
       "id": "4a39fe31ba617199",
       "title": "India Travel Advisory | Travel.State.gov",
       "summary": "India Travel Advisory | Travel.State.gov &nbsp;&nbsp; U.S. Department of State (.gov)",
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTXJtTFpkTV8yNkIyeW1Sdks4TUdXbktwOFl3aTl3eGdGSnJ3Z01KVkg3WVhROENwMDdGaEtYbnVYVmgtSy1ybWxGX0ZycTZDVkZPbmFRWEhkT0E5ZDBmeGRYMUxYcy16eC1sTnZNc3FkazVjZ0k0bmVSTTVYdGdYem9LYw?oc=5",
       "date": "2025-08-12",
+      "source": "US State Department",
+      "source_type": "gov",
+      "region": "US",
+      "lang": "en",
+      "theme": null,
+      "via_gnews": true
+    },
+    {
+      "id": "d5bb47fba7c4b833",
+      "title": "International Travel",
+      "summary": "International Travel &nbsp;&nbsp; U.S. Department of State (.gov)",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0wUEdhMlJXNWtfSXRpaHdkc3FSTlhkMmJQV2xVX0ZENjFuNjFXNmtJTDRNTUpVMjR5Y2JIZTdEU2tLRnYwcFFVS1FPRXViQXA3RnRrM2R6NGRlVFVhaTZKWXg3WQ?oc=5",
+      "date": "2025-08-11",
       "source": "US State Department",
       "source_type": "gov",
       "region": "US",
@@ -15452,6 +15816,19 @@
       "source": "PISM (PL)",
       "source_type": "tt",
       "region": "PL",
+      "lang": "en",
+      "theme": null,
+      "via_gnews": true
+    },
+    {
+      "id": "791249b788e028f2",
+      "title": "Welcome back",
+      "summary": "Welcome back &nbsp;&nbsp; Federal Ministry of Education, Nigeria",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBFa2syOUdtUUJTVGVQVEhqd1hrMThGNVJmZGp3NkhEa0F0Qm1pb2dWb21XRzIxYlAtXzdtT19udmpQaVg5cHVqUFNDUFRmaGJsVzR2bTYyTFIzblVUUnpF?oc=5",
+      "date": "2025-08-01",
+      "source": "Nigeria — MFA",
+      "source_type": "gov",
+      "region": "Africa",
       "lang": "en",
       "theme": null,
       "via_gnews": true
@@ -15496,19 +15873,6 @@
       "via_gnews": true
     },
     {
-      "id": "d25b0a843b14f32a",
-      "title": "The European single market: restarting the perpetual revolution",
-      "summary": "The European single market: restarting the perpetual revolution &nbsp;&nbsp; Bruegel",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOT2p0WGZSMkNHSEFXS2F0ZnV5cTVTV19OUG5qVWJyOGdOX050TmN0Xy1zWkJIS1R0MGtLdWN5dEkzaWxkNU5ZMzljVFY5NW5yZGtrOHQyY2QwYml1QzZWZmE0R1BRekVubV91ZnhjZjBFVWxTMklJQTZrWjludk0wTkVDV1NodzQxeHZhbEdrUkNuamtSUWFn?oc=5",
-      "date": "2025-07-18",
-      "source": "Bruegel",
-      "source_type": "tt",
-      "region": "EU",
-      "lang": "en",
-      "theme": null,
-      "via_gnews": true
-    },
-    {
       "id": "5a1d2928f8f6f2fa",
       "title": "Policy",
       "summary": "Policy &nbsp;&nbsp; Valdai Club",
@@ -15522,19 +15886,6 @@
       "via_gnews": true
     },
     {
-      "id": "25974a56cf380007",
-      "title": "A smart European strategy for electric vehicle investment from China",
-      "summary": "A smart European strategy for electric vehicle investment from China &nbsp;&nbsp; Bruegel",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQXFsbER1SW4wMDJLb3ZDUkFLTkxmZF9VUU16RnNQYjZ0Uk9XbzBfZTc1WGhWVE9jaFJZNjlKSzR1RnJXNnVnQ2t3Y1R6bWxMSW9ScjFmdjd6NVpSZ3I2QnliU05tUVpsZWlGVm9OTVZONm96cjY1LV9UQnM4UHpuemRGY2NxVlQzQW9BdW4xREhfV1RCNFhlT213?oc=5",
-      "date": "2025-07-16",
-      "source": "Bruegel",
-      "source_type": "tt",
-      "region": "CN",
-      "lang": "en",
-      "theme": "economy",
-      "via_gnews": true
-    },
-    {
       "id": "48cded58128a90f5",
       "title": "Key Outcomes: 55th Organization of American States (OAS) General Assembly June 25-27, 2025",
       "summary": "Key Outcomes: 55th Organization of American States (OAS) General Assembly June 25-27, 2025 &nbsp;&nbsp; U.S. Mission to the Organization of American States (.gov)",
@@ -15545,6 +15896,19 @@
       "region": "LatAm",
       "lang": "en",
       "theme": null,
+      "via_gnews": true
+    },
+    {
+      "id": "14704877a7312920",
+      "title": "European Union fiscal rules: it’s already time to reform the reform",
+      "summary": "European Union fiscal rules: it’s already time to reform the reform &nbsp;&nbsp; Bruegel",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSy1CMDZkMlp3UDZMM2VueG54czdqZmo0RV8tRnk2ZC1PYUhvRmh2dXpHdWJ4SVNYN0NYZ0k0VFdiZ0RVb1pMUzJBWXRwQmtTUnhtNWsyV1pzcUduLUNCcElELU5PcGRwVGcxQTBhR0pHOWcwd2Z0YVkyTE5VS1hmSG5laEJLOVBNR0szRlN5ajBlTWhpekE?oc=5",
+      "date": "2025-07-15",
+      "source": "Bruegel",
+      "source_type": "tt",
+      "region": "EU",
+      "lang": "en",
+      "theme": "economy",
       "via_gnews": true
     },
     {
@@ -15597,6 +15961,19 @@
       "region": "PL",
       "lang": "en",
       "theme": "diplomacy",
+      "via_gnews": true
+    },
+    {
+      "id": "f556f248a282b619",
+      "title": "OSCE welcomes the adoption of the Strategy for Integrated Border Management 2025–2029",
+      "summary": "OSCE welcomes the adoption of the Strategy for Integrated Border Management 2025–2029 &nbsp;&nbsp; OSCE Mission to Bosnia and Herzegovina",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE15TmQtOXZVNEd0Tm1TYzcwcVdfald5cE9lSHU5Z0M3Qkl2V2J6c0dTMHFjYnJUZjRyaTlWNUFEZnBvYzN5cFNEZWRleHZKMDI5WjFUa0pNZG1XaVBoMkZyVE44TEx1VGZfWnJzTlln?oc=5",
+      "date": "2025-07-04",
+      "source": "OSCE",
+      "source_type": "io",
+      "region": "EU",
+      "lang": "en",
+      "theme": null,
       "via_gnews": true
     },
     {
@@ -15665,32 +16042,6 @@
       "via_gnews": true
     },
     {
-      "id": "01d1096468614a94",
-      "title": "No Safe Harbor: Evaluating the Risk of China's Port Projects in Latin America and the Caribbean",
-      "summary": "No Safe Harbor: Evaluating the Risk of China's Port Projects in Latin America and the Caribbean &nbsp;&nbsp; CSIS | Center for Strategic and International Studies",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE44aEZXVldTdHBkX29zaUVtZGJpd25LcE5qMVBSQWtKRE5NMnl6TFBGZ3hPTXNsZ2hNazByeV9YVjdRZDA5YnRsc1lxaUE2RnFtVFlqRkYyZUF1cmkwUU5DYkdCbw?oc=5",
-      "date": "2025-06-26",
-      "source": "CSIS",
-      "source_type": "tt",
-      "region": "CN",
-      "lang": "en",
-      "theme": null,
-      "via_gnews": true
-    },
-    {
-      "id": "2ccab5e251fece4a",
-      "title": "The Hague Summit Declaration",
-      "summary": "The Hague Summit Declaration &nbsp;&nbsp; North Atlantic Treaty Organization | NATO",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPOHBTTkVIQUVXTGVIdG54d0IzbUttMllMb09FSWIxdThVcU5ORFJndHpMeWdkclZfWTRvX1oxcUk0dDNBcEVIMG9uWnFQeEEzYTlSTVFfbFp3OTk4UEo1TmhKT2E4QkltTkhkcGFkSlBvaXJ2ZWhkMGkxTHE0Sm8tU1pEVXN3aThLN1Z6MV9PM0liQlBzYnY1X01tR1gyU0E1MDBoOHducnhSZWVpNmhlTUNQRElMa1U?oc=5",
-      "date": "2025-06-25",
-      "source": "NATO",
-      "source_type": "io",
-      "region": "Global",
-      "lang": "en",
-      "theme": "security",
-      "via_gnews": true
-    },
-    {
       "id": "d3ce1a06422e0d9c",
       "title": "NATO Summit 2025, 24-Jun-2025 | NATO Event",
       "summary": "NATO Summit 2025, 24-Jun-2025 | NATO Event &nbsp;&nbsp; North Atlantic Treaty Organization | NATO",
@@ -15756,6 +16107,19 @@
       "via_gnews": true
     },
     {
+      "id": "976653e8ed0855f5",
+      "title": "Visas – Nigeria Consulate, Dubai, UAE",
+      "summary": "Visas – Nigeria Consulate, Dubai, UAE &nbsp;&nbsp; Nigeria's Ministry of Foreign Affairs",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB5Z01Qdk94am04NlAyd05RMkJsUURWek56S2xwejlaSUU4NEFNTGZ0cF8yTWhoTWk2WU9OdjZNT29wOWtsaGVnc3VUR2NISlRBYzE4?oc=5",
+      "date": "2025-06-21",
+      "source": "Nigeria — MFA",
+      "source_type": "gov",
+      "region": "Africa",
+      "lang": "en",
+      "theme": "diplomacy",
+      "via_gnews": true
+    },
+    {
       "id": "7511f64a153f59bd",
       "title": "Seabed warfare",
       "summary": "Seabed warfare &nbsp;&nbsp; Ministère des Armées",
@@ -15766,6 +16130,32 @@
       "region": "FR",
       "lang": "fr",
       "theme": null,
+      "via_gnews": true
+    },
+    {
+      "id": "0aaa7db22965cc6d",
+      "title": "Mission Officers – Embassy of Nigeria in Libreville, Gabon",
+      "summary": "Mission Officers – Embassy of Nigeria in Libreville, Gabon &nbsp;&nbsp; Nigeria's Ministry of Foreign Affairs",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1VVmdfLUJjRlUyaHdBSHliLVNILV9HRUx5cnM5dWgxSTNlSTJWeVM1SHJsWGZNd0hkeTNkcmVMRzZ2YWUwakg2VnFsakhaUDZyUTdUbm1SNDJaVmhX?oc=5",
+      "date": "2025-06-21",
+      "source": "Nigeria — MFA",
+      "source_type": "gov",
+      "region": "Africa",
+      "lang": "en",
+      "theme": "diplomacy",
+      "via_gnews": true
+    },
+    {
+      "id": "e0d5c79c91a2701b",
+      "title": "Citizen’s Helpdesk – Nigeria Consulate, Dubai, UAE",
+      "summary": "Citizen’s Helpdesk – Nigeria Consulate, Dubai, UAE &nbsp;&nbsp; Nigeria's Ministry of Foreign Affairs",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1Oc1UxUHZRLUdyaDByNDhfU0Mzd3hOWFI0NEdtSFU4V0MwNGNjUkFRQklsM0pUZ0pyalEwOWJZQ0JoSE5XUE9RTXl6czFFZkpNT0ZqemZWdUNNWnZFMHZRekpYbw?oc=5",
+      "date": "2025-06-21",
+      "source": "Nigeria — MFA",
+      "source_type": "gov",
+      "region": "Africa",
+      "lang": "en",
+      "theme": "diplomacy",
       "via_gnews": true
     },
     {
@@ -15860,6 +16250,32 @@
       "via_gnews": true
     },
     {
+      "id": "6e095225ef8aed44",
+      "title": "Ministry of Foreign Affairs",
+      "summary": "Ministry of Foreign Affairs &nbsp;&nbsp; Nigeria's Ministry of Foreign Affairs",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5DLUlSM3dBX2FrdDhUZ2xwZS05ZFVBLVNIZXk1d2NZeE15RUp5UXdHRGZKbFdnU0t4OE5SRFBkWDlxNlBKS2poZFBXdU5MWXhMYWpmVjgtR0FVV2J5V2lmYkRyelJoaG1rcVZmZHVsOVJHZUhz?oc=5",
+      "date": "2025-06-12",
+      "source": "Nigeria — MFA",
+      "source_type": "gov",
+      "region": "Africa",
+      "lang": "en",
+      "theme": "diplomacy",
+      "via_gnews": true
+    },
+    {
+      "id": "05e015a7b47354ea",
+      "title": "Ministry of Foreign Affairs",
+      "summary": "Ministry of Foreign Affairs &nbsp;&nbsp; Nigeria's Ministry of Foreign Affairs",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE95VUZwS3h6UDh6YnVzVTV4NW5TbkplZkJqZGdidUlEbWZ3R0hTeFVzbU5TZ3dacUJwZWY2NUpscWJ1VEdDYVB4a3BXM1FqaEpNaS1CZDVEanhVb2RBcnM1VnpXcHhxR3Rr?oc=5",
+      "date": "2025-06-12",
+      "source": "Nigeria — MFA",
+      "source_type": "gov",
+      "region": "Africa",
+      "lang": "en",
+      "theme": "diplomacy",
+      "via_gnews": true
+    },
+    {
       "id": "68c309c6b818ab34",
       "title": "Forces armées dans la Zone-sud de l'océan Indien (FAZSOI)",
       "summary": "Forces armées dans la Zone-sud de l'océan Indien (FAZSOI) &nbsp;&nbsp; Ministère des Armées",
@@ -15873,6 +16289,45 @@
       "via_gnews": true
     },
     {
+      "id": "c116e6de549f6885",
+      "title": "Subject To Regularization – Nigeria High Commission in Nairobi, Kenya",
+      "summary": "Subject To Regularization – Nigeria High Commission in Nairobi, Kenya &nbsp;&nbsp; Nigeria's Ministry of Foreign Affairs",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9CWjdvMkpmbXZEenJSTXJzcHBzcjVwcEs2NkRTcUZCN185bGdETGFBM09HZjNFb3JCTnM3Q3d1Z0l6bEZESkYwTFVZT1JHYVNvNHpVcXpZT2JtSkU?oc=5",
+      "date": "2025-06-10",
+      "source": "Nigeria — MFA",
+      "source_type": "gov",
+      "region": "Africa",
+      "lang": "en",
+      "theme": "diplomacy",
+      "via_gnews": true
+    },
+    {
+      "id": "5f06b33fb751e704",
+      "title": "Beijing’s Middle East Playbook in a Changing Global Order",
+      "summary": "Beijing’s Middle East Playbook in a Changing Global Order &nbsp;&nbsp; orfonline.org",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeFNMdTFrUnoxUmZ4NmdobXNtRXRFdWxUZTNvaXVFREo2YTBJUmszY0c1TkJ1UnI0YldJcm56R1VBbGtzZUJhWDBnWGJ5RElyWHlyd3NhWTdvMXU1ZkViNmpUVV9ScEpscUJydkhBU3BsQUd4OS1pX2xHVEhaaGlLZ1lZWmVZQm5mTGxUa3JZcHd3VXk0YXZV?oc=5",
+      "date": "2025-06-10",
+      "source": "ORF — Observer Research Foundation",
+      "source_type": "tt",
+      "region": "CN",
+      "lang": "en",
+      "theme": null,
+      "via_gnews": true
+    },
+    {
+      "id": "f0e0397d023ea125",
+      "title": "Transit Visa – Nigeria Consulate, Buea, Cameroon",
+      "summary": "Transit Visa – Nigeria Consulate, Buea, Cameroon &nbsp;&nbsp; Nigeria's Ministry of Foreign Affairs",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA2MExNX2RrSE1hcTIyOGlBOU9VNVRJREV0QnVqMTR4LVZEanJ6bms4MTJWSUE4S3JzRVdsY2JVMUpWV1N3TndhMkRUdFZPYV9MNUhrcjVidlBRN2NOUWFpczBzTQ?oc=5",
+      "date": "2025-06-09",
+      "source": "Nigeria — MFA",
+      "source_type": "gov",
+      "region": "Africa",
+      "lang": "en",
+      "theme": "diplomacy",
+      "via_gnews": true
+    },
+    {
       "id": "936dc9e2a674f64b",
       "title": "The EU sets out its International Digital Strategy",
       "summary": "The EU sets out its International Digital Strategy &nbsp;&nbsp; EEAS",
@@ -15883,6 +16338,45 @@
       "region": "EU",
       "lang": "en",
       "theme": "technology",
+      "via_gnews": true
+    },
+    {
+      "id": "fd5ef9b69ff9f849",
+      "title": "Mission Officers – Nigeria Consulate, Guangzhou, China",
+      "summary": "Mission Officers – Nigeria Consulate, Guangzhou, China &nbsp;&nbsp; Nigeria's Ministry of Foreign Affairs",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE03WWNya3NOeDMweWR2cm5ETjdUZDdLZnQ3SHZjQjZwbG83OVpaQWQxYno5LW5CWkFjaHVBSmpab0lMNWxpTWR1eUx6SDEybDlaS1U3RE5qQkx0TTg?oc=5",
+      "date": "2025-06-09",
+      "source": "Nigeria — MFA",
+      "source_type": "gov",
+      "region": "Africa",
+      "lang": "en",
+      "theme": "diplomacy",
+      "via_gnews": true
+    },
+    {
+      "id": "2fe7493cbb704593",
+      "title": "Embassy of Federal Republic of Nigeria, Athens – Ministry of Foreign Affairs, Nigeria",
+      "summary": "Embassy of Federal Republic of Nigeria, Athens – Ministry of Foreign Affairs, Nigeria &nbsp;&nbsp; Federal Ministry of Foreign Affairs",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9zMm8xaDdPcTNybGllWDBUb054UHNzOV9MamNtczVTanNDTDQwdEhNUmJSRmExcFA4RGh1M1g3elEtYXZ0ck5rd0ZMT3o?oc=5",
+      "date": "2025-06-09",
+      "source": "Nigeria — MFA",
+      "source_type": "gov",
+      "region": "Africa",
+      "lang": "en",
+      "theme": "diplomacy",
+      "via_gnews": true
+    },
+    {
+      "id": "eadb157760463174",
+      "title": "Document Authentication – Embassy of Federal Republic of Nigeria, Athens",
+      "summary": "Document Authentication – Embassy of Federal Republic of Nigeria, Athens &nbsp;&nbsp; Federal Ministry of Foreign Affairs",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0zWDZNWGp5N1Zja2k0LUxyaU9OZVIyaWJZSW8tTWlvUFdOUzVjYldqTC1Mdy1vUmJkTF8tcFE5bG9mcUZtdnNtVU9ndFYwSkNiWWFWOFVWVEs4blpjZ1ZPTEVJOWxFYlM0anBqWXp6WWxTQkRHQ1dLTmxn?oc=5",
+      "date": "2025-06-09",
+      "source": "Nigeria — MFA",
+      "source_type": "gov",
+      "region": "Africa",
+      "lang": "en",
+      "theme": "diplomacy",
       "via_gnews": true
     },
     {
@@ -16523,32 +17017,6 @@
       "via_gnews": true
     },
     {
-      "id": "117eca4df5644d0b",
-      "title": "Cost of Politics in India - Report Brainstorming",
-      "summary": "Cost of Politics in India - Report Brainstorming &nbsp;&nbsp; orfonline.org",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNX1IzU0tTVWVNS1k0SFV3cEFqVEUtUXd4YlRzT1d5OWdIZVA4RHQzaVdobi02aUhuTXQybmxUS0hYaGgwaEN2ODJhaW9xLTYzelAwRUZKYVBwTjRMREQxZEsxektSc1JFcnhfa2hYdGpZeU11Y0VZQkRYQ1k4WTlVMHFKbHM?oc=5",
-      "date": "2025-03-25",
-      "source": "ORF — Observer Research Foundation",
-      "source_type": "tt",
-      "region": "IN",
-      "lang": "en",
-      "theme": null,
-      "via_gnews": true
-    },
-    {
-      "id": "58cfe1460294a03a",
-      "title": "TURISTAS",
-      "summary": "TURISTAS &nbsp;&nbsp; Ministerio de Relaciones Exteriores, Comercio Internacional y Culto |",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0wcTdvb1NYMy10bWJqY2FoM2g5ZTg5ajREZURNWlQ4TDNMeGphQmpBSkU1WUtIUXVYa0hONjV1Tk8wbmdIckh6clhEalJkMWRCZ1pTaWxvZw?oc=5",
-      "date": "2025-03-21",
-      "source": "Argentina — Cancillería",
-      "source_type": "gov",
-      "region": "LatAm",
-      "lang": "es",
-      "theme": "economy",
-      "via_gnews": true
-    },
-    {
       "id": "415a0bb3113bc5d9",
       "title": "STRATEGIC FILE",
       "summary": "STRATEGIC FILE &nbsp;&nbsp; pism.pl",
@@ -16806,19 +17274,6 @@
       "region": "UK",
       "lang": "en",
       "theme": null,
-      "via_gnews": true
-    },
-    {
-      "id": "0d2a695c05598e60",
-      "title": "The European Union’s new fiscal framework: a good start, but challenges loom",
-      "summary": "The European Union’s new fiscal framework: a good start, but challenges loom &nbsp;&nbsp; Bruegel",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZDdpOFdzWVk1bDk3VkZkaG5YQnB3ZF82RHNjNmxDaExJNi1OdnN3ZklMSHNEME1sVEx2cjlBTFF4X0pwZnZMd19ONDktTlpiczh5cVB0ZUs0NEpkRE56OXl4U1ExTTJRSUdWRlJDeXZObm13NnNJTml0ZHlobmdPVGZmN0JHa0FQZVlPMk1fUHN6S2NLdmhpTmlkU0VXWDdLYlE?oc=5",
-      "date": "2025-02-17",
-      "source": "Bruegel",
-      "source_type": "tt",
-      "region": "EU",
-      "lang": "en",
-      "theme": "economy",
       "via_gnews": true
     },
     {
@@ -17108,6 +17563,19 @@
       "via_gnews": true
     },
     {
+      "id": "7a288b0531e61f2a",
+      "title": "Long-term care policies in practice: a European perspective",
+      "summary": "Long-term care policies in practice: a European perspective &nbsp;&nbsp; Bruegel",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOOHpyY2F2NFozaHFMX0FPYzFWcmJkRzZGelNlUlVpeFZ4MGx2SVFmUWFtOHNxajR1SEVWbGdmcUltbk5uNGlFckN1MXRRZjBLajdwX2p3NWxQdlhmeDBYYmpBVWVqcVgtcFhvLXo1YUJyUUtyNFVqRUpaSWJUNXZ5alB4QkxDbGRUNUxNQ2dzV1BzbXhUdEE?oc=5",
+      "date": "2024-12-17",
+      "source": "Bruegel",
+      "source_type": "tt",
+      "region": "EU",
+      "lang": "en",
+      "theme": null,
+      "via_gnews": true
+    },
+    {
       "id": "8cc5573a088b9976",
       "title": "Statement on behalf of Canada, Australia, and New Zealand (CANZ) At the Sixty-Sixth Meeting of The Executive Council",
       "summary": "Statement on behalf of Canada, Australia, and New Zealand (CANZ) At the Sixty-Sixth Meeting of The Executive Council &nbsp;&nbsp; Australian Government Department of Foreign Affairs and Trade",
@@ -17173,6 +17641,19 @@
       "via_gnews": true
     },
     {
+      "id": "51eb0ba2da72b9ae",
+      "title": "Decarbonising for competitiveness: four ways to reduce European energy prices",
+      "summary": "Decarbonising for competitiveness: four ways to reduce European energy prices &nbsp;&nbsp; Bruegel",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNd0szbUFLM0ltaDRSWThBUUxLb1k0ZG42dGF3c2RPendLcXFtZ0dKY0tqVmIxQ09wMWhWTTE5MnFDRGRoRVQ2M1djWDFBMmpBNGs3dEo1aVVULTRxak9MaHMtMmJLM3hiTFhxV3BsdmVrWjVXTWl5aG4ycjMtZmVYQzNfSmVmZHlrLXlJZ0YtS2RHSjdOTllQdmNxT3JiWTBVWXRPVkNGVDI4UQ?oc=5",
+      "date": "2024-12-05",
+      "source": "Bruegel",
+      "source_type": "tt",
+      "region": "EU",
+      "lang": "en",
+      "theme": null,
+      "via_gnews": true
+    },
+    {
       "id": "55126ea29da091ca",
       "title": "The rise and fall of Pacific Northwest drug policy reform, 2020-2024",
       "summary": "The rise and fall of Pacific Northwest drug policy reform, 2020-2024 &nbsp;&nbsp; Brookings",
@@ -17209,19 +17690,6 @@
       "region": "EU",
       "lang": "en",
       "theme": null,
-      "via_gnews": true
-    },
-    {
-      "id": "81b897f50639ba3f",
-      "title": "An investment strategy to keep the European Green Deal on track",
-      "summary": "An investment strategy to keep the European Green Deal on track &nbsp;&nbsp; Bruegel",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNN2Rvc0NwaFY4Qy1XcVhXNXJFRnVMODJQaHNZVGdjNzZNdUtjNEFuYlhmX05jWVFjT056aHI3YXJiQm9EWGxIbkQ3ZTN2TmpOUWxNR3RCUDdHd0xDbTZmRW1vcGRVMzZQU1RtbE14R2NWSmpsdjY1aHR4Vi1zVVptTG1mZExVcDd4cTZyN002Wjc?oc=5",
-      "date": "2024-12-02",
-      "source": "Bruegel",
-      "source_type": "tt",
-      "region": "EU",
-      "lang": "en",
-      "theme": "economy",
       "via_gnews": true
     },
     {
@@ -17404,6 +17872,19 @@
       "region": "US",
       "lang": "en",
       "theme": null,
+      "via_gnews": true
+    },
+    {
+      "id": "4f32e3ed5d8af0d8",
+      "title": "A European defence industrial strategy in a hostile world",
+      "summary": "A European defence industrial strategy in a hostile world &nbsp;&nbsp; Bruegel",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZU9NVW9NemN3aXF2LWRiRi1odG94alVhbGhick43cUlWSk9JeUNlZVZPUkhjd1pkc3BZWVN3eEJEazVpbFNITXR3bXV0NWxhOWRyWGZnMW1GeWs1MHp3MVZ4X012X3N3bkJrOGJGR29QUlV4a3pCVXczTWdFVG1kczVNS3ppVmtqZHZsNFR4aHg?oc=5",
+      "date": "2024-11-20",
+      "source": "Bruegel",
+      "source_type": "tt",
+      "region": "EU",
+      "lang": "en",
+      "theme": "security",
       "via_gnews": true
     },
     {
@@ -17602,19 +18083,6 @@
       "via_gnews": true
     },
     {
-      "id": "d0f999213e70f700",
-      "title": "Europe’s 2040 climate target: four critical risks and how to manage them",
-      "summary": "Europe’s 2040 climate target: four critical risks and how to manage them &nbsp;&nbsp; Bruegel",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNWRQU2JFMUowNmJCNmV5V3pzMUlMd0pDT3ZGX1pxSEE5VVJ3bHU3VjRlWXVWOFdNaHJkZ1VSWEZfalk0d2NmUFZNMHdrd2pQRkduYW1uNmJudzluSkFzNElGcjc4bHFMTTNWWnh1RW0zZVFiSk9kNF9EQ3pTTTRnWnQ0dWhIWXJfZzZhSXBrUDZIYUxfaHpldTFFc2FQWVB1ZmlaYWR5cw?oc=5",
-      "date": "2024-10-03",
-      "source": "Bruegel",
-      "source_type": "tt",
-      "region": "EU",
-      "lang": "en",
-      "theme": "climate",
-      "via_gnews": true
-    },
-    {
       "id": "2d3d653b5c1dc0f8",
       "title": "SIPRI Yearbook 2024, Summary in Catalan",
       "summary": "SIPRI Yearbook 2024, Summary in Catalan &nbsp;&nbsp; Stockholm International Peace Research Institute",
@@ -17680,6 +18148,19 @@
       "via_gnews": true
     },
     {
+      "id": "5648b7c98b7012ea",
+      "title": "Pursuing the Value of Healthcare in the Central Europe Region",
+      "summary": "Pursuing the Value of Healthcare in the Central Europe Region &nbsp;&nbsp; GLOBSEC",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPNmdkU3c0WmpCc3BtQXdFU3dZX3RJamNPOUJ6cjM0NFRWZzZVQ2FCbF9YejFxeDQ4aXJVdTJaZmNwdHhuU2twRHV0bFd4dWFMTnU2S2VXdDR6d1YzckhxUUo1M0FYelpSYlFjRXFoaWtDLUlObllfV2ZZLXJ6Q25TcEgzU3JnTlI2SE43bllnRllvNXFDNDdUR293OFBoU2JGZi01UTR5QzcxZV9KYzBSV0dqYTBJVjFUaTJ0QVJQOXZ0SmF0X3pYdTZrSExfQnlEX1ZKSQ?oc=5",
+      "date": "2024-09-25",
+      "source": "GLOBSEC",
+      "source_type": "tt",
+      "region": "EU",
+      "lang": "en",
+      "theme": null,
+      "via_gnews": true
+    },
+    {
       "id": "e45de3e67f5c7fe4",
       "title": "Cook Islands and Niue audiences to enjoy Australian content as Indo-Pacific Broadcasting Strategy continues to roll out",
       "summary": "Cook Islands and Niue audiences to enjoy Australian content as Indo-Pacific Broadcasting Strategy continues to roll out &nbsp;&nbsp; Australian Government Department of Foreign Affairs and Trade",
@@ -17690,6 +18171,19 @@
       "region": "AU",
       "lang": "en",
       "theme": "diplomacy",
+      "via_gnews": true
+    },
+    {
+      "id": "f4ffd3ab2fee679f",
+      "title": "Financing European air defence through European Union debt",
+      "summary": "Financing European air defence through European Union debt &nbsp;&nbsp; Bruegel",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObnUzbmdBR1hmcTlQWUZMNEdHU2ZXSE9TU1lyNU43ZUp2N2xkelQxQzFuRVhWVm1UVmNVdFU1NGRPVGZ5MkZCTmZEN3lmT3VVUjNHSUdxNC1FOVBRWldMYUFXcGlhZEpDQkhQVnp3NlhtSDhWcDRuR2I5WUpEOVRzbXpQWjA5Wnp5TDNoTTlCQS1YM2hfY2VvWEJFQQ?oc=5",
+      "date": "2024-09-17",
+      "source": "Bruegel",
+      "source_type": "tt",
+      "region": "EU",
+      "lang": "en",
+      "theme": "security",
       "via_gnews": true
     },
     {
@@ -17714,6 +18208,19 @@
       "source": "Centre for European Reform (CER)",
       "source_type": "tt",
       "region": "UK",
+      "lang": "en",
+      "theme": null,
+      "via_gnews": true
+    },
+    {
+      "id": "76d0d65a7ffa5671",
+      "title": "The three pillars of effective European Union competition policy",
+      "summary": "The three pillars of effective European Union competition policy &nbsp;&nbsp; Bruegel",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWE5nam5kdmQ0ak9HUG9SRzFzU2p4dUxISHM5dU5oSGR4WkpWLWg0N0Z5MUZrSUZJTlNWRUJ3V3dSNEJnWjlGQ0F2cFg2dHRiYWVDTzhGNDRpSkU2SzJtSnk1d1VHTmVRWkxGdmlFSUU1NWVoMDJKYVRSS3Z4LUU4TlY0eTIzYVNtSXBveGV2bFhoeC02dGJjd0V3?oc=5",
+      "date": "2024-09-10",
+      "source": "Bruegel",
+      "source_type": "tt",
+      "region": "EU",
       "lang": "en",
       "theme": null,
       "via_gnews": true
@@ -17836,6 +18343,19 @@
       "via_gnews": true
     },
     {
+      "id": "af220be043396f66",
+      "title": "Citizen’s Helpdesk – Embassy of Nigeria, Tokyo, Japan",
+      "summary": "Citizen’s Helpdesk – Embassy of Nigeria, Tokyo, Japan &nbsp;&nbsp; Nigeria's Ministry of Foreign Affairs",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5RQUZLNUJuX3JHZ0M2aExsaVp3R3FrRlFVX3VMYUZPeDExM2c2dVhYOU0wYUNpS3Y2aVBiT0tCQjBMN19fN2xkNk42dkU5alN1SHc1RFFNNkhjeG0xTzBNcU9hQQ?oc=5",
+      "date": "2024-08-16",
+      "source": "Nigeria — MFA",
+      "source_type": "gov",
+      "region": "Africa",
+      "lang": "en",
+      "theme": "diplomacy",
+      "via_gnews": true
+    },
+    {
       "id": "c6af76fbfb7471f1",
       "title": "CO24114 | THE COMPLEXITY IN SINGAPORE-MYANMAR RELATIONS",
       "summary": "CO24114 | THE COMPLEXITY IN SINGAPORE-MYANMAR RELATIONS &nbsp;&nbsp; S. Rajaratnam School of International Studies (RSIS)",
@@ -17888,6 +18408,19 @@
       "via_gnews": true
     },
     {
+      "id": "5e3254b3a7d4429e",
+      "title": "Embassy of Nigeria, Bern, Switzerland – Ministry of Foreign Affairs, Nigeria",
+      "summary": "Embassy of Nigeria, Bern, Switzerland – Ministry of Foreign Affairs, Nigeria &nbsp;&nbsp; Nigeria's Ministry of Foreign Affairs",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBKaUxuVDJpMDhXZ01OOVJTX3dvb3JkRTdFbDlvVHVLaTNTR2pCZjdHN1pWbEZPNGluOGM3d3l6cm5aZFhCc1hXT3RB?oc=5",
+      "date": "2024-08-05",
+      "source": "Nigeria — MFA",
+      "source_type": "gov",
+      "region": "Africa",
+      "lang": "en",
+      "theme": "diplomacy",
+      "via_gnews": true
+    },
+    {
       "id": "5672f48bc380fe8b",
       "title": "Colombia abstains from Organization of American States’ Venezuelan resolution",
       "summary": "Colombia abstains from Organization of American States’ Venezuelan resolution &nbsp;&nbsp; Latin America Reports",
@@ -17922,6 +18455,19 @@
       "source": "Carnegie China",
       "source_type": "tt",
       "region": "CN",
+      "lang": "en",
+      "theme": null,
+      "via_gnews": true
+    },
+    {
+      "id": "6d959d8baf0102b1",
+      "title": "The changing dynamics of the Western Balkans on the road to European Union membership: an update",
+      "summary": "The changing dynamics of the Western Balkans on the road to European Union membership: an update &nbsp;&nbsp; Bruegel",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZ1VpT0JUWG5xZDNDOEdJVjFzdnpEQmQxRlBORHBMa3FGTG5KZHF4bzQ2WG1rcnRNSmlYS0ozQzF5bjF1RXRTaWxaMEF1T1pxZXFPb0tyX1d1enFjYnFSLThIN0xtWVI5b3BpT1h1YjBuMUV4anptSW50aV9xTDlCdlo2SDNWWkhGOWlKYTBpZnNoWVhrRHlfS09lN2drNldJWUFOVzNCd1lxNHlH?oc=5",
+      "date": "2024-07-22",
+      "source": "Bruegel",
+      "source_type": "tt",
+      "region": "EU",
       "lang": "en",
       "theme": null,
       "via_gnews": true
@@ -18057,19 +18603,6 @@
       "via_gnews": true
     },
     {
-      "id": "49a6c1be2bed4589",
-      "title": "How to finance the European Union’s building decarbonisation plan",
-      "summary": "How to finance the European Union’s building decarbonisation plan &nbsp;&nbsp; Bruegel",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUXk0bFBQNlp5T3JMUDc0R0RrYVgxbTVxWENXbW9sREpCejRBdjk3eElMVFRKdnh2dHF6dlNoMUtRZm5zOXpVVlJGLWlVa1pJVmt2YlBWMF9JQy1Ob285NTVhRlJvV1J1UGtIWFZxdDdaNEFXaWZUT0JUUkc4aFNkbkw1VXpqcUNGR1QxUFhxS2ZRRVZTUWxmTmdB?oc=5",
-      "date": "2024-07-02",
-      "source": "Bruegel",
-      "source_type": "tt",
-      "region": "EU",
-      "lang": "en",
-      "theme": null,
-      "via_gnews": true
-    },
-    {
       "id": "c783481c0a45cbd2",
       "title": "National security strategy",
       "summary": "National security strategy &nbsp;&nbsp; Auswärtiges Amt",
@@ -18171,32 +18704,6 @@
       "region": "DE",
       "lang": "en",
       "theme": null,
-      "via_gnews": true
-    },
-    {
-      "id": "fd9ada2b13606767",
-      "title": "The implications of the European Union’s new fiscal rules",
-      "summary": "The implications of the European Union’s new fiscal rules &nbsp;&nbsp; Bruegel",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE92R2pyeURlMGR2RjlVNjRENkRRZWV0c0JCTWdVc0JvdWoyeEFOM3FwSDBXOVFzQk5hSmdFV21hX29Lb3hKMFRkUG1KZG1CMzVZWUpsSGdLWndFMWUzT1RLNVM4WU1GTnA3SlhMTlJCRkw?oc=5",
-      "date": "2024-06-21",
-      "source": "Bruegel",
-      "source_type": "tt",
-      "region": "EU",
-      "lang": "en",
-      "theme": "economy",
-      "via_gnews": true
-    },
-    {
-      "id": "251e7f79d1bc5350",
-      "title": "The implications of the European Union’s new fiscal rules",
-      "summary": "The implications of the European Union’s new fiscal rules &nbsp;&nbsp; Bruegel",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMklMUW9FN1Rua1ZpTDYxOUxFWmthU1NEa0ZYeUxfd0wxeWxzRVRXb2g0SkY3M19OSkVMNFJyZV83Rmd6NThpaFpiNGM0MmNELTdPVzRnc3VoM0lpZW1lTUp5QVZEdXJOTTkteFhsNGVPQ2h2TXNYcUZoSi04cW5iRVN0UV8xMWx3YkE?oc=5",
-      "date": "2024-06-20",
-      "source": "Bruegel",
-      "source_type": "tt",
-      "region": "EU",
-      "lang": "en",
-      "theme": "economy",
       "via_gnews": true
     },
     {
@@ -18460,19 +18967,6 @@
       "via_gnews": true
     },
     {
-      "id": "b0e56ccfbcd8cf72",
-      "title": "Unpacking China’s industrial policy and its implications for Europe",
-      "summary": "Unpacking China’s industrial policy and its implications for Europe &nbsp;&nbsp; Bruegel",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNaDFvQTROckJtT0JWNHJUNHlEVVExb2VHaFZmV0k4Tl8yRDZUeWdoalFoS1FycHAyUW91azNFUm9RX29KY1BKYWVmcGtES0xoLS1YUzdnNmhvak1vWGZtUVFJN3FmZEtXangtUm1UdHdmU1ptVlVYRkl3WWV3VndGbmFna01DY3J1bUI4bTJsOXl2MTdNcTBkdXFsekpRTVJUU3c?oc=5",
-      "date": "2024-05-13",
-      "source": "Bruegel",
-      "source_type": "tt",
-      "region": "CN",
-      "lang": "en",
-      "theme": null,
-      "via_gnews": true
-    },
-    {
       "id": "cf8c946329f674a0",
       "title": "Benefits of Access to Same-Sex Marriage Are Unambiguously Positive",
       "summary": "Benefits of Access to Same-Sex Marriage Are Unambiguously Positive &nbsp;&nbsp; RAND",
@@ -18577,19 +19071,6 @@
       "via_gnews": true
     },
     {
-      "id": "d913618dbf963a96",
-      "title": "Mapping the Literature on Development Assistance in Health: A Bibliometric Analysis",
-      "summary": "Mapping the Literature on Development Assistance in Health: A Bibliometric Analysis &nbsp;&nbsp; orfonline.org",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWVQ0YmNEWUNpcDFlUTdSSGpXYXZtSEtkdUE4VnVHcWl3Z0Nfa0ljUFFkLVprS3VETFJvNnpEemhrMTgxb0V2bm9XUWdnOGFGVkRIWk50NG9OWkhaZ1RVbkNsWDF4c3VyMHlkdjEtZVBPVkl0bFVpbVZISnpFS2ozZVRzU0dTbnRNZUF1ei1OVkZKazdUX3JtZi1jVlZvX3ZuNjhtYm5HQ0RQYVczcy1MVFc0dVVnRnlM?oc=5",
-      "date": "2024-04-22",
-      "source": "ORF — Observer Research Foundation",
-      "source_type": "tt",
-      "region": "IN",
-      "lang": "en",
-      "theme": null,
-      "via_gnews": true
-    },
-    {
       "id": "afc92423db608db5",
       "title": "Calming the Long War in the Philippine Countryside",
       "summary": "Calming the Long War in the Philippine Countryside &nbsp;&nbsp; International Crisis Group",
@@ -18663,6 +19144,19 @@
       "source": "OAS — Organization of American States",
       "source_type": "io",
       "region": "LatAm",
+      "lang": "en",
+      "theme": null,
+      "via_gnews": true
+    },
+    {
+      "id": "520c903f938f4c14",
+      "title": "Policy Brief",
+      "summary": "Policy Brief &nbsp;&nbsp; NUPI",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOYUVOc2w4YnY0N3VwMVc5NVN6NDJCREJsQVMwVEU2c2tNclkwaTZYdERNNGpiMHpxOWtFSVp0ZWZOc09KTHRYVFAzUjNaRmJpVDNOZ2p6TkV4TmZyRW9ZeEVSNHNMd3dxQm1ObUFFUmNGaDFweGR5ZHBxU3NjZ1NtaEk0enJReHBoODgyWE1tZ01KZw?oc=5",
+      "date": "2024-03-28",
+      "source": "NUPI (NO)",
+      "source_type": "tt",
+      "region": "NO",
       "lang": "en",
       "theme": null,
       "via_gnews": true
@@ -18807,19 +19301,6 @@
       "source_type": "tt",
       "region": "FR",
       "lang": "fr",
-      "theme": null,
-      "via_gnews": true
-    },
-    {
-      "id": "c4f9580928392ef6",
-      "title": "“Risks, Resilience, Response (3R) – India-EU Cooperation on Russian and Chinese Disinformation and Propaganda”",
-      "summary": "“Risks, Resilience, Response (3R) – India-EU Cooperation on Russian and Chinese Disinformation and Propaganda” &nbsp;&nbsp; pism.pl",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9wamozSUp3SU1qNVpNTy1YVUx6eU5LWnlZbG92ck93RVVmd1dHYnVlNG10OEhKNklyVEVHUDFNYmFDcGoySmNSZEUzTHZvLXZmNjlUVHE0MjloQXdOZVFDZ0hrY2J4SHM4LUx4Zw?oc=5",
-      "date": "2024-03-09",
-      "source": "PISM (PL)",
-      "source_type": "tt",
-      "region": "RU",
-      "lang": "en",
       "theme": null,
       "via_gnews": true
     },
@@ -19214,6 +19695,19 @@
       "via_gnews": true
     },
     {
+      "id": "a35ee57576544929",
+      "title": "Making industrial policy work: a case study on the European Battery Alliance Academy",
+      "summary": "Making industrial policy work: a case study on the European Battery Alliance Academy &nbsp;&nbsp; Bruegel",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeXdYdFZHUTJuMW1zZTZZclZaUnlMT0Z0cWlyNC1UNjdMSjJWQmpuWW10OXhZVlVVZkp5d2RMempyNjZOUV9HMWFTSVdfZkpMLWUyUWpXTm1SRkM3WjhQRTRRR2J6clFmbFhnWVJ1WXNhU013ck44X1V5UWRRSjVZRnh2OGxmNEptNG9CR0N4SzdBS3NrNWthLXA4cmJTZ1lMTWpEUmtVZEtkRHdYenY1OFln?oc=5",
+      "date": "2024-01-16",
+      "source": "Bruegel",
+      "source_type": "tt",
+      "region": "EU",
+      "lang": "en",
+      "theme": null,
+      "via_gnews": true
+    },
+    {
       "id": "6e39c00ea1300d0e",
       "title": "Advice for South African Citizens Travelling Abroad",
       "summary": "Advice for South African Citizens Travelling Abroad &nbsp;&nbsp; DIRCO",
@@ -19578,6 +20072,19 @@
       "via_gnews": true
     },
     {
+      "id": "2cd0f4a17612da4f",
+      "title": "Compliance principles for the Digital Markets Act",
+      "summary": "Compliance principles for the Digital Markets Act &nbsp;&nbsp; Bruegel",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcng4U3E4TGs1NDJ4TVU3SE9veFBKTjAzSW9KcUhTVS1ka09QUTRlM2ZmaVRsTXZUVzNGUnFPMjdnejVEZW91WFEyN3laSzJlOVZwaUt5Q0ZTaGpOQmNrQmh5V01hWW9JMC1NT0RJTWhtMExrcjJTQ2RZd1ExSi15WGhtUk4?oc=5",
+      "date": "2023-11-16",
+      "source": "Bruegel",
+      "source_type": "tt",
+      "region": "EU",
+      "lang": "en",
+      "theme": "technology",
+      "via_gnews": true
+    },
+    {
       "id": "1fbe3b1d166293c5",
       "title": "Dichiarazione di Valore",
       "summary": "Dichiarazione di Valore &nbsp;&nbsp; Ministero degli Affari Esteri e della Cooperazione Internazionale",
@@ -19617,6 +20124,19 @@
       "via_gnews": true
     },
     {
+      "id": "73aeec3d5faa2e2e",
+      "title": "Apply now",
+      "summary": "Apply now &nbsp;&nbsp; UN Careers",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1EV0dZalhXVS10NjhPVjhnOUpsVW1mZy1wMmsxVEJ5cC1TZGhLczNLSEZVbnhGOXJUSWxBR0E2N1BHTHNBS2Q0Yg?oc=5",
+      "date": "2023-11-09",
+      "source": "United Nations",
+      "source_type": "io",
+      "region": "Global",
+      "lang": "en",
+      "theme": null,
+      "via_gnews": true
+    },
+    {
       "id": "a3fda90b42ce6576",
       "title": "Top story - The European Parliament’s Sakharov Prize 2023 - Parliament honours Jina Mahsa Amini and Iranian women protesters",
       "summary": "The European Parliament's 2023 Sakharov Prize for Freedom of Thought has been awarded to Jina Mahsa Amini and the Woman, Life, Freedom movement in Iran. Source : © European Union, 2023 - EP",
@@ -19651,19 +20171,6 @@
       "source": "South Korea — MOFA",
       "source_type": "gov",
       "region": "KR",
-      "lang": "en",
-      "theme": null,
-      "via_gnews": true
-    },
-    {
-      "id": "01f9f1e56ace48a8",
-      "title": "How To Apply",
-      "summary": "How To Apply &nbsp;&nbsp; UN Careers",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE81MUQyMFlkNG9kdzR5M3VCVFhvTDVzbVVQSVpDaFdmUG9MN1BERTR4LVBwVnpuclBxWFpYbWczVkI1THlBVjlncVd3WQ?oc=5",
-      "date": "2023-11-07",
-      "source": "United Nations",
-      "source_type": "io",
-      "region": "Global",
       "lang": "en",
       "theme": null,
       "via_gnews": true
@@ -19773,19 +20280,6 @@
       "via_gnews": true
     },
     {
-      "id": "ea9772e111291f00",
-      "title": "Pre-election Monitoring of Facebook in the Slovak Information Space Final Report",
-      "summary": "Pre-election Monitoring of Facebook in the Slovak Information Space Final Report &nbsp;&nbsp; GLOBSEC",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPX3EzLW9RMmxEdzlnNHNVRzB2ejRqV1ZVZ25hVTVoTnozTlhVX2IyX3hrT0RaQy1pd1RBNFlpdGtHTnZ2Tzlsd3B4SzlWV2xxOWNxSWRETE9qNjlhWGYwSWFwTnRZdzcxQVJsZ1Myb09INUFmWVg5eXpFRkQ2QTVFU1RaVkd4QlA5NGo1aXloZFkxVFpzN1g2dGtuS3lwY3lsek15Y1pWNVc0Tk56c1k5RWphUC1yelQzT0E?oc=5",
-      "date": "2023-10-10",
-      "source": "GLOBSEC",
-      "source_type": "tt",
-      "region": "EU",
-      "lang": "en",
-      "theme": null,
-      "via_gnews": true
-    },
-    {
       "id": "c50dcb763195a897",
       "title": "Vladimir Putin Meets with Members of the Valdai Discussion Club. Transcript of the Plenary Session of the 20th Annual Meeting",
       "summary": "Vladimir Putin Meets with Members of the Valdai Discussion Club. Transcript of the Plenary Session of the 20th Annual Meeting &nbsp;&nbsp; Valdai Club",
@@ -19796,6 +20290,19 @@
       "region": "RU",
       "lang": "en",
       "theme": null,
+      "via_gnews": true
+    },
+    {
+      "id": "7722670b76e7a326",
+      "title": "Joint Statement on the Australia-United Kingdom Strategic Dialogue on Gender Equality",
+      "summary": "Joint Statement on the Australia-United Kingdom Strategic Dialogue on Gender Equality &nbsp;&nbsp; Australian Government Department of Foreign Affairs and Trade",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeVNxUWs5dFFybTNkaEVyVWY3WVJNOUc0QVc4XzBZN2RHMFVsV1BwNnp5ZUg0ZkVTOGpSWVpENjFPRmk5eXdmVEozdDV5di1xdTY1STJEM19qTndtb1pFVG5hdWpCX2JUVnV4YXkxbGd0dUNqYURULVZWMExpSDhyZjNIdXRXLWE5ZXBXYWZDSV8xOWZCX3RoRkg2U245RFBRN0ZFR3dRaHpwQlZ4V1J0ZEZUa21tWGY1aXc?oc=5",
+      "date": "2023-10-04",
+      "source": "Australia — DFAT",
+      "source_type": "gov",
+      "region": "AU",
+      "lang": "en",
+      "theme": "diplomacy",
       "via_gnews": true
     },
     {
@@ -20735,6 +21242,19 @@
       "via_gnews": true
     },
     {
+      "id": "5613df2cf445d92a",
+      "title": "PISM",
+      "summary": "PISM &nbsp;&nbsp; pism.pl",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQW5majNzdko3dDhmemxPaEtEdkRuTWpVRkRPc3ZmR0dkaUhqZmxuX3dnQ0RVdVd2LWtBMXdLNkxwdTZqbXJLaDk5ZU1WdkFuNEthX2JtcjJJeTI2Q0V0M2ZkWVcwbXp6YnhSd2pmN2hRbFZhQ3N1dlJIRlFuM3NjTUF1WXdiVUxDYWZTRlVwNXU?oc=5",
+      "date": "2023-06-08",
+      "source": "PISM (PL)",
+      "source_type": "tt",
+      "region": "PL",
+      "lang": "en",
+      "theme": null,
+      "via_gnews": true
+    },
+    {
       "id": "27fba9be09d696b1",
       "title": "Publications",
       "summary": "Publications &nbsp;&nbsp; rrfmonitor.ceps.eu",
@@ -20784,6 +21304,19 @@
       "region": "RU",
       "lang": "en",
       "theme": "security",
+      "via_gnews": true
+    },
+    {
+      "id": "c2830621a2911c63",
+      "title": "Adjusting to the energy shock: the right policies for European industry",
+      "summary": "Adjusting to the energy shock: the right policies for European industry &nbsp;&nbsp; Bruegel",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQXpXUDBhWW8wU1FYR2Z3QjM3TXBOa2xYcE44b2RZM1o5YzFqb05YS1ZiTEtqdG54cEU0d3RoNGJIRTc0RTFSVXhPRU5QRndTWTJSb0hGMzhITXZhRE15UEVjNFUxSlh3VTd1TVZZNHFReGNfel8ydjBNbTlHOXNLeHJEbnd3QXJUTnZMUHQ0M0hHdUhWZklR?oc=5",
+      "date": "2023-05-17",
+      "source": "Bruegel",
+      "source_type": "tt",
+      "region": "EU",
+      "lang": "en",
+      "theme": null,
       "via_gnews": true
     },
     {
@@ -20875,32 +21408,6 @@
       "region": "CN",
       "lang": "en",
       "theme": "technology",
-      "via_gnews": true
-    },
-    {
-      "id": "c4e49a7a66e0d366",
-      "title": "The longer-term fiscal challenges facing the European Union",
-      "summary": "The longer-term fiscal challenges facing the European Union &nbsp;&nbsp; Bruegel",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUTBjYUNaZjJiUk1UbkM3dklZR2p5bkNaQ2lCcXBBOTJYSGpsdkJRRTF5cnJVWE1GaTBoYmFZUEx1Z2lHWkxyQXptN1duUC1nWDU3ZWFZOFhXc0cxQmdwUGt2RmZTdUhYZ1J5cDdxTkFwNXFtYlZCY09jNGNtZExMaVJtSXh0ODV0MmFJX29QbWttQQ?oc=5",
-      "date": "2023-04-27",
-      "source": "Bruegel",
-      "source_type": "tt",
-      "region": "EU",
-      "lang": "en",
-      "theme": "economy",
-      "via_gnews": true
-    },
-    {
-      "id": "ce942552aeecfae8",
-      "title": "Myths about converting offices into housing—and what can really revitalize downtowns",
-      "summary": "Myths about converting offices into housing—and what can really revitalize downtowns &nbsp;&nbsp; Brookings",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNDN4UHFtZDAyMEdocUV5U2NxR2tfOTl3Wl9zQ09sWTRYWE1TWHRrVTRnR2dmS3VRYXoySE1pUlZEM0ZER3liS0ZWbTduaFpIVTdaRFVWR0tvRU0yTl82cnpvdmlFVVl1bEdtRUZfMF9SYjdiTWVpUDFTeUNzQkJ2bExSX2NWUjlIZ2hES1I4QndzaDBDOW1aMVZyN2dyUENobHFVOGNFaXc2aFh1cFBzTExhWGZ2a2YtTm5ESA?oc=5",
-      "date": "2023-04-27",
-      "source": "Brookings",
-      "source_type": "tt",
-      "region": "US",
-      "lang": "en",
-      "theme": null,
       "via_gnews": true
     },
     {
@@ -21138,32 +21645,6 @@
       "via_gnews": true
     },
     {
-      "id": "a33512a510aa7b77",
-      "title": "Working Papers",
-      "summary": "Working Papers &nbsp;&nbsp; Bruegel",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBHOHFPbXBtQk9DbUYwVTViT2VfMXdHY1U5dlQtZWNjOUdCZi1vSGVmM1MzRW9uVndHQ2hhbjRLaHNBNUVkWlIwN21rTnRJNGVhMGlRTTlfVS1Xd213bWxLSQ?oc=5",
-      "date": "2023-03-20",
-      "source": "Bruegel",
-      "source_type": "tt",
-      "region": "EU",
-      "lang": "en",
-      "theme": null,
-      "via_gnews": true
-    },
-    {
-      "id": "605298d3e86b3fde",
-      "title": "Policy Briefs",
-      "summary": "Policy Briefs &nbsp;&nbsp; Bruegel",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBDUmtZUkhIUDYzbmc3V2VsWjBlNS1iOTVMemhjR2hXSUF2Ql9LSnM4VmstTDcyR1ZqUk9Ja2l2R3dPZEM3MkY3Zjc1Rlo0Tk1ZRTBReVlDSkQwclM2dWJF?oc=5",
-      "date": "2023-03-20",
-      "source": "Bruegel",
-      "source_type": "tt",
-      "region": "EU",
-      "lang": "en",
-      "theme": null,
-      "via_gnews": true
-    },
-    {
       "id": "587399a14a69b677",
       "title": "Untitled",
       "summary": "Untitled &nbsp;&nbsp; DIRCO",
@@ -21320,6 +21801,19 @@
       "via_gnews": true
     },
     {
+      "id": "5010bd4a9c248c57",
+      "title": "SUMMARY",
+      "summary": "SUMMARY &nbsp;&nbsp; GLOBSEC",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVVBZM0Njd3hoZWVfby0yUGJPZWRyRmNBMlVNOFZ0MkI0Z1ZsckxWTGFNT0Q2X2d0SE42T0RoMEd2dEV2SlFvZjRRMGdPeUV5Ymd6R0V6LVpLaGZQbDBsbElYbF9zMUlfV2lZejI4QmtNMURXYmtpRE1xeUFKZDVnZW05WnA3enhITkVOSXZQa04zSV9N?oc=5",
+      "date": "2023-02-08",
+      "source": "GLOBSEC",
+      "source_type": "tt",
+      "region": "EU",
+      "lang": "en",
+      "theme": null,
+      "via_gnews": true
+    },
+    {
       "id": "65e64e2284e7e4b8",
       "title": "Like-mindedness: How the West shapes the geostrategic landscape in the Indo-Pacific",
       "summary": "Like-mindedness: How the West shapes the geostrategic landscape in the Indo-Pacific &nbsp;&nbsp; DIIS",
@@ -21341,19 +21835,6 @@
       "source": "MERICS — China analysis",
       "source_type": "tt",
       "region": "CN",
-      "lang": "en",
-      "theme": null,
-      "via_gnews": true
-    },
-    {
-      "id": "7af7a0ebff06b31f",
-      "title": "PISM",
-      "summary": "PISM &nbsp;&nbsp; pism.pl",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWFZ0eWVkN29pS1VpQ3VxWFh4ZkRrVXhTeXNoSkQzenVSYUhOMVJiUkEwZVJIM3NtVVhEbllBWDR2TlBrMS1nWEU5NDNfam4yN2x3Q2N1UkRoaDZEZVlaOG5jUmJ0MkE4WjJleDBheExEUnhBbDZqY1pPYTYyZjExbGllQnNOQTRuNmZlY0l0MFVWNXZha0lESjBodmtWay1JU3NYMXJDOA?oc=5",
-      "date": "2023-02-01",
-      "source": "PISM (PL)",
-      "source_type": "tt",
-      "region": "PL",
       "lang": "en",
       "theme": null,
       "via_gnews": true
@@ -21473,6 +21954,19 @@
       "region": "CN",
       "lang": "en",
       "theme": "security",
+      "via_gnews": true
+    },
+    {
+      "id": "bb436df29a285bc2",
+      "title": "e-consular - ec-riade.itamaraty.gov.br",
+      "summary": "e-consular &nbsp;&nbsp; ec-riade.itamaraty.gov.br",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFAtWjRPaXpaQk9wN2FYdXZBLWtRd210VDBERExVN2R5QWpiOXVYN0FueEhXNk9Cd0pWMVhTOWpZTGw1YTNpZTlpZEJB?oc=5",
+      "date": "2022-12-05",
+      "source": "Brazil — Itamaraty",
+      "source_type": "gov",
+      "region": "LatAm",
+      "lang": "pt",
+      "theme": null,
       "via_gnews": true
     },
     {
@@ -21653,19 +22147,6 @@
       "source": "Valdai Club",
       "source_type": "tt",
       "region": "RU",
-      "lang": "en",
-      "theme": null,
-      "via_gnews": true
-    },
-    {
-      "id": "41fe2ecb018e916a",
-      "title": "From Criminals to Terrorists and Back? Quarterly Report 2018 Italy",
-      "summary": "From Criminals to Terrorists and Back? Quarterly Report 2018 Italy &nbsp;&nbsp; GLOBSEC",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPODRtdUxFNXFCM1hJcWhGVHpvMHZsS0hmcGw4UF9DYkZ1MU1yMVZXUUNmV05TdGtyby1QZm5JaFNsOVZ1QndKWVZSckM3cEw3ODd5cmtFV1lsM0ZNUllmdDZQUVE1NFlyd1ZXY1E0anJVUDdlSlRLM21NRE1PbVpwRGNyak9aOVVheVc5TkhlbXllSW1tcGdRWlVKT0JzVVplUkxIc216bWU?oc=5",
-      "date": "2022-10-27",
-      "source": "GLOBSEC",
-      "source_type": "tt",
-      "region": "EU",
       "lang": "en",
       "theme": null,
       "via_gnews": true
@@ -21931,19 +22412,6 @@
       "via_gnews": true
     },
     {
-      "id": "de49de45ca3f1293",
-      "title": "A gender perspective on artificial intelligence and jobs: The vicious cycle of digital inequality",
-      "summary": "A gender perspective on artificial intelligence and jobs: The vicious cycle of digital inequality &nbsp;&nbsp; Bruegel",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTlU5ek01MjBGY1F3dFRONXJhelZHN09sbGlPQmFQeDNpOWVvRVhpb1ZwUmRHQjVXcnBhdDVQU0ZoU2U2d1pxdmV1VDNDcjdVSGZpRExRZzJhUE1fVDdCdHVGeHBmeGhhWlh5Zld1cTlnNDBhUUQyWk00ZkZOT3dMR1RwOHB3TXNnUDhqNDUyM2Vtd3cxalpUOVVIY09yQnBpQ2tfQUlLWlhJX0tkNTdlTFNIeWVVQ3dnUzN3U2RUWQ?oc=5",
-      "date": "2022-08-30",
-      "source": "Bruegel",
-      "source_type": "tt",
-      "region": "EU",
-      "lang": "en",
-      "theme": "technology",
-      "via_gnews": true
-    },
-    {
       "id": "788c09d8f88a50d1",
       "title": "PISM",
       "summary": "PISM &nbsp;&nbsp; pism.pl",
@@ -21993,6 +22461,19 @@
       "region": "CN",
       "lang": "en",
       "theme": null,
+      "via_gnews": true
+    },
+    {
+      "id": "aa1db75352b8a094",
+      "title": "Foreign Affairs ID Card Portal – Secure Government Verification",
+      "summary": "Foreign Affairs ID Card Portal – Secure Government Verification &nbsp;&nbsp; Federal Ministry of Foreign Affairs",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9zWkp3MTlNbGxzWWpGMVAxN0c2bUVheGEwVmhWY2ZyM2xwMWs4ZWRrcS1BLTdlTWd1TkRCN0dwcE9WLUlfaU4yWUk4cVExdw?oc=5",
+      "date": "2022-08-19",
+      "source": "Nigeria — MFA",
+      "source_type": "gov",
+      "region": "Africa",
+      "lang": "en",
+      "theme": "diplomacy",
       "via_gnews": true
     },
     {
@@ -22100,6 +22581,19 @@
       "via_gnews": true
     },
     {
+      "id": "ff1d2be8fc54c024",
+      "title": "The political economy of Middle East and North Africa oil exporters in times of global decarbonisation",
+      "summary": "The political economy of Middle East and North Africa oil exporters in times of global decarbonisation &nbsp;&nbsp; Bruegel",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdld0UkwzcVV2ZWZ3TGdPQ216X3Z4dXd5SExOLWJUT1lNRmVzcmZKVTBudktzeU93SFpYczFaU251WXpYVnlLNkI1bE5hLVBtTkd6cENRUy1vZXIwSHNHRUpYam5JUmZpN3RlSTFSOWNTWXo2bTFtZEFnVVhRRlJLMzlHcmdwQWF6TWtEdWFxb0YxSUJrZUNMZGZkWFI2TDhqaDRvOEtiakJYVVlISFo1MQ?oc=5",
+      "date": "2022-07-12",
+      "source": "Bruegel",
+      "source_type": "tt",
+      "region": "EU",
+      "lang": "en",
+      "theme": null,
+      "via_gnews": true
+    },
+    {
       "id": "707805ea3d140837",
       "title": "Consulado-Geral do Brasil em Houston — Ministério das Relações Exteriores",
       "summary": "Consulado-Geral do Brasil em Houston — Ministério das Relações Exteriores &nbsp;&nbsp; Governo Federal",
@@ -22109,19 +22603,6 @@
       "source_type": "gov",
       "region": "LatAm",
       "lang": "pt",
-      "theme": null,
-      "via_gnews": true
-    },
-    {
-      "id": "2e2569802977dd47",
-      "title": "An analysis of central bank decision-making",
-      "summary": "An analysis of central bank decision-making &nbsp;&nbsp; Bruegel",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9zazgtRjlpRnRnaTBpbWxkYXB3UjNQUnUyZmtxa2VBaHhNNlJ1Y0k4NE8zNkZpcWhjd3hjNkZuWGlPUFFVVnZDS3Q5dHQ2VHFTRFZXVTBzZUkxak1rdmw5ckFwNnZhNUZUUnhmMFAwUkhDdnBMTU9NeDJCN05NbVE?oc=5",
-      "date": "2022-07-12",
-      "source": "Bruegel",
-      "source_type": "tt",
-      "region": "EU",
-      "lang": "en",
       "theme": null,
       "via_gnews": true
     },
@@ -22170,6 +22651,19 @@
       "summary": "Embaixada Rabat — Ministério das Relações Exteriores &nbsp;&nbsp; www.gov.br",
       "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE11SWgzb3NscWZCSGJjb2JmcFp3dHk2NHF0QWtZNm03dElYa1h3VUFLZ0VCMFFrbm1Qd25scS1tWXpEUjhVOUx3bzZuSll5OVl3QUpaTmdLYw?oc=5",
       "date": "2022-07-06",
+      "source": "Brazil — Itamaraty",
+      "source_type": "gov",
+      "region": "LatAm",
+      "lang": "pt",
+      "theme": null,
+      "via_gnews": true
+    },
+    {
+      "id": "fa51c3a18e3aaf75",
+      "title": "Consulado Pedro Juan Caballero — Ministério das Relações Exteriores",
+      "summary": "Consulado Pedro Juan Caballero — Ministério das Relações Exteriores &nbsp;&nbsp; www.gov.br",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE51ZDVjVVNiVy0wVy01LTlZeGh3MnVzc1pubmxnUmVvcWx4MXV2Q21mV0V3RlBYdjgzSVJta1VCZ0xCUHV3ZTdGNjJ0X3M0NWNLNllWUnBCOXh6REo1YzZOZWZ6RDN6TmFnNVNN?oc=5",
+      "date": "2022-07-02",
       "source": "Brazil — Itamaraty",
       "source_type": "gov",
       "region": "LatAm",
@@ -22321,6 +22815,19 @@
       "via_gnews": true
     },
     {
+      "id": "92568ae402c7f2ae",
+      "title": "MIKTA Statement on the Situation in Afghanistan",
+      "summary": "MIKTA Statement on the Situation in Afghanistan &nbsp;&nbsp; Gob MX",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNM0xEcUtLTjZTUTlKbmhqRUZ4RmhicTdnWlVIb0RwZmZ3bTZGWDJLeVR5OWVnMWNHMkI5ZjNTUVBuNU50SUhlbjcydlJEZUVTZWQ1d3pUNFA5VFpwUWRwSkgtTUtTQ3FWMlVTcDNzcTdYc29Hdll6RnlKZU85dXRrS3gybw?oc=5",
+      "date": "2022-06-27",
+      "source": "Mexico — SRE",
+      "source_type": "gov",
+      "region": "LatAm",
+      "lang": "es",
+      "theme": null,
+      "via_gnews": true
+    },
+    {
       "id": "d7c5584e71f5db53",
       "title": "Joint Statement on the Announcement of the Partners in the Blue Pacific Initiative",
       "summary": "Joint Statement on the Announcement of the Partners in the Blue Pacific Initiative &nbsp;&nbsp; Australian Government Department of Foreign Affairs and Trade",
@@ -22347,19 +22854,6 @@
       "via_gnews": true
     },
     {
-      "id": "c28f22936e8b0c4a",
-      "title": "Embaixada em Castries — Ministério das Relações Exteriores",
-      "summary": "Embaixada em Castries — Ministério das Relações Exteriores &nbsp;&nbsp; www.gov.br",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB4Q2VGNlJJQ3lfbzFSUFM5M2ZGT1VxUkxOWGpURktUbXBvSWZVZ0RMcFBiXzZOVjRmODRvbzJ4eTBhaS1iWWVHbWFKMXVROEN0ZEFBNkxQTUI0dEU?oc=5",
-      "date": "2022-06-24",
-      "source": "Brazil — Itamaraty",
-      "source_type": "gov",
-      "region": "LatAm",
-      "lang": "pt",
-      "theme": null,
-      "via_gnews": true
-    },
-    {
       "id": "a31f8f43abc7710d",
       "title": "Beleidsnotitie 2022 - Doen waar Nederland goed in is",
       "summary": "Beleidsnotitie 2022 - Doen waar Nederland goed in is &nbsp;&nbsp; Rijksoverheid.nl",
@@ -22369,19 +22863,6 @@
       "source_type": "gov",
       "region": "NL",
       "lang": "nl",
-      "theme": null,
-      "via_gnews": true
-    },
-    {
-      "id": "731284ec36e7f6be",
-      "title": "MULHERES DIPLOMATAS NO ITAMARATY (1918-2011)",
-      "summary": "MULHERES DIPLOMATAS NO ITAMARATY (1918-2011) &nbsp;&nbsp; funag.gov.br",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTk9rUGhMQl92aHczZ0xjU2QzN1JFZE9qZGJveHF5RXNNTHBhRWdkdkwtZmlQaFBqTlQ4Y2xQazdXMzZOTVUzWDdLWDV5TVBzREFBSlZXZlBUbl9tN0M2V2k3em5QWHc2RmFGXzNpSE1LRDRMOEpJM0FEVEVJcVlZWUQwYw?oc=5",
-      "date": "2022-06-21",
-      "source": "Brazil — Itamaraty",
-      "source_type": "gov",
-      "region": "LatAm",
-      "lang": "pt",
       "theme": null,
       "via_gnews": true
     },
@@ -22594,19 +23075,6 @@
       "via_gnews": true
     },
     {
-      "id": "4e87977404e7823c",
-      "title": "Indo-Pacific Strategy 2022: An Analysis",
-      "summary": "Indo-Pacific Strategy 2022: An Analysis &nbsp;&nbsp; orfonline.org",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORFFmSXBPalZ5SGNrdHFNRzhHaUxBVFdIRnBBY19SZjlEcDN4dm5jelR6c0Iyb1ZfcGVFOU1IV1lJN2Y4anl2SjRWdjhzUnlXV3padzFoZzZ0RTl3eUs3RDBBTS0wRkIxZDFOVTAwQjZFckpLenBDbW84SjBjRTVRU3l6OA?oc=5",
-      "date": "2022-05-23",
-      "source": "ORF — Observer Research Foundation",
-      "source_type": "tt",
-      "region": "IN",
-      "lang": "en",
-      "theme": null,
-      "via_gnews": true
-    },
-    {
       "id": "7301b736cb5e3e88",
       "title": "Two months on in the Ukraine war: what role for the kadyrovtsy?",
       "summary": "Two months on in the Ukraine war: what role for the kadyrovtsy? &nbsp;&nbsp; Fondation pour la Recherche Stratégique",
@@ -22760,6 +23228,19 @@
       "region": "EU",
       "lang": "en",
       "theme": null,
+      "via_gnews": true
+    },
+    {
+      "id": "663b07698086ff54",
+      "title": "Resisting the Resistance: Myanmar’s Pro-military Pyusawhti Militias",
+      "summary": "Resisting the Resistance: Myanmar’s Pro-military Pyusawhti Militias &nbsp;&nbsp; International Crisis Group",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcHlmalRUTnBIQlNyQWhqUF9fa1ZPbS1RVW9sdVFnLTJlOVJ4a2s4WDFwb2xSS1k0cF9Ea1lleC1aNnFqUTY2Z0JqX1BRLW55RFdCQUxYTkpQclJCZWc0bWx3eTE0NFFNMnlNT3pQbW02dWZsSjh1aF90ZWVzbVVvZndTQ19WZ0psUDhSakVBTHBSZkFrZ29nOTQ2TERYUlZ3bWZ1MGttNmNrSGxBZUUyaXBUUEp2WUV5bFVR?oc=5",
+      "date": "2022-04-06",
+      "source": "International Crisis Group",
+      "source_type": "tt",
+      "region": "Global",
+      "lang": "en",
+      "theme": "security",
       "via_gnews": true
     },
     {
@@ -22993,6 +23474,19 @@
       "source_type": "gov",
       "region": "ES",
       "lang": "es",
+      "theme": null,
+      "via_gnews": true
+    },
+    {
+      "id": "3866c9da3d006bb7",
+      "title": "Trends in International Arms Transfers, 2021",
+      "summary": "Trends in International Arms Transfers, 2021 &nbsp;&nbsp; Stockholm International Peace Research Institute",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9qYnNCQUdGWUVfVlI3MDFEZ18zZUZxUDZBMDdxaXJrWWV2ZDdLU0YxNXNYdFVMMFkyNlc2cEdOWE56dlBrN29CaUl6ZjhMdFhSTDY4bVBBRzk1ZnktUXM4bW1vb3dIempFUXhYSWZQd1dNVlZtOHYwNA?oc=5",
+      "date": "2022-03-14",
+      "source": "SIPRI",
+      "source_type": "tt",
+      "region": "EU",
+      "lang": "en",
       "theme": null,
       "via_gnews": true
     },
@@ -23946,19 +24440,6 @@
       "via_gnews": true
     },
     {
-      "id": "db6b74e79b01e7be",
-      "title": "The Biden-Putin Summit | An Expert Analysis",
-      "summary": "The Biden-Putin Summit | An Expert Analysis &nbsp;&nbsp; Wilson Center",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9kSnFHd0tKckVkNTgzRUpPTjlLSVR2WnZvNUUtWWw4aGVOdEhhUmdIeTNqa0NETlZQelFWNHhaLXN5REhwTXZzeW85YUNqRkY0dGFLQjFWcEZpQUdPSkk1UDI2WU1EU0pXMU8wcFhwbnNZaXRCeXk0LVB5VQ?oc=5",
-      "date": "2021-06-21",
-      "source": "Wilson Center",
-      "source_type": "tt",
-      "region": "RU",
-      "lang": "en",
-      "theme": "diplomacy",
-      "via_gnews": true
-    },
-    {
       "id": "9d957044942a8b23",
       "title": "Politically sanctioned corruption and barriers to reform in Iraq",
       "summary": "Politically sanctioned corruption and barriers to reform in Iraq &nbsp;&nbsp; Chatham House",
@@ -24349,19 +24830,6 @@
       "via_gnews": true
     },
     {
-      "id": "df2c727c0d444024",
-      "title": "e-consular - e-consular Dublin",
-      "summary": "e-consular &nbsp;&nbsp; e-consular Dublin",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9mX3IwRmFtU3ZDTS1LampKUXptM21HOUJ1emRHTFRMcGV0VHRSTDVMLVhQMHRsYVp5ZDVCWkJUZlh0b09wYjhVclM2OA?oc=5",
-      "date": "2021-02-15",
-      "source": "Brazil — Itamaraty",
-      "source_type": "gov",
-      "region": "LatAm",
-      "lang": "pt",
-      "theme": null,
-      "via_gnews": true
-    },
-    {
       "id": "48802bc2a8891c0c",
       "title": "Understanding the No Surprises Act",
       "summary": "Understanding the No Surprises Act &nbsp;&nbsp; Brookings",
@@ -24557,19 +25025,6 @@
       "via_gnews": true
     },
     {
-      "id": "03ef628e00ee68ba",
-      "title": "Joint Statement on Human Rights in China, 6 October 2020",
-      "summary": "Joint Statement on Human Rights in China, 6 October 2020 &nbsp;&nbsp; Australian Government Department of Foreign Affairs and Trade",
-      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOZFRGR2plam1oazhBMG1iUVUyTVJGY2I1NFFKOTVFaTFiNDJ0YmdaTmF0X0ozMllzLWV4Q21sLXo4bVZwaUpyTEVlNEs0N3Z4WWZldXB4c25aUEdHNWdBbW5OM3ZZd0NMSzZDbU5hYkVpQTFCY29uSjBuZTd6b01aakpVUXFJWUhhOGZHaGxueVNiS0lUOTQ0RENNbGRiUUNxajlLSWFwUGdzdUI3cE9udTN5SjhVbHJTbV9rcE9DRFZDZm91VXBNdVJQSkV0ZjZ2T3B5Ukh4MEtKUkVWWmRPVDgwYVVROWRUT1pKdDNmSDZJUWNz?oc=5",
-      "date": "2020-10-06",
-      "source": "Australia — DFAT",
-      "source_type": "gov",
-      "region": "AU",
-      "lang": "en",
-      "theme": "diplomacy",
-      "via_gnews": true
-    },
-    {
       "id": "bd7e77ccbeff6745",
       "title": "Leitlinien zum Indo-Pazifik",
       "summary": "Leitlinien zum Indo-Pazifik &nbsp;&nbsp; Auswärtiges Amt",
@@ -24579,19 +25034,6 @@
       "source_type": "gov",
       "region": "DE",
       "lang": "de",
-      "theme": null,
-      "via_gnews": true
-    },
-    {
-      "id": "7dc689998911469e",
-      "title": "GSOMIA can be terminated at any time, S. Korea’s foreign ministry spokesperson says",
-      "summary": "GSOMIA can be terminated at any time, S. Korea’s foreign ministry spokesperson says &nbsp;&nbsp; Hankyoreh : English Edition",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTmJDbElPc2NiWWx0Vm1fVnZ5LXNzMmp6R0xoLTBUN3VQNkxPY2xBd0Z3MkQySGpuckFrVG14RGFoWVBDa0ZMdC1ZeUEtSlp4OE9SQTE3ZkI4Tlp6c3FNR3U0amZ6Ry1TYllIcmQydVJMcTJ6VjFsOWNHc3k1aWtMSA?oc=5",
-      "date": "2020-08-05",
-      "source": "South Korea — MOFA",
-      "source_type": "gov",
-      "region": "KR",
-      "lang": "en",
       "theme": null,
       "via_gnews": true
     },
@@ -24631,19 +25073,6 @@
       "source_type": "tt",
       "region": "FR",
       "lang": "fr",
-      "theme": null,
-      "via_gnews": true
-    },
-    {
-      "id": "76f1a69ba1f5abe2",
-      "title": "From Asia-Pacific to Indo-Pacific: Significance, Implementation and Challenges",
-      "summary": "From Asia-Pacific to Indo-Pacific: Significance, Implementation and Challenges &nbsp;&nbsp; Stiftung Wissenschaft und Politik (SWP)",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNk9PU1h5ZV9yVTFtRkk2c3JPTUVPMHdwa1QyaUZSYkxVOXFqS0laeHBheldIdHQzNExPT3Q0MjZibm5TMzZScWFucHhJZEl0aVd5dm82SFoydzNzbjhkczJzdjY0XzFSYjhSNk9GWkltOTFVTzM2U0NiMlJTRm4yRmJXT053MTFNejFMNDNRYjNyMms?oc=5",
-      "date": "2020-07-09",
-      "source": "SWP Berlin (DE)",
-      "source_type": "tt",
-      "region": "DE",
-      "lang": "en",
       "theme": null,
       "via_gnews": true
     },
@@ -24895,14 +25324,14 @@
       "via_gnews": true
     },
     {
-      "id": "83df726cb7812a6f",
-      "title": "Population and Environment: Methods of Analysis",
-      "summary": "Population and Environment: Methods of Analysis &nbsp;&nbsp; wilsoncenter.org",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQmVFTlZtZzdqY1NERnFYUDZ4TGk0Q3luYndoTG1PU01tWWVGYmNEaFIzbE04SWlabXZFNXd6b2Z1aG1GQVpmRHVOaUg0WHhxNTl3a2lkVmtKbl9wNkM1dHA5Y2M4VFBwWVI0bGN0VE5FZExXYnNtUVliQWZEeVhJc01KT3JMTUlkOGlaSVJMQWk2aWdaZDNpbnFKeXA?oc=5",
-      "date": "2020-02-14",
-      "source": "Wilson Center",
+      "id": "1de21fdf2431205e",
+      "title": "Publications",
+      "summary": "Publications &nbsp;&nbsp; Bruegel",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE90OXM1a2JRNlhYblhvXzNnUFlxVWMyWjRkcEJTWlZfTEEzSmtONWs2dllKYTFaSHFrYnNTOU1vUF85cVZsbmJwNXhvN3o?oc=5",
+      "date": "2020-02-20",
+      "source": "Bruegel",
       "source_type": "tt",
-      "region": "US",
+      "region": "EU",
       "lang": "en",
       "theme": null,
       "via_gnews": true
@@ -24912,19 +25341,6 @@
       "title": "NVC Timeframes",
       "summary": "NVC Timeframes &nbsp;&nbsp; U.S. Department of State (.gov)",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVE5YdWg4dmt1MEhYRXJhY2JQMTV4TkFvaFN6SlhqQVNVT2N4bkRFN3gySmNkUndhRzVFR2pGU2hXWDFLa0gxelNvWVJ1STdkYXlRc2hmdXdQczZ3emFjWVRGVUo0UVp0X2w0MXc3a0dGX3JRMnkzSVJtdFoxTGNqdHY5aWFXV3ZX?oc=5",
-      "date": "2020-02-07",
-      "source": "US State Department",
-      "source_type": "gov",
-      "region": "US",
-      "lang": "en",
-      "theme": null,
-      "via_gnews": true
-    },
-    {
-      "id": "4d8950a241512d91",
-      "title": "NVC Processing",
-      "summary": "NVC Processing &nbsp;&nbsp; U.S. Department of State (.gov)",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPWmdwaGtHbUxvNWFWTVNSSlZpWEtCai1aUElaSl9ETm5fNWtiWUM5N0JCalBFLTE4R1hlYkJyQTlOaEwtZDFYVllSSmtCMmFfdXlTMUVhMUUwVkk0YWc2WGdZWUtIbENEUkg1MkxfWGV4a3VaSW5jQmoyNWltdWd6UUFHOEdhRFB4cGw5V0ZETmZwRlRGdVNSS2ExTFVRWTNsc3kzU0JMY0FreFhKeEMxOUs1X2RBazgzT1YwWGQzNXJrWkJaSlJEVDNLeGZ4U1BSSHFtLXJiNVpRT3FWbXQw?oc=5",
       "date": "2020-02-07",
       "source": "US State Department",
       "source_type": "gov",
@@ -25053,7 +25469,7 @@
     {
       "id": "fbd0164d01eb8340",
       "title": "Country reports for Israel",
-      "summary": "Country reports for Israel &nbsp;&nbsp; OECD Education GPS",
+      "summary": "Country reports for Israel &nbsp;&nbsp; OECD",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAxY0gxRzJldlZETTNXcHViSWNjdGFyazQ4a2hWN2ZoUXpwd3lpUHluRjF0cTVDN3VMaXQ4S2N3bEpsaEQxaDcxWXhoR3BDSjhjY0hTVUVVcGtGci11azAtMmFUcFI5RzJWdkFkclFyN0M?oc=5",
       "date": "2019-12-12",
       "source": "OECD",
@@ -25428,19 +25844,6 @@
       "via_gnews": true
     },
     {
-      "id": "6870e152ea5c5cb5",
-      "title": "SIPRI Yearbook 2019",
-      "summary": "SIPRI Yearbook 2019 &nbsp;&nbsp; Stockholm International Peace Research Institute",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBpeF9jTHFzTENrRjdEUTNKZEV4cUtjM1FQSVZRNkNEcEY3dVdtb2JSa3FrV1YyWUFDb1J6Q1dUZVlLMExGcFdEbUMyYw?oc=5",
-      "date": "2019-06-13",
-      "source": "SIPRI",
-      "source_type": "tt",
-      "region": "EU",
-      "lang": "en",
-      "theme": null,
-      "via_gnews": true
-    },
-    {
       "id": "ede89c680bfc078b",
       "title": "Representaciones de México en resto del mundo",
       "summary": "Representaciones de México en resto del mundo &nbsp;&nbsp; Gob MX",
@@ -25502,19 +25905,6 @@
       "source_type": "tt",
       "region": "EU",
       "lang": "en",
-      "theme": null,
-      "via_gnews": true
-    },
-    {
-      "id": "f7ba1c4d0861732f",
-      "title": "Archive Press",
-      "summary": "Archive Press &nbsp;&nbsp; Gob MX",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0tSVFtMVBYX3RYQXBWLW1QVll1aXMwVHpoTEcyQTR6dnFjTmFUNElhQ05FcmtZNWNFRXNLWUVNOW1JdWxLcDVEa0JlaFVYVFctV0JRNWVDMHd4c0ZhTHRmOHJTNDN2Yk0xNDlOcW1HVWFkWUV0RlczSw?oc=5",
-      "date": "2019-05-17",
-      "source": "Mexico — SRE",
-      "source_type": "gov",
-      "region": "LatAm",
-      "lang": "es",
       "theme": null,
       "via_gnews": true
     },
@@ -26156,19 +26546,6 @@
       "via_gnews": true
     },
     {
-      "id": "a605538c83803296",
-      "title": "The Civilian Casualty Tracking Analysis and Response Cell in the African Union Mission in Somalia: an emerging best practice for AU peace support o...",
-      "summary": "The Civilian Casualty Tracking Analysis and Response Cell in the African Union Mission in Somalia: an emerging best practice for AU peace support o... &nbsp;&nbsp; NUPI",
-      "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPbTEzVDJ0eHhDaHo0WjhVdlg0MmloTkUtV09VMmZGZmlFRDhBNm12bWFCaUNYREpwZ1ZTU053dEV5d0xBNjU2NEpJVHBMdkVSenJCOEVKZXZ6czVpa1hySG1XVzlMeWtHVDlWLUs1V2tHbkljc1FxZ3JZYk9JM2Q5NE1Eazl6Ul9qVTAzM2dPQllxRno4YWYzTWNLV1I2LUN3S0tzdjI1elRsQ0IzcTAxN01lWFFSbFdhVk9NclYxOGpxaExLVTVGY0R5azRnVDlyTGt4TzBUTnVVMFBCQ0xsUlAzRUVHZVJIODlPcXgyZGI4WUlmdFNBWnRaejJPbzVyYUMwcmhDMlRMV25yWGZQQk52b1FraURTYWF6dEk2aw?oc=5",
-      "date": "2019-01-24",
-      "source": "NUPI (NO)",
-      "source_type": "tt",
-      "region": "NO",
-      "lang": "en",
-      "theme": null,
-      "via_gnews": true
-    },
-    {
       "id": "1be53afbc6dc02df",
       "title": "CHAIRMAN’S REPORT THE TRACK II NETWORK OF ASEAN DEFENCE AND SECURITY INSTITUTIONS WORKSHOP ON “THE ROLE OF MILITARY IN ENHA",
       "summary": "CHAIRMAN’S REPORT THE TRACK II NETWORK OF ASEAN DEFENCE AND SECURITY INSTITUTIONS WORKSHOP ON “THE ROLE OF MILITARY IN ENHA &nbsp;&nbsp; S. Rajaratnam School of International Studies (RSIS)",
@@ -26572,6 +26949,19 @@
       "via_gnews": true
     },
     {
+      "id": "9ad3d467f25c4dba",
+      "title": "Agricultural Commodity Supply Chains",
+      "summary": "Agricultural Commodity Supply Chains &nbsp;&nbsp; Chatham House",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNWXF5MWwxVVkweU9XYkRGd0hyc2txNngzdFhBaVVIOFlFLWRGRjd1b251ckpfa25RLXRqN3JOaXVrZy14YW05OG5pMWdUSEIzdnBHU3I0ZDZYdGxMRGpYUlVSQmJ5WmlsTmFIZHV4dHU4TVcwcVY1d2JrelJWVk82QmhLckRCSjZyaTV5Sk5PY0xCeERvLTJRZEs1WWR0bS0zdWp4U21VeE50alYxd0tlRzJ3R0VLS2tnem1wb08zQXdZZlNmSlA1VkFxMGx3dw?oc=5",
+      "date": "2018-06-14",
+      "source": "Chatham House",
+      "source_type": "tt",
+      "region": "UK",
+      "lang": "en",
+      "theme": null,
+      "via_gnews": true
+    },
+    {
       "id": "42eb3b86aa020fc3",
       "title": "Haiti: A Political Economy Analysis",
       "summary": "Haiti: A Political Economy Analysis &nbsp;&nbsp; NUPI",
@@ -26634,6 +27024,19 @@
       "region": "EU",
       "lang": "en",
       "theme": null,
+      "via_gnews": true
+    },
+    {
+      "id": "a951b4a48c770e82",
+      "title": "Ministry of Foreign Affairs",
+      "summary": "Ministry of Foreign Affairs &nbsp;&nbsp; Nigeria's Ministry of Foreign Affairs",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBldzZhYmFYM3k2Vzg5VElXcE1fSjRpVGdpeldIYXI0U3hwc08yeUtrZ0NYVXoyMTBqZFIxZVIzVmIwTHpETEpZdEVR?oc=5",
+      "date": "2018-05-19",
+      "source": "Nigeria — MFA",
+      "source_type": "gov",
+      "region": "Africa",
+      "lang": "en",
+      "theme": "diplomacy",
       "via_gnews": true
     },
     {
@@ -26936,6 +27339,19 @@
       "via_gnews": true
     },
     {
+      "id": "42ee7d21a397a61f",
+      "title": "Visa Appointment Wait Times",
+      "summary": "Visa Appointment Wait Times &nbsp;&nbsp; U.S. Department of State (.gov)",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPclFZYVVBYVN4VVlPZ0pnVGNpSTRBdVlfUXRRdWhpd1FyTUVFNmN5cnVSU3dMekpzMnZrQmVDZ2l6WEJEdnRlQWlDb2lGU0lsSWlQdTlJUHlsbUk3ZkxLZE1wTFQyY2JPeHR2cThvN1lYT2hBbGYycGd6b1pXbDRBZ2YzTnpldTJ2OW04LXRSX2ZVR0pSS0c4RUxB?oc=5",
+      "date": "2017-12-02",
+      "source": "US State Department",
+      "source_type": "gov",
+      "region": "US",
+      "lang": "en",
+      "theme": null,
+      "via_gnews": true
+    },
+    {
       "id": "a121091c9571f3aa",
       "title": "Student Visa",
       "summary": "Student Visa &nbsp;&nbsp; U.S. Department of State (.gov)",
@@ -27014,9 +27430,9 @@
       "via_gnews": true
     },
     {
-      "id": "b21150b7fa9d901c",
-      "title": "Visa for Italy",
-      "summary": "Visa for Italy &nbsp;&nbsp; Visa for Italy",
+      "id": "afef68a137e7be26",
+      "title": "Il visto per l'Italia",
+      "summary": "Il visto per l'Italia &nbsp;&nbsp; Il visto per l'Italia",
       "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5QOEV5MHhSbVJLQzg1UlZUMjBMeGZJLTlxV2E4LTJtNHZ3ajdQc0ZQT3BYcWpaa1FTUEJSd29YR3R5bjNfR2J3cg?oc=5",
       "date": "2017-10-21",
       "source": "Italy — Esteri",
@@ -27048,6 +27464,19 @@
       "source": "International Crisis Group",
       "source_type": "tt",
       "region": "Global",
+      "lang": "en",
+      "theme": null,
+      "via_gnews": true
+    },
+    {
+      "id": "24a16092eb83f7c9",
+      "title": "Integrated Network Electronic Warfare: China's New Concept of Information Warfare - MP-IDSA",
+      "summary": "Integrated Network Electronic Warfare: China's New Concept of Information Warfare &nbsp;&nbsp; MP-IDSA",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9oejFTZ3hqbzZ6bnh6a1JUOUd6VjNJMFllamFCb3duUk5tWjZ0ZU1DZGI1SkhMNEdTQ3FkRWNfMTVtcnZOUHhaanRmcDZ3aHpCQkU4aktUbFJLbXFVdzJyQ01B?oc=5",
+      "date": "2017-09-21",
+      "source": "IDSA — Manohar Parrikar Institute",
+      "source_type": "tt",
+      "region": "CN",
       "lang": "en",
       "theme": null,
       "via_gnews": true
@@ -27859,19 +28288,6 @@
       "via_gnews": true
     },
     {
-      "id": "786c4593b089804f",
-      "title": "The Danish approach to countering extremism holds potential as well as challenges",
-      "summary": "The Danish approach to countering extremism holds potential as well as challenges &nbsp;&nbsp; DIIS",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNa0xyaFNYM0NGb0cwSUtTTW51V1gzYU5henpUUGpEa1RwSUx4RU5KVXRXV01pREMybjVqYWt0UlpZZmthS2NqYU5CVHZKbTZRZU94M2xBWHBkenZpNnRpQVdXYkowMEk5Y0cyaUtlcmRCRTNhSHhmWjhvZkpPcEpfTUwzbENlM1VWQ2VoS25zVWJVRU91dVgxZzZiUE11OWRKaXAxSlRZWjVHemtIZHJ5NDV1OA?oc=5",
-      "date": "2016-01-22",
-      "source": "DIIS (DK)",
-      "source_type": "tt",
-      "region": "DK",
-      "lang": "en",
-      "theme": null,
-      "via_gnews": true
-    },
-    {
       "id": "353857a41875f0c5",
       "title": "Annual Report 2026",
       "summary": "Annual Report 2026 &nbsp;&nbsp; World Bank Group",
@@ -28480,6 +28896,19 @@
       "region": "IN",
       "lang": "en",
       "theme": null,
+      "via_gnews": true
+    },
+    {
+      "id": "043ff314b2d33596",
+      "title": "Foreign nationals except nationals of China, Russia, the CIS Countries, Ukraine, Georgia, the Philippines and Viet Nam wishing to come to Japan for a short-term stay",
+      "summary": "Foreign nationals except nationals of China, Russia, the CIS Countries, Ukraine, Georgia, the Philippines and Viet Nam wishing to come to Japan for a short-term stay &nbsp;&nbsp; Ministry of Foreign Affairs of Japan",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5EaUE2ajZyQWdqTGRPZG1Vb3cwVEJ6dGlwWXRmcVA4TTdTTHFmV29sVHY2UDNtenBMM0lnQWlDbGVORmtDdndYTGtHOTFzU0xMa3dZWXA4cHRuTm5hSGxzWlpaOHBmU1BIcTJXeUtmaw?oc=5",
+      "date": "2013-03-21",
+      "source": "Japan — MOFA",
+      "source_type": "gov",
+      "region": "JP",
+      "lang": "en",
+      "theme": "diplomacy",
       "via_gnews": true
     },
     {
@@ -29159,6 +29588,19 @@
       "via_gnews": true
     },
     {
+      "id": "e02bb2d46201081c",
+      "title": "Final Communiqué",
+      "summary": "Final Communiqué &nbsp;&nbsp; North Atlantic Treaty Organization | NATO",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOS0pBeEZUaXBobEtnZDV4eUc1NkVpN0RGdkVZNWowOHVSMG1YTVJzN0NoVUhXbEpNVXBxaldUZFpoekVFSnNHWDk1V2pPM2lWcHpWNjdkV055RlZYdjVzdlcyZzRfWlo0a2RDdjNwMVV2U284LWJvaWNlcW94ZWZ6SkpVVFp3bXItcVlJc1dTd1RTR0Jja1RJelRXbFZ1LUhYRDFZYlliVQ?oc=5",
+      "date": "2005-12-08",
+      "source": "NATO",
+      "source_type": "io",
+      "region": "Global",
+      "lang": "en",
+      "theme": "security",
+      "via_gnews": true
+    },
+    {
       "id": "8a596e162e424132",
       "title": "The International Institute for Strategic Studies",
       "summary": "The International Institute for Strategic Studies &nbsp;&nbsp; The International Institute for Strategic Studies",
@@ -29276,145 +29718,80 @@
       "via_gnews": true
     },
     {
-      "id": "4cde05cdc729aec0",
-      "title": "Section 508 Accessibility Statement",
-      "summary": "Section 508 Accessibility Statement &nbsp;&nbsp; U.S. Department of State (.gov)",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1WVzlGWFlxWnJBeFd2eDNOVkh1Zks3QlRZbVFOWGFBUzlUTmtkYUxPb3F5d3B4TmFraGhyUEdHdzVFOUxzRHM0eDhCektzd2FxdUVDejZqOTZHR2UtaG5sc3Jzc29ZeUlC?oc=5",
+      "id": "e6848f4f2d081826",
+      "title": "The hidden crisis - Sexual violence crimes along African-European migration routes",
+      "summary": "The hidden crisis - Sexual violence crimes along African-European migration routes &nbsp;&nbsp; DIIS",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaXRKVXRuVDY2cDVOTE0wMnJmME5PaGF0dWd6czRrNjIwVEswTTdwQ1FyLTBFOXh1V25CcjV4M3NyX3EyN1gtdm1EazRTV2tTa3l6WWZLLWtqWktlZzhwd2RSWGliQVphM0MyQ3Y3R0lzUnROc0tFNnota3RoVTBLQUQwMUpZUzQ?oc=5",
       "date": "1970-01-01",
-      "source": "US State Department",
-      "source_type": "gov",
-      "region": "US",
+      "source": "DIIS (DK)",
+      "source_type": "tt",
+      "region": "DK",
       "lang": "en",
       "theme": null,
       "via_gnews": true
     },
     {
-      "id": "efe36efa3f2d95ee",
-      "title": "Passport Photos",
-      "summary": "Passport Photos &nbsp;&nbsp; U.S. Department of State (.gov)",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5jdVdvMHFXYmdhRDNwVXBqOUNlNUYwZ1UtMjNvQXd3OVVyMm9xOXJqcDlfT3R3VDVQbHByMFB5Z2QwTVJ2RTEwMlBqazBWdG81RzRTRktNM2lDYUNoX3B4c0xpUXNLMDJpRzdiNA?oc=5",
+      "id": "ef031318663d2482",
+      "title": "The Embassy",
+      "summary": "The Embassy &nbsp;&nbsp; Ministerio de Relaciones Exteriores, Comercio Internacional y Culto |",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE95eHI4RHdaTjVBWmp4c2QtYUlyR0ZXMEk3V0t5WGxEa25Ga3ZvMFdDTlp0ellkakxWSjREbEM4Skw0dEFHRDZ0VkhhWldIUUQ1eFB5TjlTOXpkWGR5bHlTRQ?oc=5",
       "date": "1970-01-01",
-      "source": "US State Department",
+      "source": "Argentina — Cancillería",
       "source_type": "gov",
-      "region": "US",
+      "region": "LatAm",
+      "lang": "es",
+      "theme": "economy",
+      "via_gnews": true
+    },
+    {
+      "id": "786c4593b089804f",
+      "title": "The Danish approach to countering extremism holds potential as well as challenges",
+      "summary": "The Danish approach to countering extremism holds potential as well as challenges &nbsp;&nbsp; DIIS",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNa0xyaFNYM0NGb0cwSUtTTW51V1gzYU5henpUUGpEa1RwSUx4RU5KVXRXV01pREMybjVqYWt0UlpZZmthS2NqYU5CVHZKbTZRZU94M2xBWHBkenZpNnRpQVdXYkowMEk5Y0cyaUtlcmRCRTNhSHhmWjhvZkpPcEpfTUwzbENlM1VWQ2VoS25zVWJVRU91dVgxZzZiUE11OWRKaXAxSlRZWjVHemtIZHJ5NDV1OA?oc=5",
+      "date": "1970-01-01",
+      "source": "DIIS (DK)",
+      "source_type": "tt",
+      "region": "DK",
       "lang": "en",
       "theme": null,
       "via_gnews": true
     },
     {
-      "id": "67ce9d7c0925f5e9",
-      "title": "Passport Forms",
-      "summary": "Passport Forms &nbsp;&nbsp; U.S. Department of State (.gov)",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE91azg3RnE2OXFzandFalhOQU9uanUxUnA3MFRGb0FmVkpNNXg1QkNHWldKRnJDeHlLMTJleUNfcTZYTnFHelREWEZscElTU0FXbmdTcGM5TEhvWnZRZVFXQ0p0RkhtXzQ4UlJr?oc=5",
+      "id": "58cfe1460294a03a",
+      "title": "TURISTAS",
+      "summary": "TURISTAS &nbsp;&nbsp; Ministerio de Relaciones Exteriores, Comercio Internacional y Culto |",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0wcTdvb1NYMy10bWJqY2FoM2g5ZTg5ajREZURNWlQ4TDNMeGphQmpBSkU1WUtIUXVYa0hONjV1Tk8wbmdIckh6clhEalJkMWRCZ1pTaWxvZw?oc=5",
       "date": "1970-01-01",
-      "source": "US State Department",
+      "source": "Argentina — Cancillería",
       "source_type": "gov",
-      "region": "US",
+      "region": "LatAm",
+      "lang": "es",
+      "theme": "economy",
+      "via_gnews": true
+    },
+    {
+      "id": "b99a6ad3e6e7d6cf",
+      "title": "Smuggling to the Houthis the potential and limits of Yemen's Coast Guard",
+      "summary": "Smuggling to the Houthis the potential and limits of Yemen's Coast Guard &nbsp;&nbsp; DIIS",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeEJrZDRsNmxvYW1ULWJWNW03TmgtRmhtRjNWOFAzQ3dJRmlLcGtFRkRvUXVYdE02R2tfTDZELW5NTFFSUTE0Y21ERUpmNUNNVWk2Z0RWanBOX1JseFhXTHNYUi13TUV4cmhWdmk4TWlORWpQV21ySE9WZnhBSUtlZy1HVTNsMklFNmVDaFBLaw?oc=5",
+      "date": "1970-01-01",
+      "source": "DIIS (DK)",
+      "source_type": "tt",
+      "region": "DK",
       "lang": "en",
       "theme": null,
       "via_gnews": true
     },
     {
-      "id": "47063c9bf553ed79",
-      "title": "Mexico Travel Advisory | Travel.State.gov",
-      "summary": "Mexico Travel Advisory | Travel.State.gov &nbsp;&nbsp; U.S. Department of State (.gov)",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZ2hpeW03MXFKbjU2TUdlRlh1dDYzd1pOczhQdEdndGRsZURQUnhUY0tGdzE3QmxuMl9VUm5OQ3JXMjFCQXN0c1dWLU54NElRbzRIcDBSWG95eTJKS2NzU0YzaHNOVzFITGhoc01ZMHlxeUhNUlpNN3NzN0prQ2huWExJT2M?oc=5",
+      "id": "b368e4102c5c2c59",
+      "title": "Poderes Notariales",
+      "summary": "Poderes Notariales &nbsp;&nbsp; Consulado General y Centro de Promoción en Miami",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4tV3RTRUkwNU16LTA0VWFNVXdFS2VOdnZjenpmdlFUeldFSDUyMGduRkpBMG54NG00bEltM0NSdFNqNkV5aUU3bFBQVDZFV0xMUDdLbFBCTFU2UmlkMXEyNUZJbllzR1E?oc=5",
       "date": "1970-01-01",
-      "source": "US State Department",
+      "source": "Argentina — Cancillería",
       "source_type": "gov",
-      "region": "US",
-      "lang": "en",
-      "theme": null,
-      "via_gnews": true
-    },
-    {
-      "id": "d5bb47fba7c4b833",
-      "title": "International Travel",
-      "summary": "International Travel &nbsp;&nbsp; U.S. Department of State (.gov)",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0wUEdhMlJXNWtfSXRpaHdkc3FSTlhkMmJQV2xVX0ZENjFuNjFXNmtJTDRNTUpVMjR5Y2JIZTdEU2tLRnYwcFFVS1FPRXViQXA3RnRrM2R6NGRlVFVhaTZKWXg3WQ?oc=5",
-      "date": "1970-01-01",
-      "source": "US State Department",
-      "source_type": "gov",
-      "region": "US",
-      "lang": "en",
-      "theme": null,
-      "via_gnews": true
-    },
-    {
-      "id": "57e33eb4207ccfc1",
-      "title": "Immigrant Visa Processing Updates for Nationalities at High Risk of U.S. Public Benefits Reliance",
-      "summary": "Immigrant Visa Processing Updates for Nationalities at High Risk of U.S. Public Benefits Reliance &nbsp;&nbsp; U.S. Department of State (.gov)",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPYlQwUV9VNmtrNGo5WDRGQm13RXE4Q0ZfWW03OTFOUVQ5QllMbkt6eVl0clRZRWVuQmQtajN4TkNsbndFbUYtQVhHVEV1ZTc0MmM3LVZybnJwR2NPQVEwa3RRUXd1em1TWHpzMzVXNEg5eEtUSEtMZ1pkbWN0ajhzandzY3kwaGd6SGtWb3k5emdIQWlSQXBnUFliZ05MX3lpbmlwSFBaMGR3anVoZmtjRlp6b3hvdFNnYUp3SWVvQ0pOdmZ2aWhhRFQyem1JTzFxUGpBMkZVVDhsUQ?oc=5",
-      "date": "1970-01-01",
-      "source": "US State Department",
-      "source_type": "gov",
-      "region": "US",
-      "lang": "en",
-      "theme": null,
-      "via_gnews": true
-    },
-    {
-      "id": "59fc1eeefa61a4cf",
-      "title": "Get a U.S. passport",
-      "summary": "Get a U.S. passport &nbsp;&nbsp; U.S. Department of State (.gov)",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1JaGpTY0RBcUhuT0hhb0pMX05leUh5M3loeUZXanFkRXdTZkI2X1FibHVhQ0NVVE5yQkJiZkZlU3d1MmNBQW1FWnM2NjlWN0xkX3dqeA?oc=5",
-      "date": "1970-01-01",
-      "source": "US State Department",
-      "source_type": "gov",
-      "region": "US",
-      "lang": "en",
-      "theme": null,
-      "via_gnews": true
-    },
-    {
-      "id": "e6deede479103305",
-      "title": "Get Your Processing Time",
-      "summary": "Get Your Processing Time &nbsp;&nbsp; U.S. Department of State (.gov)",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1uYk9PNlZYTk1KZzB0azVtam1SbWMxMUdVZ293Y2NsZ3Q5VUNFc0Z0THFvOVdQd1hCUUtiakU1Q1JjUHA5R1o4Yks1Q3dOYmEycFBqS213WmotNXdXbk0ya1k1ZFZBTEJrX0prWDVlRm1xMTUyN0xqUA?oc=5",
-      "date": "1970-01-01",
-      "source": "US State Department",
-      "source_type": "gov",
-      "region": "US",
-      "lang": "en",
-      "theme": null,
-      "via_gnews": true
-    },
-    {
-      "id": "5a1407381b96ad19",
-      "title": "Citizenship Evidence",
-      "summary": "Citizenship Evidence &nbsp;&nbsp; U.S. Department of State (.gov)",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB0UGE0Qmh0eU1MeVFKRERESlBMZ0dIWTFKZm1KMDFkUjk0a1QyalNuVk5lUGZoSXFfMmtpRDQyNVFSRGxITlJWbDBSRWtwRVJwd2hBZkxZaFdpQWlIZWE3TVZDU09jV1ozRmcyZTBCcjBLYkpPYk9URkd2YXRMdGc?oc=5",
-      "date": "1970-01-01",
-      "source": "US State Department",
-      "source_type": "gov",
-      "region": "US",
-      "lang": "en",
-      "theme": null,
-      "via_gnews": true
-    },
-    {
-      "id": "c4a40003bc84679f",
-      "title": "Apply for a Child's Passport Under 16",
-      "summary": "Apply for a Child's Passport Under 16 &nbsp;&nbsp; U.S. Department of State (.gov)",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE01MWx3Z1E2Y2tKLUhING1KNlJ2TWxSaDlRZi1hdlo1UWYzMjh4OHFtNVRSbm1KNmJVaTdzSkZwbERORm93TlBVc2FDNzlyOFc5aVcxMXo3YS13Q1hoVmpFS2E3VlpBZzRsaE5KWGlueno?oc=5",
-      "date": "1970-01-01",
-      "source": "US State Department",
-      "source_type": "gov",
-      "region": "US",
-      "lang": "en",
-      "theme": null,
-      "via_gnews": true
-    },
-    {
-      "id": "99060a7f60c4096c",
-      "title": "Announcement of Expanded Screening and Vetting for Visa Applicants",
-      "summary": "Announcement of Expanded Screening and Vetting for Visa Applicants &nbsp;&nbsp; U.S. Department of State (.gov)",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMkpWX2pLS1paNV9FampPaG1CamhrU09BcTBodXdOSFo0RC1yMXpUcDFQaUVEdjJSQWl2V3BSdEh3dWFBRnktQ2lIN0lwVE1RQlZBdHF0aFlQNW1EenFLLVJzTTU2Vmd1bEJQdm5CaWUtQ0h1RWxtaklIYjNvYllkRExTelFuaVZyalF2VUh0ZmtYeGtQYThYM0E2RDlHV244dFhFLUFwNC1FYm1fQ3BPYXhZeVFPdWQ3czBv?oc=5",
-      "date": "1970-01-01",
-      "source": "US State Department",
-      "source_type": "gov",
-      "region": "US",
-      "lang": "en",
+      "region": "LatAm",
+      "lang": "es",
       "theme": null,
       "via_gnews": true
     }
