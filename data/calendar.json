@@ -1,13 +1,13 @@
 {
   "meta": {
-    "generated_at": "2026-12-22T20:40:38.366509+00:00",
-    "duration_seconds": 79.758561,
+    "generated_at": "2026-12-23T00:59:20.034707+00:00",
+    "duration_seconds": 83.999101,
     "stats": {
       "ok": 84,
       "fail": 15,
-      "items_total": 2263,
-      "items_strict": 555,
-      "events_detected": 1
+      "items_total": 2276,
+      "items_strict": 562,
+      "events_detected": 0
     },
     "source_count": 99
   },
@@ -59,23 +59,6 @@
       "confirmed": true,
       "source": "manual",
       "kind": "diplomatic-event"
-    },
-    {
-      "id": "54ec13f0b025e0f9-evt",
-      "title": "Twenty- First Meeting of the Conference of the Parties to the ASEAN Agreement on Transboundary Haze Pollution (COP-21)",
-      "date": "2026-12-22",
-      "end_date": "2026-12-22",
-      "location": "",
-      "organizer": "ASEAN",
-      "region": "Asia",
-      "theme": "diplomacy",
-      "link": "https://asean.org/twenty-first-meeting-of-the-conference-of-the-parties-to-the-asean-agreement-on-transboundary-haze-pollution-cop-21/",
-      "summary": "The 21st Meeting of the Conference of the Parties to the ASEAN Agreement on Transboundary Haze Pollution (COP-21) was held on 22 December 2026 in Hanoi, Viet Nam. The Meeting was attended by Ministers, officials and/or representatives for the environment, for land, forest fires and haze, from ASE Th",
-      "featured": false,
-      "confirmed": true,
-      "source": "ASEAN",
-      "kind": "diplomatic-event",
-      "lang": "en"
     },
     {
       "id": "eu-council-2026-12",
