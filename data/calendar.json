@@ -1,13 +1,13 @@
 {
   "meta": {
-    "generated_at": "2026-12-24T01:07:24.886702+00:00",
-    "duration_seconds": 78.699823,
+    "generated_at": "2026-12-24T09:47:29.771555+00:00",
+    "duration_seconds": 77.059073,
     "stats": {
-      "ok": 84,
-      "fail": 15,
-      "items_total": 2254,
-      "items_strict": 555,
-      "events_detected": 0
+      "ok": 82,
+      "fail": 17,
+      "items_total": 2208,
+      "items_strict": 550,
+      "events_detected": 1
     },
     "source_count": 99
   },
@@ -59,6 +59,23 @@
       "confirmed": true,
       "source": "manual",
       "kind": "diplomatic-event"
+    },
+    {
+      "id": "8e91c3283fc8ac66-evt",
+      "title": "Statement by the President of the European Commission, the President of the European Council, the President of France, the Chancellor of Germany, the President of the Council of Ministers of Italy, and the Prime Ministers of Poland and the United Kingdom",
+      "date": "2026-12-24",
+      "end_date": "2026-12-24",
+      "location": "",
+      "organizer": "European Commission — Press",
+      "region": "EU",
+      "theme": "diplomacy",
+      "link": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2925",
+      "summary": "European Commission Statement Brussels, 24 Dec 2026 We welcome the holiday ceasefires in Ukraine announced by President Trump from December 24th through December 26th, from December 31st through January 2nd and f...",
+      "featured": false,
+      "confirmed": true,
+      "source": "European Commission — Press",
+      "kind": "diplomatic-event",
+      "lang": "en"
     },
     {
       "id": "eu-council-2026-12",
