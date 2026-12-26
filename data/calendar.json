@@ -1,12 +1,12 @@
 {
   "meta": {
-    "generated_at": "2026-12-25T18:16:11.792928+00:00",
-    "duration_seconds": 80.231704,
+    "generated_at": "2026-12-26T00:51:15.742194+00:00",
+    "duration_seconds": 76.02949,
     "stats": {
-      "ok": 82,
-      "fail": 17,
-      "items_total": 2194,
-      "items_strict": 509,
+      "ok": 83,
+      "fail": 16,
+      "items_total": 2264,
+      "items_strict": 529,
       "events_detected": 0
     },
     "source_count": 99
@@ -58,22 +58,6 @@
       "featured": true,
       "confirmed": true,
       "source": "manual",
-      "kind": "diplomatic-event"
-    },
-    {
-      "id": "eu-council-2026-12",
-      "title": "European Council 2026-12",
-      "date": "2026-12-24",
-      "end_date": "2026-12-25",
-      "location": "Brussels",
-      "organizer": "European Council",
-      "region": "EU",
-      "theme": "diplomacy",
-      "link": "https://www.consilium.europa.eu/",
-      "summary": "",
-      "featured": false,
-      "confirmed": false,
-      "source": "recurring-template",
       "kind": "diplomatic-event"
     },
     {
