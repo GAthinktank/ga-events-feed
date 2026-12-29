@@ -1,13 +1,13 @@
 {
   "meta": {
-    "generated_at": "2026-12-29T14:28:09.045664+00:00",
-    "duration_seconds": 77.858711,
+    "generated_at": "2026-12-29T21:42:49.241483+00:00",
+    "duration_seconds": 79.765995,
     "stats": {
-      "ok": 83,
-      "fail": 16,
-      "items_total": 2219,
-      "items_strict": 540,
-      "events_detected": 0
+      "ok": 84,
+      "fail": 15,
+      "items_total": 2255,
+      "items_strict": 542,
+      "events_detected": 1
     },
     "source_count": 99
   },
@@ -59,6 +59,23 @@
       "confirmed": true,
       "source": "manual",
       "kind": "diplomatic-event"
+    },
+    {
+      "id": "f8c3cec7ed0764cf-evt",
+      "title": "Security Council, 10314th Meeting (AM) 29 December 2026",
+      "date": "2026-12-29",
+      "end_date": "2026-12-29",
+      "location": "",
+      "organizer": "United Nations",
+      "region": "Global",
+      "theme": "diplomacy",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE12dy1EYThJMWJ5el95VmlwSlpuekExZmJENWVsa3BFMVZfaGNZd0MwY2dtWVdReU9mRDAtZWtnRWhMZDUybVZKQ1dZQXE?oc=5",
+      "summary": "Security Council, 10314th Meeting (AM) 29 December 2026 &nbsp;&nbsp; UN Meetings Coverage and Press Releases",
+      "featured": false,
+      "confirmed": true,
+      "source": "United Nations",
+      "kind": "diplomatic-event",
+      "lang": "en"
     },
     {
       "id": "wef-2027",
