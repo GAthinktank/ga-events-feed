@@ -1,12 +1,12 @@
 {
   "meta": {
-    "generated_at": "2026-12-30T04:44:50.762566+00:00",
-    "duration_seconds": 82.487325,
+    "generated_at": "2026-12-30T13:35:36.302798+00:00",
+    "duration_seconds": 83.827096,
     "stats": {
-      "ok": 85,
-      "fail": 14,
-      "items_total": 2271,
-      "items_strict": 552,
+      "ok": 84,
+      "fail": 15,
+      "items_total": 2258,
+      "items_strict": 546,
       "events_detected": 0
     },
     "source_count": 99
@@ -33,6 +33,19 @@
       "date": "2026-12-29",
       "source": "US White House",
       "source_type": "gov",
+      "region": "US",
+      "lang": "en",
+      "theme": null,
+      "via_gnews": true
+    },
+    {
+      "id": "57f10424f7b805fc",
+      "title": "Inaugural CSIS Geopolitics Forecast",
+      "summary": "Inaugural CSIS Geopolitics Forecast &nbsp;&nbsp; CSIS | Center for Strategic and International Studies",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB1a2FBSWg0bE42NzlETDd1S0pmaEJKVXVwb243YnpESlNfN25KZUV3Z1VmQ19ycTNuS2JhUnRabzhwU282bmFoam9YUkZrdnoxdnRzSU1id3E0a0R4RzAwZ2hqTWJoZGFRLXg3bTJvYW4?oc=5",
+      "date": "2026-12-29",
+      "source": "CSIS",
+      "source_type": "tt",
       "region": "US",
       "lang": "en",
       "theme": null,
@@ -143,32 +156,6 @@
       "via_gnews": true
     },
     {
-      "id": "59e5d4abbfbc37b9",
-      "title": "The-EU-Strategic-Autonomy-CEE-Perspectives-Report.pdf",
-      "summary": "The-EU-Strategic-Autonomy-CEE-Perspectives-Report.pdf &nbsp;&nbsp; GLOBSEC",
-      "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQNWVnMlNVZl9DV3VDa2p4MEw1ek5Pb0FPYllOODdoZEtsazdjMk02dzJldE1OQ1pVSUdVRzVWOHJ5cVdoUUNkWEdSQkZYMXBUYmxlUmU3MkhPbUlENk1MSUgwT1pLN2hFdUdicnNlYWU4d1NxTXZGRGRVSkFMWGVlc1RUTWY1Skx5SXRnRnllVmN0Z093S2k1eGVkd1VzUGZDbXNvZllBSzJsT2E2SDB6YS1BbkM3cGZwSFBKNWdWOTVjZDZoQ3U0RS1tdEFHZkFLcl9mZHVaTXFWNWV4Nl9idjZ2Z25DRnBMSW80dVZkazltVEI0WUpKZHJ5bmpRdGFmZ3NnUHRGRzlKVmdWekNhRQ?oc=5",
-      "date": "2026-12-25",
-      "source": "GLOBSEC",
-      "source_type": "tt",
-      "region": "EU",
-      "lang": "en",
-      "theme": null,
-      "via_gnews": true
-    },
-    {
-      "id": "f78740280a264d21",
-      "title": "Statement",
-      "summary": "Statement &nbsp;&nbsp; North Atlantic Treaty Organization | NATO",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNNzJKWVJjaEs4ZWhEWmlNb04wb0wwLVdpUnZQV25Sd0NyRFJDODlWWGFSTjI1Skh4RTJlQlV1Tml5QjNRa24zZk9pZHJybXUyUHg4a3BVMUU2U3JJR01LSGwwaWRkRVpCZWREX3pQQV9uZlQ5WXhHS0phc2hzUVVDZWdMSjZOMzlXWHVyaW9fRTBrdms5WTFENzY3d0syc2FCLWZzN0ZVaWlTdEEzZ2RER0l1ZVhzRmxpRE9GYlhRUmxxVElNMUhlTWxyT2FYVElEeWpKVmlYNks?oc=5",
-      "date": "2026-12-25",
-      "source": "NATO",
-      "source_type": "io",
-      "region": "Global",
-      "lang": "en",
-      "theme": "security",
-      "via_gnews": true
-    },
-    {
       "id": "1598d0a42c5468cb",
       "title": "Special Measures Agreement (SMA) and Related Measures",
       "summary": "Special Measures Agreement (SMA) and Related Measures &nbsp;&nbsp; Ministry of Foreign Affairs of Japan",
@@ -190,6 +177,19 @@
       "source": "Finland — Government",
       "source_type": "gov",
       "region": "FI",
+      "lang": "en",
+      "theme": null,
+      "via_gnews": true
+    },
+    {
+      "id": "288b9e5a66b5c60f",
+      "title": "PL- Nine-step guide report-v2.pdf",
+      "summary": "PL- Nine-step guide report-v2.pdf &nbsp;&nbsp; GLOBSEC",
+      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOTTZybkhhRzlDZldiZnMxOG9mSmVaZWJ3YUxsUnZ6QkVZSlVNc2ZKV3ZXQmNITnRPZkJUbm4yTHFjSm1uLXJlOThsVzc2ZkhKbHlldGVfb01QT05JVk1ZVTAxV2N1elZraDZaX3V2elRmZmVOaHk0eTM1LUFiWnlyR0w1VFkzRzE3S0FfcndqWThjM1RaOW40cUkzNzh4VG1iUGhUckE1ZkJfejVFclFMMTVlYU1vSE42YU5yVHd4Y3VlSEdvc2U4WERJYnFLZ1kzMkJnOEl0N1NpeWExUzJTei1tZFJNU00xVFJwWTlKNk1iTmZwa2I3eTJwWDNhcE5XVjBnbWZn?oc=5",
+      "date": "2026-12-25",
+      "source": "GLOBSEC",
+      "source_type": "tt",
+      "region": "EU",
       "lang": "en",
       "theme": null,
       "via_gnews": true
@@ -258,6 +258,32 @@
       "lang": "en",
       "theme": "security",
       "via_gnews": false
+    },
+    {
+      "id": "afae37d798424537",
+      "title": "Russian Foreign Minister Lavrov holds annual press conference in Moscow",
+      "summary": "Russian Foreign Minister Lavrov holds annual press conference in Moscow &nbsp;&nbsp; Reuters Connect",
+      "link": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxNdU5VdGNscE1uR09JZmN0QlliTFJlcWxrR3A5X2g4cnFmMnJwZTg4NzFpcG9XbW5pU2ZNUnRsdnV2NzBWd0k1Nm1GdW5NVFgwN0FKdTFKSHoyYjlpSzNKdkZsandXV3VMTW56b2NNRjByX3BLNl9TZ21hVkI2VEZrN2JRWTdCa0VJWjR2US1yVmxqdzUzRFlyU1EwZkd6TUtQWmlHVEU0N3lFSmpvS2Vqdm1lV2hSNkhNaEttcVE3ZGpNRDA2MUI1dGFFRjVUWjZEWGN1V2ZKWVRkaHFtYlRpaXM1a3VvZTMyRzlmeXFmMGVySXdWeE91bVc2VjVIMWpYTDNRdWdfR0dRelFydjdlNHBLMnRaSFJCMFEwYmlKZGwtc3RuMkpGc0VpcUFJSVdEa2dNUXVkZzFRakxNYzUyakdMZk4xNlVaVUk5QjFUbDRFUmVhUC12UjlPYw?oc=5",
+      "date": "2026-12-23",
+      "source": "Russia — MFA",
+      "source_type": "gov",
+      "region": "RU",
+      "lang": "en",
+      "theme": null,
+      "via_gnews": true
+    },
+    {
+      "id": "70a55e63c51ecded",
+      "title": "Kazakhstan 2026 referendum: ODIHR referendum assessment mission final report",
+      "summary": "Kazakhstan 2026 referendum: ODIHR referendum assessment mission final report &nbsp;&nbsp; OSCE Office for Democratic Institutions and Human Rights",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBsRHphZlFqVWd6c2ZnaUJpdVJQRjVWdnBBMXNmUEdJZlV6cnNDNUJrYUhiOFVMcmxldnJIakYwcDB0Z2M5MGhJMUQtaEtKcnFjeEE?oc=5",
+      "date": "2026-12-23",
+      "source": "OSCE",
+      "source_type": "io",
+      "region": "EU",
+      "lang": "en",
+      "theme": null,
+      "via_gnews": true
     },
     {
       "id": "4ab61e721beacc0b",
@@ -351,6 +377,19 @@
       "via_gnews": true
     },
     {
+      "id": "439d3a8f9d91b70d",
+      "title": "Terms of Connection: A New Large Load Energy Strategy",
+      "summary": "Terms of Connection: A New Large Load Energy Strategy &nbsp;&nbsp; CSIS | Center for Strategic and International Studies",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPYlJqMDR1U3hHalJmM1Q2MUxQQ05IZktRM29WSDhoQmFwV2FScTJIZjBSRlFxb3pMd1lGRzFZRkpIaWFuSFZZakNsZW9XNVNwcmVId3huWG5IVnhtampGZXJYQnJUNDhXZUllM0loelJPTDNka3BqdVlOYVpSU2VrWQ?oc=5",
+      "date": "2026-12-21",
+      "source": "CSIS",
+      "source_type": "tt",
+      "region": "US",
+      "lang": "en",
+      "theme": null,
+      "via_gnews": true
+    },
+    {
       "id": "7551108f50cc6723",
       "title": "Policy paper: Ministry of Defence whistleblowing policy",
       "summary": "Ministry of Defence (MOD) guidance for whistleblowing in defence.",
@@ -390,19 +429,6 @@
       "via_gnews": false
     },
     {
-      "id": "2247521bcdce4c37",
-      "title": "Déclaration du ministre de l’Europe et des Affaires étrangères, Jean Noël-Barrot, à l'issue de son entretien avec son homologue israélien Yaïr Lapid, à Jérusalem",
-      "summary": "Déclaration du ministre de l’Europe et des Affaires étrangères, Jean Noël-Barrot, à l'issue de son entretien avec son homologue israélien Yaïr Lapid, à Jérusalem &nbsp;&nbsp; France Diplomatie",
-      "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxON2lSWFQzendUYVY4X1I2b0hOaEZlN3ZsQ2lDREtTbE43VV9OVWZBVHFYcWVMbWxwVUNsSXVzV2lyc3AxRFJJUVhveXlFLTRQNjdkR1dqYm9VdWVGc3VMb2FaSWY5N2VpLVU3dWlxVlk2X3RXNWtobDdiYXdCTzJXQnlfd0pfdUM0X1BNc0QwWFpnZkNTRkNiVXk3dDJsa3JFLTB3b08wSC16RWtsNk82YzJsN1l3T3l6b25id0xoS0M0OE4wT2xSc25BdF9tZDlkTG51V3ZhYnZLb09RNFlKZ013SVR4SzJvVk1kU0dxZ3lKUFpMcEg5RDRGS29EUFBLSEkzWFUwZHhsaU1sQjJ2WHRR?oc=5",
-      "date": "2026-12-21",
-      "source": "France — MEAE (Diplomatie)",
-      "source_type": "gov",
-      "region": "FR",
-      "lang": "fr",
-      "theme": null,
-      "via_gnews": true
-    },
-    {
       "id": "a1b67535b9792b8a",
       "title": "African Union Summit 2027: Dates, Location, Agenda and What to Expect in Addis Ababa",
       "summary": "African Union Summit 2027: Dates, Location, Agenda and What to Expect in Addis Ababa &nbsp;&nbsp; The Voice of Africa",
@@ -426,6 +452,19 @@
       "region": "EU",
       "lang": "en",
       "theme": "diplomacy",
+      "via_gnews": true
+    },
+    {
+      "id": "2247521bcdce4c37",
+      "title": "Déclaration du ministre de l’Europe et des Affaires étrangères, Jean Noël-Barrot, à l'issue de son entretien avec son homologue israélien Yaïr Lapid, à Jérusalem",
+      "summary": "Déclaration du ministre de l’Europe et des Affaires étrangères, Jean Noël-Barrot, à l'issue de son entretien avec son homologue israélien Yaïr Lapid, à Jérusalem &nbsp;&nbsp; France Diplomatie",
+      "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxON2lSWFQzendUYVY4X1I2b0hOaEZlN3ZsQ2lDREtTbE43VV9OVWZBVHFYcWVMbWxwVUNsSXVzV2lyc3AxRFJJUVhveXlFLTRQNjdkR1dqYm9VdWVGc3VMb2FaSWY5N2VpLVU3dWlxVlk2X3RXNWtobDdiYXdCTzJXQnlfd0pfdUM0X1BNc0QwWFpnZkNTRkNiVXk3dDJsa3JFLTB3b08wSC16RWtsNk82YzJsN1l3T3l6b25id0xoS0M0OE4wT2xSc25BdF9tZDlkTG51V3ZhYnZLb09RNFlKZ013SVR4SzJvVk1kU0dxZ3lKUFpMcEg5RDRGS29EUFBLSEkzWFUwZHhsaU1sQjJ2WHRR?oc=5",
+      "date": "2026-12-20",
+      "source": "France — MEAE (Diplomatie)",
+      "source_type": "gov",
+      "region": "FR",
+      "lang": "fr",
+      "theme": null,
       "via_gnews": true
     },
     {
@@ -453,19 +492,6 @@
       "lang": "en",
       "theme": "diplomacy",
       "via_gnews": false
-    },
-    {
-      "id": "1eba0d26f102ed98",
-      "title": "Japan’s bold new national security and defense strategies",
-      "summary": "Japan’s bold new national security and defense strategies &nbsp;&nbsp; Brookings",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNR0ZYZnRCcmdTUUJIcFRMa0U0NUJGdTFDMHh1Sl80Vk5rSGRGcnhzN29xa21RdlNWY0RmS2lMZmgzaXVvZ3RKQ3dVTGVKa0ZneGgwUWV6UzdHcjc4MTkxWGFCN0VFVktXbGtQT18xR3NsMFVkUzRzN1JodnR0eTdhUGlaYzZwdmxKVV9iSjBQdS1wd2hMd2dR?oc=5",
-      "date": "2026-12-18",
-      "source": "Brookings",
-      "source_type": "tt",
-      "region": "US",
-      "lang": "en",
-      "theme": "security",
-      "via_gnews": true
     },
     {
       "id": "5dc2334803862685",
@@ -505,19 +531,6 @@
       "lang": "en",
       "theme": "security",
       "via_gnews": true
-    },
-    {
-      "id": "162fb8f650121320",
-      "title": "El G20 del “Rey Trump”",
-      "summary": "La imagen de Donald Trump recibiendo a los líderes del G20 en su complejo hotelero de Doral, Florida, con una gigantesca estatua dorada de sí mismo como telón de fondo y haciendo negocio con la cumbre, resume bastante bien el espíritu de la reunión celebrada esta semana en suelo estadounidense. Más que una reunión de [&#8230;] La entrada El G20 del “Rey Trump” se publicó primero en Real Instituto Elcano .",
-      "link": "https://www.realinstitutoelcano.org/comentarios/el-g20-del-rey-trump/",
-      "date": "2026-12-17",
-      "source": "Real Instituto Elcano (ES)",
-      "source_type": "tt",
-      "region": "ES",
-      "lang": "es",
-      "theme": "diplomacy",
-      "via_gnews": false
     },
     {
       "id": "7051a6a8c976a0ab",
@@ -1105,32 +1118,6 @@
       "via_gnews": true
     },
     {
-      "id": "239e7959b318b395",
-      "title": "Repensar las relaciones entre la UE y el sur global",
-      "summary": "El 29 de octubre de 2026, la Fundación Friedrich Ebert (FES) y el Real Instituto Elcano organizaron un&#160;diálogo hispano-alemán sobre las relaciones entre la Unión Europea (UE) y el sur global. Teniendo como base trabajos previos de ambas instituciones, como por ejemplo el reciente&#160;policy paper de Elcano sobre la reconfiguración de las relaciones con el [&#8230;] La entrada Repensar las relaciones entre la UE y el sur global se publicó primero en Real Instituto Elcano .",
-      "link": "https://www.realinstitutoelcano.org/comentarios/repensar-las-relaciones-entre-la-ue-y-el-sur-global/",
-      "date": "2026-11-30",
-      "source": "Real Instituto Elcano (ES)",
-      "source_type": "tt",
-      "region": "ES",
-      "lang": "es",
-      "theme": null,
-      "via_gnews": false
-    },
-    {
-      "id": "6c40beb263578a4f",
-      "title": "Expert group presents report on strengthening Finland’s position in the age of AI to Foreign Minister Valtonen",
-      "summary": "Expert group presents report on strengthening Finland’s position in the age of AI to Foreign Minister Valtonen &nbsp;&nbsp; Valtioneuvosto",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUDVldXJRaGtLMWJpRTd5YVFYRHBoQ04xdV9wbXVVdHFGQWtyblJHMk1rQUZlbjNLSnN6ZlpxMFpmTTZIRzFXTjl2OTB0eURQNlVuUmx1WmpDR0gybUpkNUhmT0xHTENTNjNpZWJhTG9SN1Z3RFpnRk85cktiTWJXWE1sWU9RRlZEYkpmaFdhbE9PY3VSa0RndU9kMzF3QkgzM0JsV1YzODlTVUtJdDE5Z2VMY1NHZE1xM2F1dDFHOXhuRlVKMHZLMUU5R3RKaWJVNjluQkNmRm0?oc=5",
-      "date": "2026-11-30",
-      "source": "Finland — Government",
-      "source_type": "gov",
-      "region": "FI",
-      "lang": "en",
-      "theme": "technology",
-      "via_gnews": true
-    },
-    {
       "id": "1a1e46ce671ff504",
       "title": "2026 Report: Government performance",
       "summary": "2026 Report: Government performance &nbsp;&nbsp; Lowy Institute Poll",
@@ -1148,19 +1135,6 @@
       "title": "Communiqué of the 1380th meeting of the PSC held on 25 November 2026 on the briefing on the activities of the AU Support and Stabilization Mission in Somalia (AUSSOM)-African Union - Peace and Security Department",
       "summary": "Communiqué of the 1380th meeting of the PSC held on 25 November 2026 on the briefing on the activities of the AU Support and Stabilization Mission in Somalia (AUSSOM)-African Union - Peace and Security Department &nbsp;&nbsp; African Union,Peace and Security Department",
       "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPd0hBWk9TNDJsR002UVhjQzJoc2t5U09iMWJHZVl2TFNWMkpmc3pReUc2cGl6ZTY2NWtIQTlrYkpNeV9rNkcxSG1SWjh5STBhR1NERXRXcVNfMUIwekpULUlsLUZvR3hGTXB5S1luNjctRDRvZEppR0ZQdFNCamNHX1UyZy13OVRDNFh0UHBNQXBEaHR1dFBhRnJ6d284emdYNFNqeVUtU2hTaDRaYXJDcTFlTWhGTl9icXdnTlJ5SER1VklVWFFNNEo4NTRSZHJpRDhURHo1amhpRFllUDNZSVRJRE1HbW1OVjZ6dHlzVnF4WmhuUHI1d210VXhkWGZGdldEai1aLTU0c01VZUN0bTU5eEJPWF9GUXNUb0RkN2lQUi1uTkE?oc=5",
-      "date": "2026-11-25",
-      "source": "African Union",
-      "source_type": "io",
-      "region": "Africa",
-      "lang": "en",
-      "theme": null,
-      "via_gnews": true
-    },
-    {
-      "id": "dc2be4462c1c04a7",
-      "title": "African Union and European Union publish their renewed Roadmap for research and innovation on food and nutrition security and sustainable agriculture",
-      "summary": "African Union and European Union publish their renewed Roadmap for research and innovation on food and nutrition security and sustainable agriculture &nbsp;&nbsp; European Commission",
-      "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNT3lPNGRhX09OZExLTUtRUXJINzdsVWtSMXB1azhiOXAxVDR2RWh4eER5eGlmcmlSQmdvQ19rb2Q0ZWFxZ21ZcnE5dEhDT2FhZ1h0ek1zbGZiU3FRd3JRSWNTS295ZXRPTFQ5bWRSbG9SSTZRLW9XU2s3eGQ0WUpsc0dNRF9QcmNFM3dtUjdDSVA3a1VzMm5tVDdSeldzWUU5T1FOQWNYZ0RsRHhNZzQwQzdNZXVzWU9rdFNwTGdYYTMzb2tIYXI5dFZ0Tkt3UjlFZzB4N0F6dkxlLS1MRUQ0ZndMWmtVbGZJN3dyaERraUdJbkcxdXFsdDI4SkpLWnlRZU91WjVYMkN5ZDNfSk9MS0YzY05Ha0dGVmZ6Sg?oc=5",
       "date": "2026-11-25",
       "source": "African Union",
       "source_type": "io",
@@ -1193,32 +1167,6 @@
       "region": "FI",
       "lang": "en",
       "theme": null,
-      "via_gnews": false
-    },
-    {
-      "id": "d05cb7009011db04",
-      "title": "La UE busca asiento a la mesa de Ucrania",
-      "summary": "A la espera de lo que salga de la inédita reunión entre Donald Trump, Xi Jinping y Vladimir Putin, los esfuerzos diplomáticos para alcanzar un acuerdo en el conflicto de Ucrania parecen recobrar cierto dinamismo. Una vez más, los enviados del presidente estadounidense –Jared Kushner y Steve Witkoff– se han reunido con sus interlocutores rusos [&#8230;] La entrada La UE busca asiento a la mesa de Ucrania se publicó primero en Real Instituto Elcano .",
-      "link": "https://www.realinstitutoelcano.org/comentarios/la-ue-busca-asiento-a-la-mesa-de-ucrania/",
-      "date": "2026-11-18",
-      "source": "Real Instituto Elcano (ES)",
-      "source_type": "tt",
-      "region": "RU",
-      "lang": "es",
-      "theme": "security",
-      "via_gnews": false
-    },
-    {
-      "id": "518ceca728b10354",
-      "title": "Trump, Putin, y Xi: la diplomacia de los “hombres fuertes”",
-      "summary": "La reunión que Donald Trump, Vladímir Putin y Xi Jinping celebran el 19 de noviembre en Shenzhen, al margen de la cumbre del Foro de Cooperación Económica Asia-Pacífico (APEC), será la primera de los tres dirigentes en un formato trilateral. La agenda anunciada por Washington se centra en dos cuestiones de seguridad internacional: la reducción [&#8230;] La entrada Trump, Putin, y Xi: la diplomacia de los “hombres fuertes” se publicó primero en Real Instituto Elcano .",
-      "link": "https://www.realinstitutoelcano.org/comentarios/trump-putin-y-xi-la-diplomacia-de-los-hombres-fuertes/",
-      "date": "2026-11-17",
-      "source": "Real Instituto Elcano (ES)",
-      "source_type": "tt",
-      "region": "RU",
-      "lang": "es",
-      "theme": "diplomacy",
       "via_gnews": false
     },
     {
@@ -1261,23 +1209,23 @@
       "via_gnews": true
     },
     {
-      "id": "6e4f13fdffce8616",
-      "title": "La Unión Europea en el Ártico: una estrategia para la vecindad septentrional",
-      "summary": "Mensajes clave La nueva Estrategia europea para el Ártico (2026) supone un nuevo paso en la evolución de la aproximación de la Unión Europea (UE) a la región. Esta ha pasado de una política centrada en el medio ambiente, el desarrollo sostenible y la cooperación multilateral, con Rusia como “socio estratégico”, a otra en la [&#8230;] La entrada La Unión Europea en el Ártico: una estrategia para la vecindad septentrional se publicó primero en Real Instituto Elcano .",
-      "link": "https://www.realinstitutoelcano.org/analisis/la-union-europea-en-el-artico-una-estrategia-para-la-vecindad-septentrional/",
-      "date": "2026-11-16",
-      "source": "Real Instituto Elcano (ES)",
-      "source_type": "tt",
-      "region": "RU",
-      "lang": "es",
-      "theme": "development",
-      "via_gnews": false
-    },
-    {
       "id": "418e0eb081ad36a2",
       "title": "European Political Community declaration on key security principles - La France au Royaume-Uni",
       "summary": "European Political Community declaration on key security principles &nbsp;&nbsp; La France au Royaume-Uni",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPajN5b0ZlNkRHRHFjbnJQWndha09Bdi1PQ2hlZFlPNzM5dml6VVdrZW1tenIyM1BYM2tBRGJqSkhxbElYODJaU0hPbUxPVG1wTGxocTRGQkRPOWhIbEppZXNoZ0s3TE9jLUcxZS13cFRfQzVNUlNucEtnaG1mV3lZLXpfdlVmcktXenhxdE1QMEpmTldzR2hCajhMMWdwZw?oc=5",
+      "date": "2026-11-13",
+      "source": "France — MEAE (Diplomatie)",
+      "source_type": "gov",
+      "region": "FR",
+      "lang": "fr",
+      "theme": null,
+      "via_gnews": true
+    },
+    {
+      "id": "3e620497bfbe28e5",
+      "title": "Botswana – Paris Declaration on Natural Diamonds : Drivers of Responsible, Sustainable and Inclusive Growth",
+      "summary": "Botswana – Paris Declaration on Natural Diamonds : Drivers of Responsible, Sustainable and Inclusive Growth &nbsp;&nbsp; France Diplomatie",
+      "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPeWg5d1hGUmRKdUM4c3V6ejBVbU9zSXo0RDRuaVdPblR5ZWM0dGI1MlFrdnYxbE4xaE1BQnI1NWFPdmFjUnJJZ1J6ZjlYUVZVbU5mMHZUU1g2cVExSVNLMlNIMXNPWC1nOWdFSVhzUHV0R014d2dlYi1lY0Z6ZkZFQmEzZHlESUx6Rko1YXdtN2hfakVZdGtNd3ZzQXNNMFFaMkpZUFBRT2s1VGc0YkFPSlRFMEN0N09ZdFZ6RTdlOE1hV2NOenFOZXRoZUVkT2ZvbnBUWlFwTnMwc2cxMzk4X1g1MlNHak83QUp4eGdFRU90MGJaN2U0SEJxYjBXWHdfX2lLOFlabi00Q0tUc2c0UHRmMFVhcVk?oc=5",
       "date": "2026-11-13",
       "source": "France — MEAE (Diplomatie)",
       "source_type": "gov",
@@ -1391,19 +1339,6 @@
       "via_gnews": true
     },
     {
-      "id": "29d17e750ce80c98",
-      "title": "Twentieth annual joint consultative meeting between the African Union Peace and Security Council and the members of the United Nations Security Council",
-      "summary": "Twentieth annual joint consultative meeting between the African Union Peace and Security Council and the members of the United Nations Security Council &nbsp;&nbsp; African Union",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRlgtSmtObFVNQklfRkM0eXNlZHRsZk1tazFOSnczYzg4Q2dNOFN1WHQ2WUFYd3RfVEVhc0NQRHh3N3kxNnRWTl9SSWlVUWw5N21Da3Vuc09IcVZPZHFpdXNRVF9QV2I3VFNsMzliY1B3eEhXLWtKeFFGV2tsWU1zelNVVTdwZHUzVDVlMmhvc2pSX2cyS1hkWjEzaHE3R3dlSDNzUjl5NHlwb0FhYXFN?oc=5",
-      "date": "2026-11-02",
-      "source": "African Union",
-      "source_type": "io",
-      "region": "Africa",
-      "lang": "en",
-      "theme": null,
-      "via_gnews": true
-    },
-    {
       "id": "3dad08634c0f72a3",
       "title": "Kenya and United States Sign 2026 Bilateral Strategic Framework to Unlock Investment, Jobs and Economic Opportunities for Kenyans",
       "summary": "Kenya and United States Sign 2026 Bilateral Strategic Framework to Unlock Investment, Jobs and Economic Opportunities for Kenyans &nbsp;&nbsp; mfa.go.ke",
@@ -1452,6 +1387,19 @@
       "source_type": "gov",
       "region": "FR",
       "lang": "fr",
+      "theme": null,
+      "via_gnews": true
+    },
+    {
+      "id": "1f5b75ae942190b1",
+      "title": "Joint Communiqué: Twentieth Annual Joint Consultative Meeting Between The African Union Peace And Security Council and The Members of The United Nations Security Council, New York, 23 October 2026",
+      "summary": "Joint Communiqué: Twentieth Annual Joint Consultative Meeting Between The African Union Peace And Security Council and The Members of The United Nations Security Council, New York, 23 October 2026 &nbsp;&nbsp; African Union,Peace and Security Department",
+      "link": "https://news.google.com/rss/articles/CBMizAJBVV95cUxNRUsyREg4SlFzU1BmeGoxam1GbXBuTmUyTmQ4bV80aEVmdVlBNEk0VUE3cnRPWkJUWXM2S2ZKT0h5dGFNT01qUllwaGxyZkl6QUMtUmRpUDEwUmpkSF94U1AtdEJiSkMyUWdiR1BUem9BdnlQTmR1Y3hBMzlqREJCNUh4UjR1QzdkMEVhNEVHZGQ3clIzVENlQVBuUU1qZEs1STBWTXlQUE9YLTIyT1FKWnBES2ViZW9iNGdqQVRkejBlNjhWVlp1QW1FQTNfLTI2STdLV0h1QXczb0JDbnUxV2dxSlJhMGRvN2VERHl6SW5QU1NoeG9TTkY1M0M1R3NlRHV5Y0VxOGhMUFE5SmItanhIY0RJV19oWVNxZDhUczkwLU9fandYc0RVTE5EemZDcEpNSjZxOGNjQWUyaG1YbEdPQTItY2JFX2RNSQ?oc=5",
+      "date": "2026-10-23",
+      "source": "African Union",
+      "source_type": "io",
+      "region": "Africa",
+      "lang": "en",
       "theme": null,
       "via_gnews": true
     },
@@ -1742,6 +1690,19 @@
       "via_gnews": true
     },
     {
+      "id": "4f9630c4faac7a6e",
+      "title": "Plenary Session of the 22nd Annual Meeting of the Valdai Discussion Club",
+      "summary": "Plenary Session of the 22nd Annual Meeting of the Valdai Discussion Club &nbsp;&nbsp; Valdai Club",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZGlJeHRBVHNzV2czTFdpYTRHTFctUDJvajNPV0RQSGQ0LTNJeFBfMlRtQ2tBb0VEak1tbHpVV3A1WjhnX1dwbXhsMFNYajh3c2JwRFpNRHBuRHo1MGp6YThpV3R4YURPSEhfejFXcE1rQ1dvRHFWcHQyZHBlLXFBYXUtaGJiSlN6OWZiRW1USmZOQjNFcExLQjNCUmw0bjMxV2pIS1d5a0h2Ri1qc3llRXZNVFFwUHM?oc=5",
+      "date": "2026-08-25",
+      "source": "Valdai Club",
+      "source_type": "tt",
+      "region": "RU",
+      "lang": "en",
+      "theme": null,
+      "via_gnews": true
+    },
+    {
       "id": "708653352bd1c8dc",
       "title": "13th Annual Meeting of the Valdai Discussion Club \"The Future in Progress: Shaping the World of Tomorrow\"",
       "summary": "13th Annual Meeting of the Valdai Discussion Club \"The Future in Progress: Shaping the World of Tomorrow\" &nbsp;&nbsp; Valdai Club",
@@ -1898,19 +1859,6 @@
       "via_gnews": true
     },
     {
-      "id": "f02033d3e4c9a464",
-      "title": "The EU and the Taliban gordian knot - Risks and opportunities for selective re-engagement",
-      "summary": "The EU and the Taliban gordian knot - Risks and opportunities for selective re-engagement &nbsp;&nbsp; Fondation pour la Recherche Stratégique | FRS",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNZFVwU3Y2b3pLWFBfVVc1SXRlNVVfakdsWmJCbTQ1RWFvVk1mTmdPMW9UcUxiME56Vll3X1AwOW1IQ3VBXzIyVVl3c3RNT2dGYWV4X2dNdDBobjd1VkNfVzFsTTBXSlF5VUtTTlBQR2tRZnhvRzJNSUFMdE0xUzFvNXJyN3laZ29RMWFCVmhjY2JHeDI4YU1RMGRpRHc0SnFBbzF6RlpsNUFlM1A3c0gwT2VmX3lLOHdSWGxmYm9yNWx0TTRPdFE?oc=5",
-      "date": "2026-07-27",
-      "source": "FRS — Recherche Stratégique (FR)",
-      "source_type": "tt",
-      "region": "FR",
-      "lang": "fr",
-      "theme": null,
-      "via_gnews": true
-    },
-    {
       "id": "c9854f5f89105e7a",
       "title": "EU and UN FAO meet in Brussels for the Strategic Dialogue",
       "summary": "EU and UN FAO meet in Brussels for the Strategic Dialogue &nbsp;&nbsp; EEAS",
@@ -2054,6 +2002,19 @@
       "via_gnews": true
     },
     {
+      "id": "b6a6e962c5129618",
+      "title": "Canada-Germany Joint Statement",
+      "summary": "Canada-Germany Joint Statement &nbsp;&nbsp; Bundesregierung",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNa3FWWU5LaEtkc0p0WGt0WkhNenlrSnNEMzVSREVCUDZVREgwX1VQVXJGTllhMnpIeXBlTjNRZU5yNWN2dFJMYjJsbjk1SmZ3RmtpLXBsSnJGbzg0Y0NPbk5aN2RieHpoTjdKRkdLVjRoU1JwMUlUc25HaW9fS2hRWk9yMWhGbmdyRi11V1F6d3Y?oc=5",
+      "date": "2026-07-07",
+      "source": "Germany — Bundesregierung",
+      "source_type": "gov",
+      "region": "DE",
+      "lang": "de",
+      "theme": null,
+      "via_gnews": true
+    },
+    {
       "id": "2b42c8823bf1c1c9",
       "title": "REQUISITE DOCUMENTS FOR DOV (STUDY) 2026 / 2027 (Declaration of Value - Dichiarazione di Valore)",
       "summary": "REQUISITE DOCUMENTS FOR DOV (STUDY) 2026 / 2027 (Declaration of Value - Dichiarazione di Valore) &nbsp;&nbsp; Ministero degli Affari Esteri e della Cooperazione Internazionale",
@@ -2103,19 +2064,6 @@
       "region": "Global",
       "lang": "en",
       "theme": "security",
-      "via_gnews": true
-    },
-    {
-      "id": "376601de0d5fcbc5",
-      "title": "Policy Brief 26-10: Class Dismissed: The Effect of International Student Exclusion on the US STEM Workforce and Economic Growth",
-      "summary": "Policy Brief 26-10: Class Dismissed: The Effect of International Student Exclusion on the US STEM Workforce and Economic Growth &nbsp;&nbsp; Peterson Institute for International Economics",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5pXzZKakVPTjFJNnhRRFpnTjRmNG5oeXZaMERTbnFtOHZCbk9EV2dsYkZzanpBbjU0Vmc5cHFiWnpwaGFFUW1feC1qYWRqSDhGd0dGNEt4RG9oRllNb0ZyallGX2JfMUM3WHVfRA?oc=5",
-      "date": "2026-06-23",
-      "source": "PIIE — Peterson Institute",
-      "source_type": "tt",
-      "region": "US",
-      "lang": "en",
-      "theme": null,
       "via_gnews": true
     },
     {
@@ -2600,19 +2548,6 @@
       "via_gnews": true
     },
     {
-      "id": "d8c9208fbd54430a",
-      "title": "AI Impact Summit Declaration, New Delhi (February 18 - 19, 2026)",
-      "summary": "AI Impact Summit Declaration, New Delhi (February 18 - 19, 2026) &nbsp;&nbsp; Ministry of External Affairs",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9nVWhxTURFaDdwUDFQeFQ3bkZXLVdnRVI4clJ0aHdZLWNRTGs1N1ZyMVF3UlNLWHFUU0lEU1ZPS1p3cGN5VGtjU084Q3dKRnhrc2R1d0V3bE55RkRLMGJDMzd3?oc=5",
-      "date": "2026-02-21",
-      "source": "India — MEA",
-      "source_type": "gov",
-      "region": "IN",
-      "lang": "en",
-      "theme": "diplomacy",
-      "via_gnews": true
-    },
-    {
       "id": "a6cc2bcc2a59150c",
       "title": "Guillaume Ollagnier, director-general for international relations and strategy",
       "summary": "Guillaume Ollagnier, director-general for international relations and strategy &nbsp;&nbsp; Ministère des Armées",
@@ -2766,19 +2701,6 @@
       "region": "EU",
       "lang": "en",
       "theme": null,
-      "via_gnews": true
-    },
-    {
-      "id": "1a0c0fa27cc48da9",
-      "title": "Agency Strategic Plan Fiscal Years 2026-2030",
-      "summary": "Agency Strategic Plan Fiscal Years 2026-2030 &nbsp;&nbsp; U.S. Department of State (.gov)",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbERkWnJ2cUU3OUtIbi1RRzM5aGRNcy04UzgxVV9jNUZWclhwdlZPS09TNGdsRHN2aDQxNzF6cGcxcnZxNFRiQWoyckRSMU9NRzdXZTRtMG90a3E2blhoZ2pjWXhPb3Z6Q1pfU3ctNkFkWjA0UmhNX1R2OWN2SjZRUUpoa0ptRFVDalA5R3V1d0ZqTlRybkF6aXRWT0hzRkszcXZR?oc=5",
-      "date": "2026-01-16",
-      "source": "US State Department",
-      "source_type": "gov",
-      "region": "US",
-      "lang": "en",
-      "theme": "economy",
       "via_gnews": true
     },
     {
@@ -3003,6 +2925,19 @@
       "via_gnews": true
     },
     {
+      "id": "b6697850cbad3e7a",
+      "title": "Annual Report 2024",
+      "summary": "Annual Report 2024 &nbsp;&nbsp; World Bank Group",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNU2R4d2dtbWExbzUzdHNqYzhiU3ozQk1XTXh4eXVPWnBFNlhnVm9ydmlFNW9jUkNEbEkzYk1SN2xpZk14UjRDcnY4ZGFDbGowSFNWcmNxckdlc1hWNmlzNUtwb0tUdDlGbnptZHpTMkNlZ25ydERHVDNtbWE4UTVva3ZSYnZWRkRKenltNGo3QjlLa3k3?oc=5",
+      "date": "2025-11-07",
+      "source": "World Bank",
+      "source_type": "io",
+      "region": "Global",
+      "lang": "en",
+      "theme": null,
+      "via_gnews": true
+    },
+    {
       "id": "50ddd35eb5facd41",
       "title": "Nigeria and Germany Deepen Strategic Ties at the 5th Bi-National Commission. – MFA Press Center",
       "summary": "Nigeria and Germany Deepen Strategic Ties at the 5th Bi-National Commission. – MFA Press Center &nbsp;&nbsp; Federal Ministry of Foreign Affairs",
@@ -3013,6 +2948,19 @@
       "region": "Africa",
       "lang": "en",
       "theme": "diplomacy",
+      "via_gnews": true
+    },
+    {
+      "id": "a0da3de23fef2fd1",
+      "title": "Ceasefire and Strategy: Thailand, Cambodia, and Great-Power Competition in Southeast Asia",
+      "summary": "Ceasefire and Strategy: Thailand, Cambodia, and Great-Power Competition in Southeast Asia &nbsp;&nbsp; Carnegie Endowment for International Peace",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRlFERVRxQjlEaGRqUkFGbUlnWkgwcEw3cVh1MXBRSWxycEc5X1AwV0hjS0hES3Q2cV9jX3drNHQyYm1BMHJVUTd3d2E5eUFoalhIZXRMYXRSUlMzOHpjeTljSXNjN2hDX0ZlMXBEdU1KajI5bnhWVnhjMWlFZG9DT2VacXJWTC1qNXhIc2JTYmk5M2NGLW5iSWdjYzhvR2JnakVaZlVVdkhta3c3M01XaDQwbFFlMm1iYldWTVVBeEJ5RzBud0ZFOENMc001OHdTd3RZ?oc=5",
+      "date": "2025-11-04",
+      "source": "Carnegie China",
+      "source_type": "tt",
+      "region": "CN",
+      "lang": "en",
+      "theme": null,
       "via_gnews": true
     },
     {
@@ -3336,19 +3284,6 @@
       "source": "NUPI (NO)",
       "source_type": "tt",
       "region": "NO",
-      "lang": "en",
-      "theme": null,
-      "via_gnews": true
-    },
-    {
-      "id": "a9e458fa36b465db",
-      "title": "Makran Gateways: A Strategic Reference for Gwadar and Chabahar - MP-IDSA",
-      "summary": "Makran Gateways: A Strategic Reference for Gwadar and Chabahar &nbsp;&nbsp; MP-IDSA",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUXlobmtXNmFfUWRaTDdQdUdSajI4ZjQwTWJ0NkRPZVQ5aVFaQnM5ZHV5SG1kVmhtMnlXX28takFKWHpUVDhFbWhfQmgyYjRlX1BwMlFwTW1wYmJWYmF4bk5GZHRsVVUtSGpvd3VqWk5vbGtaWDdIYzdoTnNiNDR6VV9mdkk5bzVUeVZLbVZfY0tjV1piSXJjZFJUMTZidkpjYjI0ZW96NUxLOWc?oc=5",
-      "date": "2025-05-14",
-      "source": "IDSA — Manohar Parrikar Institute",
-      "source_type": "tt",
-      "region": "IN",
       "lang": "en",
       "theme": null,
       "via_gnews": true
@@ -3965,6 +3900,19 @@
       "via_gnews": true
     },
     {
+      "id": "3fcc6af340937db2",
+      "title": "Meeting of the Council at Ministerial Level, 2-3 May 2024 A HIGH-LEVEL APPROACH TO ENHANCE AND BETTER INTEGRATE OECD WORK ON INF",
+      "summary": "Meeting of the Council at Ministerial Level, 2-3 May 2024 A HIGH-LEVEL APPROACH TO ENHANCE AND BETTER INTEGRATE OECD WORK ON INF &nbsp;&nbsp; OECD",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBSb251WmNJMmdoOGE1dXZzMVZXRkhFLU9PeVhDREdwb0JpeWlzTk1vdlc2MXJxeG85M3ZfbW1heDBpYkJUeUQyeVoydzNTWkNGVHlKdEpqTV9LMG5jQWc?oc=5",
+      "date": "2024-04-20",
+      "source": "OECD",
+      "source_type": "io",
+      "region": "Global",
+      "lang": "en",
+      "theme": null,
+      "via_gnews": true
+    },
+    {
       "id": "f2566a1d8063ffc8",
       "title": "Welcome to the Armed Conflict Survey 2018",
       "summary": "Welcome to the Armed Conflict Survey 2018 &nbsp;&nbsp; The International Institute for Strategic Studies",
@@ -3988,6 +3936,19 @@
       "region": "NO",
       "lang": "en",
       "theme": null,
+      "via_gnews": true
+    },
+    {
+      "id": "205d1d8e254b04d0",
+      "title": "Digital Transformation",
+      "summary": "Digital Transformation &nbsp;&nbsp; North Atlantic Treaty Organization | NATO",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA4SG1pZmZwQ0dZeGZwZ1ZZcGprcXpYa09hMXpaZm5qQmZiQmotMzlVTUVaX000ZGRQQzF3TG81S0F4dFpXRllCdkwxeG1rTzl0UjkzZ2p1bEtIR3pYaWNyT2ZxaDc2NjE1eDJn?oc=5",
+      "date": "2024-03-18",
+      "source": "NATO",
+      "source_type": "io",
+      "region": "Global",
+      "lang": "en",
+      "theme": "security",
       "via_gnews": true
     },
     {
@@ -4095,6 +4056,19 @@
       "via_gnews": true
     },
     {
+      "id": "454b26b163f50506",
+      "title": "Japan-India cooperation in the realm of defense and security | Japan Program | Foundation for Strategic Research",
+      "summary": "Japan-India cooperation in the realm of defense and security | Japan Program | Foundation for Strategic Research &nbsp;&nbsp; Fondation pour la Recherche Stratégique | FRS",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPd0x1ZFN3a3cyTUtEZFlyTDlkRWhHVEg4bklXQXN2R3JyMVlYZHI2SkNtYkFXbjl4Y3d3ODVyeTFxWWk0LWI0VjNTbHUwR2pHbmFxaWcyT0NmR2U2QTVtNUllcGg4V1Y4VGFFYThwaV9nYWd4RVhDR2V2NDJOYXlsVEdyLUhxZXBxS1dPVERHT25vWm1JOFVrZzRxMlRuZXNEQkM4cEx2WUtlbHU4WWc?oc=5",
+      "date": "2024-01-25",
+      "source": "FRS — Recherche Stratégique (FR)",
+      "source_type": "tt",
+      "region": "IN",
+      "lang": "fr",
+      "theme": "security",
+      "via_gnews": true
+    },
+    {
       "id": "3432d83ea5724596",
       "title": "Foreign Policy Review Report",
       "summary": "Foreign Policy Review Report &nbsp;&nbsp; DIRCO",
@@ -4105,6 +4079,19 @@
       "region": "Africa",
       "lang": "en",
       "theme": null,
+      "via_gnews": true
+    },
+    {
+      "id": "f6a132d5894c9e36",
+      "title": "Working Paper 23-15: Modern industrial policy and the WTO",
+      "summary": "Working Paper 23-15: Modern industrial policy and the WTO &nbsp;&nbsp; Peterson Institute for International Economics",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5XYUVHMktzS0Vuek9sWjY2NEsyTzZLMjhZU01sdG16bWswSENUeVc1ODdBUjFjaE1QWXlVR253TER0SGh5OUtqcURKVlJzVi1RaEwzWDBhU1NCRlRPemFmbjdNSTZQcnB4V3RCNQ?oc=5",
+      "date": "2023-12-20",
+      "source": "PIIE — Peterson Institute",
+      "source_type": "tt",
+      "region": "US",
+      "lang": "en",
+      "theme": "economy",
       "via_gnews": true
     },
     {
@@ -4157,19 +4144,6 @@
       "region": "IN",
       "lang": "en",
       "theme": null,
-      "via_gnews": true
-    },
-    {
-      "id": "c3adc15fc0b74deb",
-      "title": "The Armed Conflict Survey 2023: The Looming Aftermath of War in Ukraine",
-      "summary": "The Armed Conflict Survey 2023: The Looming Aftermath of War in Ukraine &nbsp;&nbsp; The International Institute for Strategic Studies",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVFI4ZUZxeDFodnlJN1J1SEc3SVluMTB4RDBqY3hqd1FaczVlelZidjdhRDFKaE1Takxzcm1zZUNLVGRaVkVKZENnandVX0ppb2ZTS0F1Y0RLM2ZSR29IdWFsTVZxM1dSWDMzOEV0S01tVEprclZkcmlSdm55bVB0VFJFdXNRVFBNQk1GUTJ0WURpRE9wRC1NVURTSFpPV3lRa09v?oc=5",
-      "date": "2023-12-06",
-      "source": "IISS",
-      "source_type": "tt",
-      "region": "UK",
-      "lang": "en",
-      "theme": "security",
       "via_gnews": true
     },
     {
@@ -4248,19 +4222,6 @@
       "region": "RU",
       "lang": "en",
       "theme": null,
-      "via_gnews": true
-    },
-    {
-      "id": "7722670b76e7a326",
-      "title": "Joint Statement on the Australia-United Kingdom Strategic Dialogue on Gender Equality",
-      "summary": "Joint Statement on the Australia-United Kingdom Strategic Dialogue on Gender Equality &nbsp;&nbsp; Australian Government Department of Foreign Affairs and Trade",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeVNxUWs5dFFybTNkaEVyVWY3WVJNOUc0QVc4XzBZN2RHMFVsV1BwNnp5ZUg0ZkVTOGpSWVpENjFPRmk5eXdmVEozdDV5di1xdTY1STJEM19qTndtb1pFVG5hdWpCX2JUVnV4YXkxbGd0dUNqYURULVZWMExpSDhyZjNIdXRXLWE5ZXBXYWZDSV8xOWZCX3RoRkg2U245RFBRN0ZFR3dRaHpwQlZ4V1J0ZEZUa21tWGY1aXc?oc=5",
-      "date": "2023-10-04",
-      "source": "Australia — DFAT",
-      "source_type": "gov",
-      "region": "AU",
-      "lang": "en",
-      "theme": "diplomacy",
       "via_gnews": true
     },
     {
@@ -4732,6 +4693,19 @@
       "via_gnews": true
     },
     {
+      "id": "e2ea9beb27eaf127",
+      "title": "Conflict-related Sexual Violence - not an inevitable by-product of war",
+      "summary": "Conflict-related Sexual Violence - not an inevitable by-product of war &nbsp;&nbsp; The International Institute for Strategic Studies",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUUc0a1h0R1pCVmtuZkd3dFE0a2lCWXRBc2xvNnI5bVNfOHhXbzZ4dUR3TEVJYWE2NmxOdnpib21qdlZfeDU2amF6Sk9zdHozWE1CdzRONjJZZndXYThwakxvaTRNOUVXOGt4bWVEQmhEYmdGakpXajB6TlNwMHluYU1CQ21HdnAtVjdUamhMYm45TFBHelRqSUJ2V3h5QU5XVTU5VXdfV1JYT0I0?oc=5",
+      "date": "2023-03-31",
+      "source": "IISS",
+      "source_type": "tt",
+      "region": "UK",
+      "lang": "en",
+      "theme": "security",
+      "via_gnews": true
+    },
+    {
       "id": "bd4aeefbb40d14f7",
       "title": "The Armed Conflict Survey 2022",
       "summary": "The Armed Conflict Survey 2022 &nbsp;&nbsp; The International Institute for Strategic Studies",
@@ -4846,6 +4820,19 @@
       "region": "RU",
       "lang": "en",
       "theme": "security",
+      "via_gnews": true
+    },
+    {
+      "id": "1052f29131932728",
+      "title": "Vanuatu Church Partnership Program: institutional strengthening strategy and annual plan",
+      "summary": "Vanuatu Church Partnership Program: institutional strengthening strategy and annual plan &nbsp;&nbsp; Australian Government Department of Foreign Affairs and Trade",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdGhCYi0wTkJYVFdubWkzeWpoV1Q1d0dLXzlGNDM2MkJkZDRXZ0hGbFJGcnBKZGtsQWNJcWhrTEIwb1NIVml3QUxLSnBwMXRLUnhJSlpwZi00YjFWVUxyMWtOU3VDX2VramFxem5HVGpwV0RReDlKNG1XZ0xxRFQzUjdmNnM3b0VWYVdod0hYWXluLThheEozUTNzNlBhZ1JWZ2hWZkRkYkV0a2kxVkNBME40UnFBcjlUV0xkd0QzcVNJZGtGelZnT3UtRWJFeGdNYUVDOFFB?oc=5",
+      "date": "2022-12-31",
+      "source": "Australia — DFAT",
+      "source_type": "gov",
+      "region": "AU",
+      "lang": "en",
+      "theme": "diplomacy",
       "via_gnews": true
     },
     {
@@ -5356,19 +5343,6 @@
       "via_gnews": true
     },
     {
-      "id": "41cd65f7a7fd4111",
-      "title": "Red Ink: Estimating Chinese Industrial Policy Spending in Comparative Perspective",
-      "summary": "Red Ink: Estimating Chinese Industrial Policy Spending in Comparative Perspective &nbsp;&nbsp; CSIS | Center for Strategic and International Studies",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORy12R0hBQVZaUXhOSkZHM1NMRnJEYzB3RUFEX1hnZ0g4XzI5bGhuakQydzVkUzFITUhBRmNuOURHNVF0Q1dQOGJTeGVOOHY0NWlnZ2dYYnRKRTN3RVdRMEFMVGxtcVMzTnd1Yjc5NzB0bi1CYldyMU5pbGYwNFdmNEU3Ul9lWXp6QVY5bDQ2bWZqcXlYOHc4MDUtOVJQWkZaYS00Ty1ZcW5FS00?oc=5",
-      "date": "2022-05-23",
-      "source": "CSIS",
-      "source_type": "tt",
-      "region": "CN",
-      "lang": "en",
-      "theme": null,
-      "via_gnews": true
-    },
-    {
       "id": "7301b736cb5e3e88",
       "title": "Two months on in the Ukraine war: what role for the kadyrovtsy?",
       "summary": "Two months on in the Ukraine war: what role for the kadyrovtsy? &nbsp;&nbsp; Fondation pour la Recherche Stratégique | FRS",
@@ -5525,19 +5499,6 @@
       "via_gnews": true
     },
     {
-      "id": "66bdbba43af276f0",
-      "title": "Translation Matters: Problems of Inference in the 2020 State Department Policy Planning Report “The Elements of the China Challenge”",
-      "summary": "Translation Matters: Problems of Inference in the 2020 State Department Policy Planning Report “The Elements of the China Challenge” &nbsp;&nbsp; Interpret: China",
-      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPVWpJOG1yV2dkM2JxREVJWkU4R3dkR0FsZDNKMWdVYVo5ak1mYV9tdzdxakF0UV9mTldueGNnOVBXWE9zUFA1MmpCaGc4ejJ5OUpYejJhRzRUOE1uZnBsMExCRnlBOEp0Qlh5VHpfbUtHVzdqWnd4TzdOTWtxdWN3NGlRbk0yYXJGSmNEUEZubEdNV1B2NHhRV0NlVk1oM0NURW5Wd0FuTTBQUFY0UGZMZndOWVlHZUx1MFM5aTROTmpTRFNGOXBSWVJvZjZwN0RCclAySHJuU1F4ODFnX2lSTmZmNkdReFZBSU0zRlV3?oc=5",
-      "date": "2022-01-31",
-      "source": "CSIS",
-      "source_type": "tt",
-      "region": "CN",
-      "lang": "en",
-      "theme": null,
-      "via_gnews": true
-    },
-    {
       "id": "cb2590afbee616be",
       "title": "Policy Brief: Transatlantic Approach to Artificial Intelligence",
       "summary": "Policy Brief: Transatlantic Approach to Artificial Intelligence &nbsp;&nbsp; GLOBSEC",
@@ -5548,19 +5509,6 @@
       "region": "EU",
       "lang": "en",
       "theme": "technology",
-      "via_gnews": true
-    },
-    {
-      "id": "7ddf15dace4d296b",
-      "title": "Council REPORT ON THE IMPLEMENTATION OF THE RECOMMENDATION OF THE COUNCIL ON HIGH-LEVEL PRINCIPLES ON FINANCIAL CONSUMER PROTECT",
-      "summary": "Council REPORT ON THE IMPLEMENTATION OF THE RECOMMENDATION OF THE COUNCIL ON HIGH-LEVEL PRINCIPLES ON FINANCIAL CONSUMER PROTECT &nbsp;&nbsp; OECD",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA5M3ZtaTl3dWlFMjNNczJhazJ0NFNjdWZvMUlCZTN5cDNwaHIxV3pVSHRCeG5RR05HeVNEd2UwODVVS2cydUZLN013TjluOC1sakJrNVhPOW4?oc=5",
-      "date": "2022-01-07",
-      "source": "OECD",
-      "source_type": "io",
-      "region": "Global",
-      "lang": "en",
-      "theme": null,
       "via_gnews": true
     },
     {
@@ -6084,6 +6032,19 @@
       "via_gnews": true
     },
     {
+      "id": "c8c6f6fbd665d527",
+      "title": "Strategic imagery | Publications | Foundation for Strategic Research | FRS",
+      "summary": "Strategic imagery | Publications | Foundation for Strategic Research | FRS &nbsp;&nbsp; Fondation pour la Recherche Stratégique | FRS",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9UYllkZmZWWlEtOU04Q3hwcWxQaHlMZHpIWk1VdW5DUnliaEZmQXB5M01NRkM0Ul9Ddk9hdXBUaUl5Rmo3VE4wZ2VaOURnN3FCV1FNTzRrdlJZaEVzRklXM0x5bUszNmwtOXRyUXpB?oc=5",
+      "date": "2019-09-27",
+      "source": "FRS — Recherche Stratégique (FR)",
+      "source_type": "tt",
+      "region": "FR",
+      "lang": "fr",
+      "theme": null,
+      "via_gnews": true
+    },
+    {
       "id": "24c5dc1f6ce08688",
       "title": "Keeping Our Edge: Overview of the Innovation and National Security Task Force Report",
       "summary": "Keeping Our Edge: Overview of the Innovation and National Security Task Force Report &nbsp;&nbsp; Council on Foreign Relations",
@@ -6131,19 +6092,6 @@
       "source": "SIPRI",
       "source_type": "tt",
       "region": "EU",
-      "lang": "en",
-      "theme": null,
-      "via_gnews": true
-    },
-    {
-      "id": "d6031ff316576a5b",
-      "title": "Meeting of the Council at Ministerial Level, 22-23 May 2019 REVISION OF THE CODES OF LIBERALISATION",
-      "summary": "Meeting of the Council at Ministerial Level, 22-23 May 2019 REVISION OF THE CODES OF LIBERALISATION &nbsp;&nbsp; OECD",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE92d2E1MzFPd2xWandrZnVIYnI3MWZXdm5UTnBxbXVCV191RURMV1kwelRSZ2R5bjBhbk85LWkwNnB1N3hyamNIMi1mbnBqaHRsU2UyaV8wNW1falR4UzNxaWQ5R1AtQQ?oc=5",
-      "date": "2019-05-22",
-      "source": "OECD",
-      "source_type": "io",
-      "region": "Global",
       "lang": "en",
       "theme": null,
       "via_gnews": true
@@ -6357,6 +6305,19 @@
       "via_gnews": true
     },
     {
+      "id": "90b4d8f044fec36c",
+      "title": "South Asia weekly report | Vol. XI Issue 31",
+      "summary": "South Asia weekly report | Vol. XI Issue 31 &nbsp;&nbsp; orfonline.org",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQYzREamUzc0ZfdmVsTUhJMzdkNC1iVFJIcGZTTTVvMjVfSVZ6ZE5ZVVk4clptenFKN0VjdkYwbTZNckk1d2c3SmwwRTZjbDk0TEo3NFlUQVdFQlgzeVpUaDZ5YU0tMDlQV2VaRmpVQWxkSFRPQnVkQ01DZVp5Tkt2ZA?oc=5",
+      "date": "2018-08-01",
+      "source": "ORF — Observer Research Foundation",
+      "source_type": "tt",
+      "region": "CN",
+      "lang": "en",
+      "theme": null,
+      "via_gnews": true
+    },
+    {
       "id": "2b7d11da797199cf",
       "title": "Global conflict: your questions answered",
       "summary": "Global conflict: your questions answered &nbsp;&nbsp; The International Institute for Strategic Studies",
@@ -6366,19 +6327,6 @@
       "source_type": "tt",
       "region": "UK",
       "lang": "en",
-      "theme": "security",
-      "via_gnews": true
-    },
-    {
-      "id": "fed499bbb90097fe",
-      "title": "Kazakhstan’s nuclear policy: an efficient niche diplomacy? | Note de la FRS | Foundation for Strategic Research | FRS",
-      "summary": "Kazakhstan’s nuclear policy: an efficient niche diplomacy? | Note de la FRS | Foundation for Strategic Research | FRS &nbsp;&nbsp; Fondation pour la Recherche Stratégique | FRS",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVlZncmpiSzE5UGR5OG15eXozV2wxYTZVeHRtXzliYlMwYlR4bGl1RFJlbjB6VWsxcl9VMHRUa19ZSUlfWVpDdXJaUnZHVjFkVThieTJjUE9VZHVRdG5KVHJBajNLTkdZRzJJWFBPZTF2ZlNfQVJFYVJkZm1CWnhkN0kySmtWQ3hZeUw0eGwzM3JNNHVKTnJMM1NVZWdsbDBZTFZqdEhjUUM0Qmc?oc=5",
-      "date": "2018-07-01",
-      "source": "FRS — Recherche Stratégique (FR)",
-      "source_type": "tt",
-      "region": "FR",
-      "lang": "fr",
       "theme": "security",
       "via_gnews": true
     },
@@ -6418,19 +6366,6 @@
       "source_type": "tt",
       "region": "FR",
       "lang": "fr",
-      "theme": null,
-      "via_gnews": true
-    },
-    {
-      "id": "5a080c0105dda94e",
-      "title": "Annual Report on Competition Policy Developments in Brazil",
-      "summary": "Annual Report on Competition Policy Developments in Brazil &nbsp;&nbsp; OECD",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5aTjJWSGlIZUNLd2lHMzVjbmhJQUFScWVwcWV3U0RYd1c3Ul9mZjFZMVpoZFhYWlg2SzRyZWpnMks5TTdZWFlDd3BTWkdNTDV0SUNDekJGbGlNSlJ6OXgwU1k4VTR0ZVk?oc=5",
-      "date": "2018-04-16",
-      "source": "OECD",
-      "source_type": "io",
-      "region": "Global",
-      "lang": "en",
       "theme": null,
       "via_gnews": true
     },
@@ -6812,6 +6747,19 @@
       "via_gnews": true
     },
     {
+      "id": "5adb535d0de3ba38",
+      "title": "Conference Report: Energy Reform in Mexico: Implications for the United States",
+      "summary": "Conference Report: Energy Reform in Mexico: Implications for the United States &nbsp;&nbsp; wilsoncenter.org",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVVZRd2NEYldIcmhJVkhwNmJTN3NtbGY0MlNxNGpGSV9nUXg1Nk1qZnhTUk55NjNmNTNoNmZfUmEyWmw4S09jUllfcnVGUUlyVWpTQm0xdDZBWXRySHRHMVVHVnZKNG1CTHZyRHpsdzI5d05CLXRGVjRHd29icjRyQVNOdmRSWS03UUF4ZmdLQjVpVGVPNU5CZXZpcm5DNUFJTFZLMkZsWHhNUkxZZThFSXpRS28?oc=5",
+      "date": "2015-09-03",
+      "source": "Wilson Center",
+      "source_type": "tt",
+      "region": "US",
+      "lang": "en",
+      "theme": null,
+      "via_gnews": true
+    },
+    {
       "id": "e546599641faea2e",
       "title": "Report on the Causes and Consequences of Sexual Violence Against Women and Girls in South Kivu, DRC",
       "summary": "Report on the Causes and Consequences of Sexual Violence Against Women and Girls in South Kivu, DRC &nbsp;&nbsp; wilsoncenter.org",
@@ -7108,32 +7056,6 @@
       "region": "Global",
       "lang": "en",
       "theme": "security",
-      "via_gnews": true
-    },
-    {
-      "id": "3039754abfa5716b",
-      "title": "Ministerial declaration",
-      "summary": "Ministerial declaration &nbsp;&nbsp; World Trade Organization",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5rRHBxaDhaQThtbkItZ1ZJb1lPaTlyb0FNaS1wR3NRMV9ZTUprNFpDWW5tREtiaEZoQzdXbWotMjNIbFVBUEpwSVZIMThfTmJqZ045S3dXdDlGdE82cDhFamc1U1RiZU1rMWNwbk9TOGRfOEF6T2c?oc=5",
-      "date": "2001-11-20",
-      "source": "WTO",
-      "source_type": "io",
-      "region": "Global",
-      "lang": "en",
-      "theme": "economy",
-      "via_gnews": true
-    },
-    {
-      "id": "c8d1b9d577332bde",
-      "title": "Declaration on the TRIPS agreement and public health",
-      "summary": "Declaration on the TRIPS agreement and public health &nbsp;&nbsp; World Trade Organization",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBzYkZkRmZMV3U5WUpuOXFpSGFWaVpXNThMbUMzOUt6bElrZ1ZDYXRrYmFTOGdDV3BNNjV1SktBSm5jV2I5bDZUNkZaSERacmsxdTVncGpIem9wamhXYTBDQ3dLcDFHWjItN24tYjNZazlLS3pxSFlFc3hZWXZtUQ?oc=5",
-      "date": "2001-11-20",
-      "source": "WTO",
-      "source_type": "io",
-      "region": "Global",
-      "lang": "en",
-      "theme": "economy",
       "via_gnews": true
     },
     {
